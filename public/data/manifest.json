@@ -416,6 +416,160 @@
    "updatedAt": "2026-12-20",
    "description": "尚未在原有政策库中登记的文件，状态一律按核验结果标注",
    "enabled": true
+  },
+  {
+   "id": "ima-P-21",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "国务院办公厅关于深化产教融合的若干意见 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-21.json",
+   "count": 26,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-22",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "关于推动现代职业教育高质量发展的意见 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-22.json",
+   "count": 32,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-28",
+   "kind": "questions",
+   "category": "教育相关时政",
+   "name": "2025职业教育改革与发展报告 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-28.json",
+   "count": 30,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-29",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "教育部办公厅关于开展市域产教联合体建设的通知 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-29.json",
+   "count": 23,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-30",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "关于实施中国特色高水平高职学校和专业建设计划（2 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-30.json",
+   "count": 15,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-31",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "教育部办公厅关于加快推进现代职业教育体系建设改革 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-31.json",
+   "count": 36,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-33",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "教育部办公厅关于加强市域产教联合体建设的通知 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-33.json",
+   "count": 20,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-34",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "职业教育产教融合赋能提升行动实施方案（2023— 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-34.json",
+   "count": 18,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-35",
+   "kind": "questions",
+   "category": "职业教育法律法规",
+   "name": "中华人民共和国职业教育法（2022年修订） 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-35.json",
+   "count": 289,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-36",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "国家职业教育改革实施方案（职教二十条） 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-36.json",
+   "count": 32,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-37",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "教育部关于深化职业教育教学关键要素改革的意见 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-37.json",
+   "count": 40,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-38",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "关于深化现代职业教育体系建设改革的意见 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-38.json",
+   "count": 16,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-39",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "教育部等九部门关于办好2026年职业教育活动周的 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-39.json",
+   "count": 19,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
+  },
+  {
+   "id": "ima-P-41",
+   "kind": "questions",
+   "category": "国家职业教育政策",
+   "name": "高等职业学校办学能力评价实施方案（2025—20 政策专项题库（官方原文衍生）",
+   "path": "questions/ima/P-41.json",
+   "count": 20,
+   "updatedAt": "2026-12-20",
+   "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
+   "enabled": true
   }
  ],
  "categoryTree": [
@@ -588,6 +742,6 @@
   "quotaPendingCount": 3,
   "minQuestionsTotal": 1173,
   "autonomousQuestionsTotal": 50,
-  "effectiveQuestionsTotal": 247
+  "effectiveQuestionsTotal": 863
  }
 }

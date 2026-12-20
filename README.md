@@ -200,6 +200,25 @@ manifest 结构与数量、JSON 顶层数组、必填字段、ID 唯一性、答
 
 检查报告见 [CHECK_REPORT.md](CHECK_REPORT.md)（含 41 份清单与逐份题量对照表），真实数字交付报告见 [DELIVERY_REPORT.md](DELIVERY_REPORT.md)（含尚未完成项与所需资料）。
 
-## 九、测试
+## 九、从 ima 知识库持续补充原文与题目
+
+本轮已把 ima「教招考试职业教育」知识库中的 14 条官方政策网页核实导入。后续继续补充资料时按此顺序执行（都在项目根目录）：
+
+```bash
+# 1. 在 scripts/import_ima_docs.py 的 DOCS 中登记新条目（目录ID、正式名称、发布机关、文号、日期、官方网址）
+python scripts/import_ima_docs.py      # 抓官方原文 → public/documents/policies/<ID>.html + scripts/generated/ima_*.json
+python scripts/build_ima_questions.py  # 按原文逐条挖掘 → public/data/questions/ima/<ID>.json
+python scripts/build_data.py           # 重建全部 JSON、回填字段、生成独立题库并登记 manifest
+python scripts/gen_reports.py          # 重新生成检查报告与交付报告（真实数字）
+npm test && npm run test:e2e           # 全量回归
+```
+
+要点：
+- 原始网页备份放在 `scripts/source_docs/ima/`，阅读用原文备份放在 `public/documents/policies/`；官方 PDF 附件原样保留。
+- `scripts/build_ima_questions.py` 一题只考原文一个明确成分，干扰项全部取自**同一份政策**其他条款的真实表述，解析引用原文句子；重复运行幂等，不会把已有题目重复计入。
+- 生成器按 `questions/policies/<ID>.json` 中的非自有题目数计算缺口，只补到目录登记的最低题量；题量不足会在 `/quota` 页如实显示。
+- 新增题目一律 `classicQuestion=false`，只有能核实的公开原题才允许打「经典题」标签。
+
+## 十、测试
 
 见 [TEST_REPORT.md](TEST_REPORT.md)，含原 26 条最终验收标准逐项对照。

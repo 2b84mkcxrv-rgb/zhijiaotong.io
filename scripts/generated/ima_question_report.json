@@ -1,0 +1,276 @@
+[
+ {
+  "cid": "P-21",
+  "name": "国务院办公厅关于深化产教融合的若干意见",
+  "min": 26,
+  "have": 0,
+  "added": 26,
+  "total": 26,
+  "types": {
+   "single": 19,
+   "judge": 5,
+   "multiple": 1,
+   "blank": 1
+  },
+  "stars": {
+   "4": 9,
+   "3": 16,
+   "5": 1
+  },
+  "units": 171
+ },
+ {
+  "cid": "P-22",
+  "name": "关于推动现代职业教育高质量发展的意见",
+  "min": 43,
+  "have": 11,
+  "added": 32,
+  "total": 43,
+  "types": {
+   "single": 21,
+   "judge": 7,
+   "multiple": 3,
+   "blank": 1
+  },
+  "stars": {
+   "3": 23,
+   "4": 7,
+   "5": 2
+  },
+  "units": 108
+ },
+ {
+  "cid": "P-28",
+  "name": "2025职业教育改革与发展报告",
+  "min": 30,
+  "have": 0,
+  "added": 30,
+  "total": 30,
+  "types": {
+   "single": 22,
+   "judge": 6,
+   "blank": 1,
+   "multiple": 1
+  },
+  "stars": {
+   "5": 6,
+   "3": 15,
+   "4": 9
+  },
+  "units": 74
+ },
+ {
+  "cid": "P-29",
+  "name": "教育部办公厅关于开展市域产教联合体建设的",
+  "min": 23,
+  "have": 0,
+  "added": 23,
+  "total": 23,
+  "types": {
+   "single": 14,
+   "judge": 5,
+   "multiple": 2,
+   "blank": 2
+  },
+  "stars": {
+   "4": 7,
+   "3": 16
+  },
+  "units": 26
+ },
+ {
+  "cid": "P-30",
+  "name": "关于实施中国特色高水平高职学校和专业建设",
+  "min": 15,
+  "have": 0,
+  "added": 15,
+  "total": 15,
+  "types": {
+   "single": 9,
+   "judge": 3,
+   "blank": 1,
+   "multiple": 2
+  },
+  "stars": {
+   "3": 8,
+   "5": 2,
+   "4": 5
+  },
+  "units": 93
+ },
+ {
+  "cid": "P-31",
+  "name": "教育部办公厅关于加快推进现代职业教育体系",
+  "min": 40,
+  "have": 4,
+  "added": 36,
+  "total": 40,
+  "types": {
+   "single": 24,
+   "judge": 7,
+   "multiple": 3,
+   "blank": 2
+  },
+  "stars": {
+   "4": 17,
+   "3": 18,
+   "5": 1
+  },
+  "units": 53
+ },
+ {
+  "cid": "P-33",
+  "name": "教育部办公厅关于加强市域产教联合体建设的",
+  "min": 20,
+  "have": 0,
+  "added": 20,
+  "total": 20,
+  "types": {
+   "single": 13,
+   "judge": 4,
+   "multiple": 3
+  },
+  "stars": {
+   "4": 6,
+   "3": 14
+  },
+  "units": 35
+ },
+ {
+  "cid": "P-34",
+  "name": "职业教育产教融合赋能提升行动实施方案（2",
+  "min": 18,
+  "have": 0,
+  "added": 18,
+  "total": 18,
+  "types": {
+   "single": 12,
+   "judge": 4,
+   "multiple": 2
+  },
+  "stars": {
+   "4": 11,
+   "3": 2,
+   "5": 5
+  },
+  "units": 55
+ },
+ {
+  "cid": "P-35",
+  "name": "中华人民共和国职业教育法（2022年修订",
+  "min": 342,
+  "have": 53,
+  "added": 289,
+  "total": 342,
+  "types": {
+   "single": 169,
+   "judge": 44,
+   "multiple": 55,
+   "blank": 21
+  },
+  "stars": {
+   "4": 103,
+   "3": 126,
+   "5": 14,
+   "2": 46
+  },
+  "units": 197
+ },
+ {
+  "cid": "P-36",
+  "name": "国家职业教育改革实施方案（职教二十条）",
+  "min": 53,
+  "have": 21,
+  "added": 32,
+  "total": 53,
+  "types": {
+   "single": 21,
+   "judge": 7,
+   "multiple": 2,
+   "blank": 2
+  },
+  "stars": {
+   "3": 21,
+   "4": 7,
+   "5": 4
+  },
+  "units": 143
+ },
+ {
+  "cid": "P-37",
+  "name": "教育部关于深化职业教育教学关键要素改革的",
+  "min": 40,
+  "have": 0,
+  "added": 40,
+  "total": 40,
+  "types": {
+   "single": 27,
+   "judge": 8,
+   "multiple": 3,
+   "blank": 2
+  },
+  "stars": {
+   "4": 9,
+   "5": 2,
+   "3": 28,
+   "2": 1
+  },
+  "units": 80
+ },
+ {
+  "cid": "P-38",
+  "name": "关于深化现代职业教育体系建设改革的意见",
+  "min": 24,
+  "have": 8,
+  "added": 16,
+  "total": 24,
+  "types": {
+   "single": 9,
+   "judge": 3,
+   "multiple": 3,
+   "blank": 1
+  },
+  "stars": {
+   "4": 8,
+   "3": 8
+  },
+  "units": 60
+ },
+ {
+  "cid": "P-39",
+  "name": "教育部等九部门关于办好2026年职业教育",
+  "min": 19,
+  "have": 0,
+  "added": 19,
+  "total": 19,
+  "types": {
+   "single": 14,
+   "judge": 4,
+   "blank": 1
+  },
+  "stars": {
+   "3": 14,
+   "5": 3,
+   "4": 2
+  },
+  "units": 36
+ },
+ {
+  "cid": "P-41",
+  "name": "高等职业学校办学能力评价实施方案（202",
+  "min": 20,
+  "have": 0,
+  "added": 20,
+  "total": 20,
+  "types": {
+   "single": 15,
+   "judge": 4,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 5,
+   "3": 15
+  },
+  "units": 46
+ }
+]

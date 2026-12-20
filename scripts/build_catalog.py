@@ -46,6 +46,76 @@ CATEGORY_SUB = {
 }
 STAR_LABEL = {5: '五星必考重点', 4: '四星高频考点', 3: '三星重要考点', 2: '二星一般考点', 1: '一星了解即可'}
 
+# ima 知识库核实后的官方原文与元数据（由 scripts/import_ima_docs.py 生成）
+GEN = os.path.join(ROOT, 'scripts', 'generated')
+IMA_META = {}
+IMA_SECTIONS = {}
+if os.path.exists(os.path.join(GEN, 'ima_meta.json')):
+    with open(os.path.join(GEN, 'ima_meta.json'), encoding='utf-8') as _f:
+        IMA_META = json.load(_f)
+if os.path.exists(os.path.join(GEN, 'ima_sections.json')):
+    with open(os.path.join(GEN, 'ima_sections.json'), encoding='utf-8') as _f:
+        IMA_SECTIONS = json.load(_f)
+
+
+def apply_ima_metadata():
+    """把知识库核实的官方原文信息回填到目录定义与已有政策详情页记录。"""
+    for p in ALL:
+        m = IMA_META.get(p['id'])
+        if not m:
+            continue
+        p['issuingDepartment'] = m['dept'] or p['issuingDepartment']
+        p['documentNumber'] = m['docno'] or p['documentNumber']
+        p['date'] = m['date'] or p['date']
+        p['sourceUrl'] = m['url']
+        p['originalHtml'] = m['originalHtml']
+        p['originalFile'] = m.get('originalFile') or p['originalFile']
+        p['originalStatus'] = 'verified'
+        p['verified'] = True
+        p['status'] = 'current' if m['kind'] != 'report' else 'unverified'
+        p['imaMediaId'] = m['media']
+        p['originalCharCount'] = m['charCount']
+        if m.get('sourceNote'):
+            p['sourceNote'] = m['sourceNote']
+        secs = IMA_SECTIONS.get(p['id'], [])
+        heads = [s['title'] for s in secs if s['title'] != '全文' and len(s['title']) <= 40]
+        p['keyPoints'] = p['keyPoints'] or heads[:8]
+        if not p['summary']:
+            first = next((x['paragraphs'][0] for x in secs if x['paragraphs']), '')
+            p['summary'] = (first[:180] + '…') if len(first) > 180 else first
+    # 目录里 linkedPolicyId 指向已有政策记录的，同步更新那份 Policy 记录
+    linked = {p['linkedPolicyId']: p for p in ALL if p['linkedPolicyId'] and p['id'] in IMA_META}
+    if not linked:
+        return
+    for fn in sorted(os.listdir(os.path.join(DATA, 'policies'))):
+        if not fn.endswith('.json') or fn == 'catalog_policies.json':
+            continue
+        rel = 'policies/' + fn
+        rows = read_json(rel)
+        changed = False
+        for r in rows:
+            p = linked.get(r.get('id'))
+            if not p:
+                continue
+            r['catalogId'] = p['id']
+            r['documentNumber'] = r.get('documentNumber') or p['documentNumber']
+            r['sourceUrl'] = p['sourceUrl']
+            r['originalHtml'] = p['originalHtml']
+            r['originalAvailable'] = True
+            r['verified'] = True
+            r['status'] = 'current'
+            r['imaMediaId'] = p['imaMediaId']
+            secs = IMA_SECTIONS.get(p['id'], [])
+            if secs:
+                r['sections'] = secs
+            heads = [s['title'] for s in secs if s['title'] != '全文' and len(s['title']) <= 40]
+            r['keyPoints'] = r.get('keyPoints') or heads[:8]
+            if p.get('sourceNote'):
+                r['catalogNote'] = p['sourceNote']
+            changed = True
+        if changed:
+            write_json(rel, rows)
+
 
 def write_json(rel, rows):
     p = os.path.join(DATA, rel)
@@ -104,16 +174,27 @@ def attribute(q, bank_key):
     return '', False
 
 
+def question_files():
+    """主题库文件 + ima 知识库原文衍生的政策专项题库（按文件名即目录 ID 归属）。"""
+    out = []
+    for f in sorted(os.listdir(QDIR)):
+        if f.endswith('.json'):
+            out.append(('questions/' + f, f[:-5], ''))
+    sub = os.path.join(QDIR, 'ima')
+    if os.path.isdir(sub):
+        for f in sorted(os.listdir(sub)):
+            if f.endswith('.json'):
+                out.append(('questions/ima/' + f, 'ima_' + f[:-5], f[:-5]))
+    return out
+
+
 def enrich_questions():
     """回填题目标准字段并写回原题库文件；返回全部题目与政策归属映射。"""
     all_q, buckets = [], {}
-    for f in sorted(os.listdir(QDIR)):
-        if not f.endswith('.json'):
-            continue
-        bank = f[:-5]
-        rows = read_json('questions/' + f)
+    for rel, bank, forced in question_files():
+        rows = read_json(rel)
         for q in rows:
-            cid, confirmed = attribute(q, bank)
+            cid, confirmed = (forced, True) if forced else attribute(q, bank)
             q['policyId'] = cid
             q['catalogId'] = cid
             q['attributionConfirmed'] = confirmed
@@ -137,7 +218,7 @@ def enrich_questions():
             all_q.append(q)
             if cid:
                 buckets.setdefault(cid, []).append(q)
-        write_json('questions/' + f, rows)
+        write_json(rel, rows)
     return all_q, buckets
 
 
@@ -172,10 +253,19 @@ def catalog_policies():
             'catalogNote': p['note'],
             'quotaNote': '' if p['quotaConfirmed'] else '题量待确认（本站自主规划，不冒充截图原始要求）',
         })
+        if p['id'] in IMA_META:
+            m = IMA_META[p['id']]
+            rows[-1].update({
+                'imaMediaId': m['media'],
+                'originalCharCount': m['charCount'],
+                'sourceNote': m.get('sourceNote', ''),
+                'sections': IMA_SECTIONS.get(p['id'], []),
+            })
     return rows
 
 
 def build():
+    apply_ima_metadata()
     all_q, buckets = enrich_questions()
     cat_rows = [dict(c) for c in CATEGORIES]
     write_json('categories.json', cat_rows)
@@ -234,6 +324,19 @@ def build():
          'path': 'policies/catalog_policies.json', 'count': len(catalog_policies()), 'updatedAt': TODAY,
          'description': '尚未在原有政策库中登记的文件，状态一律按核验结果标注', 'enabled': True},
     ]
+    # ima 知识库官方原文衍生的政策专项题库：每份政策一个独立文件，启动即按 manifest 加载
+    for rel, _bank, forced in question_files():
+        if not forced:
+            continue
+        entry = next((p for p in ALL if p['id'] == forced), None)
+        extra.append({
+            'id': f'ima-{forced}', 'kind': 'questions',
+            'category': entry['category'] if entry else '国家职业教育政策',
+            'name': f'{entry["name"][:24] if entry else forced} 政策专项题库（官方原文衍生）',
+            'path': rel, 'count': len(read_json(rel)), 'updatedAt': TODAY,
+            'description': '依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析',
+            'enabled': True,
+        })
     m['sources'] = [s for s in m['sources'] if s['id'] not in {e['id'] for e in extra}] + extra
     write_json('manifest.json', m)
 

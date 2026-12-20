@@ -127,7 +127,7 @@ if (fs.existsSync(docDir)) {
 
 /* ---- 政策独立题库：一致性、唯一 ID、跨政策凑数、题量对照 ---- */
 const catalog = readJson('policies_catalog.json');
-const quota = { target: 0, autonomous: 0, actual: 0, reached: 0, pending: 0, banks: 0, emptyBanks: 0 };
+const quota = { target: 0, autonomous: 0, actual: 0, gap: 0, reached: 0, pending: 0, banks: 0, emptyBanks: 0 };
 const bankOwner = new Map();
 if (Array.isArray(catalog)) {
   for (const c of catalog) {
@@ -151,6 +151,7 @@ if (Array.isArray(catalog)) {
     }
     if (c.quotaConfirmed) {
       quota.target += c.minQuestions;
+      quota.gap += Math.max(0, c.minQuestions - c.effectiveQuestionCount);
       if (c.effectiveQuestionCount >= c.minQuestions) quota.reached++;
     } else quota.pending++;
     quota.actual += c.effectiveQuestionCount;
@@ -187,7 +188,7 @@ console.log('=== 公共数据校验 ===');
 console.log(`数据源 ${stats.sources} 个 | JSON 文件 ${stats.files} 个 | 记录 ${stats.records} 条 | 题目 ${stats.questions} 道 | 原文引用 ${stats.documents} 处`);
 console.log(`题库分类 ${manifest.categories?.length || 0} 个 | 数据版本 ${manifest.dataVersion}`);
 console.log(`政策目录 ${catalog?.length || 0} 条 | 独立题库 ${quota.banks} 个（空 ${quota.emptyBanks} 个）| 题量待确认 ${quota.pending} 条`);
-console.log(`题量对照：截图明确最低合计 ${quota.target} 题 | 自主规划 ${quota.autonomous} 题 | 当前有效 ${quota.actual} 题 | 达标 ${quota.reached} 份 | 缺口 ${Math.max(0, quota.target - quota.actual)} 题`);
+console.log(`题量对照：截图明确最低合计 ${quota.target} 题 | 自主规划 ${quota.autonomous} 题 | 全部政策题 ${quota.actual} 题 | 达标 ${quota.reached} 份 | 逐份缺口合计 ${quota.gap} 题`);
 console.log(`去重检测：题干完全重复 ${errors.filter((e) => e.startsWith('题干完全重复')).length} 组 | 近似改写 ${nearDup} 组`);
 if (warns.length) console.log(`提示 ${warns.length} 条：` + warns.slice(0, 5).join('; '));
 if (errors.length) {

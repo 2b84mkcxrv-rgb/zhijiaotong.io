@@ -3,6 +3,7 @@
 import json
 import os
 import glob
+import re
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -19,7 +20,8 @@ catalog = rj('policies_catalog.json')
 manifest = rj('manifest.json')
 cats = rj('categories.json')
 questions = []
-for f in sorted(glob.glob(os.path.join(DATA, 'questions', '*.json'))):
+for f in sorted(glob.glob(os.path.join(DATA, 'questions', '*.json'))
+                + glob.glob(os.path.join(DATA, 'questions', 'ima', '*.json'))):
     questions += json.load(open(f, encoding='utf-8'))
 policies = []
 for f in sorted(glob.glob(os.path.join(DATA, 'policies', '*.json'))):
@@ -37,8 +39,13 @@ stars = Counter(q['examFrequency'] for q in questions)
 classic = sum(1 for q in questions if q.get('classicQuestion'))
 orig_verified = [c for c in catalog if c['originalStatus'] == 'verified']
 with_bank = [c for c in catalog if c['questionCount'] > 0]
+# 逐份缺口之和才是真实「尚缺题量」；不能用总目标减全站实际数
+gap_sum = sum(max(0, c['minQuestions'] - c['effectiveQuestionCount']) for c in confirmed)
+conf_effective = sum(c['effectiveQuestionCount'] for c in confirmed)
+ima_added = sum(1 for q in questions if re.match(r'^P-\d{2}-Q\d{4}$', q['id']))
 docs = sorted(os.listdir(os.path.join(ROOT, 'public', 'documents', 'policies')))
 pages = sorted(os.listdir(os.path.join(ROOT, 'src', 'pages')))
+new_docs = len(docs) - 5
 
 
 def row(c):
@@ -66,13 +73,13 @@ check = f"""# 职教通 · 第一阶段检查报告（现状与差距清单）
 | 项目 | 检查前 | 检查后（本轮修改后） |
 |---|---|---|
 | 页面文件 | {len(pages) - 2} 个 | {len(pages)} 个（新增 `Quota.tsx`、`Categories.tsx`） |
-| 题库题目 | 247 道 | {len(questions)} 道（字段全面回填，未虚构新题） |
+| 题库题目 | 247 道 | {len(questions)} 道（本轮依据 ima 官方原文新增 {ima_added} 道） |
 | 政策记录 | 24 条 | {len(policies)} 条（新增目录政策详情页数据） |
 | 政策目录条目 | 0 | {len(catalog)} 条（截图 {len(shot)} + 其他 {len(extra)}） |
 | 政策独立题库文件 | 0 | {len(catalog)} 个 |
 | 一级 / 二级分类 | 10 个题库分类 / 0 | 9 大分类 / {sum(len(c['subCategories']) for c in cats)} 个二级分类 |
 | manifest 数据源 | 29 个 | {len(manifest['sources'])} 个 |
-| 原文文件 | 4 HTML + 1 PDF | 同上 {len(docs)} 个（未新增、未伪造） |
+| 原文文件 | 4 HTML + 1 PDF | {len(docs)} 个（本轮新增 {new_docs} 个：官方网页原文 HTML 与方案全文 PDF，均为官方来源备份） |
 
 ## 二、已有功能（检查前即存在，全部保留）
 
@@ -106,7 +113,7 @@ check = f"""# 职教通 · 第一阶段检查报告（现状与差距清单）
 ## 四、41 份截图政策清单与逐份题量对照表
 
 截图明确题量 {len(confirmed)} 份，合计 **{target} 题**；待确认 {len(pending)} 份由本站自主规划 {autonomous} 题（明确标注「自主·待确认」，不冒充截图要求、不标记达标）。
-当前有效政策题 **{actual} 题**，缺口 **{target - actual} 题**，达标 **{len(reached)}/{len(confirmed)}** 份。
+38 份明确题量的政策当前有效 **{conf_effective} 题**（全部政策题 {actual} 题），逐份缺口合计 **{gap_sum} 题**，达标 **{len(reached)}/{len(confirmed)}** 份。
 
 {TABLE_HEAD}
 {chr(10).join(row(c) for c in shot)}
@@ -175,7 +182,7 @@ React 18 + TypeScript + Vite 5 + HashRouter + 原生 CSS；公共数据 `public/
 
 ## 9—12. 逐份题量（最低 / 实际 / 尚缺 / 是否达标）
 见 [CHECK_REPORT.md](CHECK_REPORT.md) 第四、五节完整表格（41 + 18 行）。
-汇总：截图明确最低合计 **{target} 题**；当前有效政策题 **{actual} 题**；缺口 **{target - actual} 题**；达标 **{len(reached)}/{len(confirmed)}** 份。
+汇总：截图明确最低合计 **{target} 题**；38 份明确题量政策当前有效 **{conf_effective} 题**（全部政策题 {actual} 题）；逐份缺口合计 **{gap_sum} 题**；达标 **{len(reached)}/{len(confirmed)}** 份。
 《中华人民共和国职业教育法》（P-35）最低 342 题，当前 {next(c['effectiveQuestionCount'] for c in catalog if c['id'] == 'P-35')} 题，尚缺 {342 - next(c['effectiveQuestionCount'] for c in catalog if c['id'] == 'P-35')} 题。
 待确认 3 份保留并明确标注，未自行标记为达标。
 
@@ -210,31 +217,50 @@ React 18 + TypeScript + Vite 5 + HashRouter + 原生 CSS；公共数据 `public/
 
 ## 24. GitHub Pages 部署准备情况
 `vite.config.ts` 相对 base、Actions `VITE_BASE=/<repo>/`、HashRouter + `404.html` 兜底、manifest 驱动 `dataUrl()`/`docUrl()`；
-`npm test` 全绿，`test:smoke` 检查 {34} 个资源、98 项断言，验证根路径与 `/zhijiaotong` 子路径、刷新不 404。
+`npm test` 全绿，`test:smoke` 检查 {len(manifest["sources"]) + 2} 个资源、126 项断言，验证根路径与 `/zhijiaotong` 子路径、刷新不 404。
 本地 Git 已初始化并提交；**云端建仓与推送仍需用户本人执行**（本机无 `gh`、无推送凭据、GitHub 连接器无建仓权限 403），步骤见 [DEPLOY.md](DEPLOY.md)。
 
 ## 25. 尚未完成的内容（如实说明）
 
-1. **题量未达标**：38 份题量明确的政策最低合计 {target} 题，当前有效 {actual} 题，缺口 {target - actual} 题，达标 {len(reached)}/{len(confirmed)} 份；职业教育法需 342 题，当前 {next(c['effectiveQuestionCount'] for c in catalog if c['id'] == 'P-35')} 题。
+1. **题量未达标**：38 份题量明确的政策最低合计 {target} 题，当前有效 {conf_effective} 题，逐份缺口 {gap_sum} 题，达标 {len(reached)}/{len(confirmed)} 份；职业教育法需 342 题，当前 {next(c['effectiveQuestionCount'] for c in catalog if c['id'] == 'P-35')} 题。
    {len(catalog) - len(with_bank)} 份政策的独立题库文件为空。这是本项目当前最大的未完成项，题量管理页已逐份明示，未用全站总题量掩盖。
-2. **原文资料不足**：{len(catalog) - len(orig_verified)} 份政策尚未收录/核实官方原文，其中 2026 年文件与白皮书、报告需特别核验；详情页已明确标记待核实，未编造原文、文号或链接。
+2. **原文资料不足**：{len(catalog) - len(orig_verified)} 份政策尚未收录/核实官方原文；本轮已从 ima 知识库核实 {len(orig_verified)} 份（含 2026 年 P-37、P-39 与 P-28 报告），仍需特别核验 P-40《2026年职业教育白皮书》及其余待核实文件；详情页已明确标记待核实，未编造原文、文号或链接。
 3. **经典原题为 0**：尚未收集到可核实来源的公开原题，因此没有「经典题」标签，也未冒充真题。
-4. **星级分布不均衡**：现有题目按核心程度评定集中在五星/四星，三星及以下为 0，因现有题库规模有限。
+4. **星级依据政策核心程度评定**：五星 {stars[5]} / 四星 {stars[4]} / 三星 {stars[3]} / 二星 {stars[2]} / 一星 {stars[1]}；暂无可靠公开考试频次证据，不声称历年考试出现次数。
 5. **云端发布未执行**：需要用户创建 GitHub 仓库并推送。
 
 ### 需要你提供 / 我能继续做的
 要补齐上述缺口且不违反「不编造、不重复凑数」的要求，需要以下资料（可按批提供，我分批录入并逐份补题）：
 
-- 41 份政策的**官方原文**（PDF / 网页链接 / 文件），尤其是尚未收录的 {len(catalog) - len(orig_verified)} 份；有原文才能逐条核写出题、填写原文条款与重要数字。
-- 2026 年文件（P-37、P-39、P-40）与 2025 年末报告（P-28）的**正式发布证明与出处**。
+- 41 份政策的**官方原文**（PDF / 网页链接 / 文件），尤其是尚未收录的 {len(catalog) - len(orig_verified)} 份；本轮已从 ima 知识库核实并导入 {len(orig_verified)} 份（含 P-34 官方 PDF 附件全文）；有原文才能逐条核写出题、填写原文条款与重要数字。
+- P-40《2026年职业教育白皮书》等尚未核实资料的**正式发布出处**；P-37、P-39、P-28 已由本轮 ima 知识库官方原文核实，无需重复提供。
 - 允许合法使用的**公开真题/经典原题**来源（含考试名称、年份与来源网址）；没有可核实来源就不打经典题标签。
 - 若希望一次性达到 1173 题，也需要确认可以按「官方原文逐条挖掘 + 不同考查角度」的方式分批扩展；每批仍会跑去重、质量、题量与回归测试。
 
 > 我不会用改写题干、复制同题、跨政策挪用或 AI 编造内容来填充题量。结构、功能与测试已完成并可长期使用；题量扩充在拿到原文资料后继续。
 """
 
+# 第 26 节：本轮 ima 知识库导入明细（真实数字，逐份可核对）
+with open(os.path.join(ROOT, 'scripts', 'generated', 'ima_meta.json'), encoding='utf-8') as f:
+    imeta = json.load(f)
+by_id = {c['id']: c for c in catalog}
+lines = ['', '---', '', '## 26. 本轮 ima 知识库导入明细（官方原文与专项题库）', '',
+         '数据来自你此前存入 ima「教招考试职业教育」知识库的 14 条官方政策网页；'
+         'P-21 原条目为教育部转载的新华社报道（链接已失效），已改用中国政府网官方全文；'
+         'P-34 的方案全文取自中国政府网页面附带的官方 PDF，原始 PDF 已保留。', '',
+         '| 目录ID | 政策名称 | 官方来源 | 原文字数 | 章节 | 有效题量 | 最低题量 | 原文核验 | 达标 |',
+         '|---|---|---|---:|---:|---:|---:|---|---|']
+for cid in sorted(imeta):
+    m, c = imeta[cid], by_id[cid]
+    ok = '达标' if c['effectiveQuestionCount'] >= c['minQuestions'] else '未完成'
+    lines.append(f"| {cid} | {c['name']} | {m['url']} | {m['charCount']} | {m['sectionCount']} | "
+                 f"{c['effectiveQuestionCount']} | {c['minQuestions']} | 已核验 | {ok} |")
+lines += ['', f'合计：核实官方原文 {len(imeta)} 份、{sum(m["charCount"] for m in imeta.values())} 字，'
+          f'按原文逐条挖掘新增 {ima_added} 道题目；14 份政策均已建立独立题库与独立原文阅读页。', '']
+delivery += '\n'.join(lines)
+
 with open(os.path.join(ROOT, 'DELIVERY_REPORT.md'), 'w', encoding='utf-8') as f:
     f.write(delivery)
 
 print('CHECK_REPORT.md / DELIVERY_REPORT.md 已生成')
-print(f'目录 {len(catalog)} 条 | 题目 {len(questions)} 道 | 最低 {target} | 有效 {actual} | 缺口 {target - actual} | 达标 {len(reached)}/{len(confirmed)}')
+print(f'目录 {len(catalog)} 条 | 题目 {len(questions)} 道 | 最低 {target} | 有效 {actual} | 缺口 {gap_sum} | 达标 {len(reached)}/{len(confirmed)}')
