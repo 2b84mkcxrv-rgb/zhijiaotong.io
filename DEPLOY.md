@@ -6,20 +6,21 @@
 
 ## 一、准备 GitHub 仓库
 
-1. 在 GitHub 新建一个**公开**仓库（例如 `zhijiaotong`），不要勾选 README / .gitignore / license 初始化（避免冲突）。
-2. 在本项目目录执行（把地址换成自己的仓库）：
+**当前项目已完成本地 Git 初始化与首次提交**（分支 `main`，提交 `0cdf6a9`），并已预设远程仓库 `https://github.com/2b84mkcxrv-rgb/zhijiaotong.git`。因此只剩两步：
 
-```bash
-git init
-git add .
-git commit -m "feat: 职教通 1.0.0 完整静态站"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/zhijiaotong.git
-git push -u origin main
-```
+1. 在 GitHub 网页上新建**公开**仓库，名称填 `zhijiaotong`，**不要**勾选 README / .gitignore / license 初始化（避免冲突）。若你的账号不是 `2b84mkcxrv-rgb` 或想换仓库名，先改远程地址：
+   ```bash
+   git remote set-url origin https://github.com/<你的用户名>/<仓库名>.git
+   ```
+2. 在项目目录执行推送：
+   ```bash
+   git push -u origin main
+   ```
 
-> 若使用 SSH：`git remote add origin git@github.com:<你的用户名>/zhijiaotong.git`。
-> GitHub 自 2021 年起不再接受账号密码推送 HTTPS，需使用 **Personal Access Token (classic, repo 权限)** 或 SSH Key。
+> 若使用 SSH：`git remote set-url origin git@github.com:<你的用户名>/zhijiaotong.git`。
+> GitHub 自 2021 年起不再接受账号密码推送 HTTPS，需使用 **Personal Access Token (classic, repo 权限)** 或 SSH Key；推送时凭据由 Windows 凭据管理器 / Git Credential Manager 保存。
+>
+> 说明：本机环境未安装 `gh`、未配置 GitHub 推送凭据，当前已授权的 GitHub 连接器也没有「创建仓库」权限（返回 403），因此自动建仓/推送这一步需要你本人完成；代码本身已完整提交、随时可推。
 
 3. 推送后打开仓库 **Settings → Pages**，把 **Build and deployment → Source** 选为 **GitHub Actions**。
 4. 打开 **Actions** 页签，等待 `Deploy to GitHub Pages` 工作流完成（首次约 1–3 分钟）。
