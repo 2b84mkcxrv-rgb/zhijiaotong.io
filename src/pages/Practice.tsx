@@ -127,10 +127,20 @@ export default function Practice() {
           <Tag color="orange">{TYPE_LABEL[q.type]}</Tag>
           <Tag color="blue">{q.category}</Tag>
           <Tag>{DIFFICULTY_LABEL[(q as { difficulty?: string }).difficulty || 'medium']}</Tag>
+          <span className="stars" title={(q as { examFrequencyLabel?: string }).examFrequencyLabel || ''} aria-label={(q as { examFrequencyLabel?: string }).examFrequencyLabel || '常考星级'}>
+            {'★'.repeat((q as { examFrequency?: number }).examFrequency || 3)}{'☆'.repeat(5 - ((q as { examFrequency?: number }).examFrequency || 3))}
+          </span>
+          {(q as { classicQuestion?: boolean }).classicQuestion === true && <Tag color="green">经典题</Tag>}
           <span className="tiny muted">{q.id}</span>
         </div>
         <div className="q-stem">{q.question}</div>
-        {opts.map(([k, v]) => {
+        {q.type === 'blank' ? (
+          <div className="field mt8">
+            <label className="label">填写答案（支持标准答案与等价表述）</label>
+            <input className="input" placeholder="在此输入答案" disabled={submitted}
+              value={selected[0] || ''} onChange={(e) => setSelected(e.target.value ? [e.target.value] : [])} />
+          </div>
+        ) : opts.map(([k, v]) => {
           const isSel = selected.includes(k);
           const cls = submitted
             ? correctSet.has(k) ? 'correct' : isSel ? 'wrong' : ''

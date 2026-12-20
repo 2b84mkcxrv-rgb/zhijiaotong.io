@@ -18,12 +18,25 @@ export function sameAnswer(a: string[], b: string[]): boolean {
   return x.length === y.length && x.every((v, i) => v === y[i]);
 }
 
+/** 填空题：规范化文本答案，支持等价答案（去空白、标点、大小写、全角引号） */
+export function normalizeTextAnswer(input: unknown): string[] {
+  const arr = Array.isArray(input) ? input : [input];
+  const norm = (v: string) => v.trim().toLowerCase()
+    .replace(/[\s，,。.；;：:、"'“”‘’（）()《》<>]/g, '');
+  return [...new Set(arr.filter((v): v is string => typeof v === 'string').map(norm).filter(Boolean))].sort();
+}
+
 /** 判分核心：多选/不定项必须完整匹配，部分选对也判错 */
 export function isCorrect(_type: QuestionType, answer: string[], selected: unknown): boolean {
   return sameAnswer(answer, normalizeAnswer(selected));
 }
 
 export function gradeQuestion(q: Pick<Question, 'type' | 'answer'>, selected: unknown): boolean {
+  if (q.type === 'blank') {
+    const want = normalizeTextAnswer(q.answer);
+    const got = normalizeTextAnswer(selected);
+    return got.length === 1 && want.includes(got[0]);
+  }
   return isCorrect(q.type, q.answer, selected);
 }
 
@@ -33,7 +46,7 @@ export function validateQuestion(q: unknown): string[] {
   if (!q || typeof q !== 'object') return ['不是对象'];
   const o = q as Record<string, unknown>;
   const required = [
-    'id', 'category', 'subject', 'type', 'question', 'options', 'answer',
+    'id', 'category', 'subject', 'type', 'question', 'answer',
     'explanation', 'knowledgePoints', 'difficulty', 'importance', 'source',
     'sourceUrl', 'publishDate', 'verified', 'updatedAt',
   ];
@@ -41,14 +54,20 @@ export function validateQuestion(q: unknown): string[] {
     if (o[k] === undefined || o[k] === null || o[k] === '') errs.push(`缺少字段 ${k}`);
   }
   if (typeof o.id !== 'string' || !/^[A-Z0-9_-]+$/.test(o.id)) errs.push('id 格式不合法');
-  const types: QuestionType[] = ['single', 'multiple', 'judge', 'indefinite'];
+  const types: QuestionType[] = ['single', 'multiple', 'judge', 'indefinite', 'blank'];
   if (!types.includes(o.type as QuestionType)) errs.push(`type 不合法: ${String(o.type)}`);
   if (!['easy', 'medium', 'hard'].includes(o.difficulty as string)) errs.push('difficulty 不合法');
   if (!['low', 'medium', 'high'].includes(o.importance as string)) errs.push('importance 不合法');
   if (typeof o.question !== 'string' || o.question.trim().length < 5) errs.push('题干过短');
   if (typeof o.explanation !== 'string' || o.explanation.trim().length < 4) errs.push('解析过短');
   if (!Array.isArray(o.knowledgePoints)) errs.push('knowledgePoints 应为数组');
-  if (!o.options || typeof o.options !== 'object' || Array.isArray(o.options)) {
+  const t0 = o.type as QuestionType;
+  if (t0 === 'blank') {
+    if (!normalizeTextAnswer(o.answer).length) errs.push('blank 题缺少标准答案/等价答案');
+    if (o.options && typeof o.options === 'object' && Object.keys(o.options as object).length) {
+      errs.push('blank 题不应提供选项');
+    }
+  } else if (!o.options || typeof o.options !== 'object' || Array.isArray(o.options)) {
     errs.push('options 应为对象');
   } else {
     const opts = o.options as Record<string, unknown>;
@@ -74,6 +93,22 @@ export function validateQuestion(q: unknown): string[] {
   if (o.verified === false && !String(o.explanation ?? '').includes('待核实')) {
     errs.push('未核实题目解析中应包含"待核实"说明');
   }
+  /* 题目标准结构（第十二节）：星级、来源类型、经典题资格、政策归属 */
+  if (typeof o.examFrequency !== 'number' || o.examFrequency < 1 || o.examFrequency > 5) {
+    errs.push('缺少合法的常考星级 examFrequency(1-5)');
+  }
+  if (typeof o.examFrequencyLabel !== 'string' || !o.examFrequencyLabel) errs.push('缺少 examFrequencyLabel');
+  if (typeof o.starReason !== 'string' || !o.starReason) errs.push('缺少 starReason 星级评定理由');
+  if (!Array.isArray(o.frequencyEvidence)) errs.push('frequencyEvidence 应为数组');
+  if (typeof o.classicQuestion !== 'boolean') errs.push('缺少 classicQuestion');
+  if (o.classicQuestion === true && (!o.questionOrigin || !o.sourceUrl || !Array.isArray(o.frequencyEvidence) || !(o.frequencyEvidence as unknown[]).length)) {
+    errs.push('经典题必须有可核实的来源信息与来源证据');
+  }
+  if (typeof o.questionOrigin !== 'string' || !o.questionOrigin) errs.push('缺少 questionOrigin');
+  if (typeof o.policyId !== 'string') errs.push('缺少 policyId（分类题应为空串）');
+  if (typeof o.subCategory !== 'string') errs.push('缺少 subCategory');
+  if (typeof o.sourceDocument !== 'string') errs.push('缺少 sourceDocument');
+  if (typeof o.sourceArticle !== 'string') errs.push('缺少 sourceArticle');
   return errs;
 }
 
@@ -97,6 +132,7 @@ export const TYPE_LABEL: Record<QuestionType, string> = {
   multiple: '多选题',
   judge: '判断题',
   indefinite: '不定项',
+  blank: '填空题',
 };
 
 export const DIFFICULTY_LABEL: Record<string, string> = {
@@ -108,7 +144,9 @@ export const IMPORTANCE_LABEL: Record<string, string> = {
 };
 
 export function answerText(ans: string[]): string {
-  return normalizeAnswer(ans).join('');
+  const letters = normalizeAnswer(ans);
+  // 填空题的答案是文本（含等价答案），不能按选项字母处理
+  return letters.length ? letters.join('') : (Array.isArray(ans) ? ans.join(' / ') : '');
 }
 
 export function shuffle<T>(arr: T[], seed?: number): T[] {

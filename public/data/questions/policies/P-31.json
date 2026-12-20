@@ -1,0 +1,180 @@
+[
+ {
+  "id": "ENEW-000010",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "教育部2023年发布的11项现代职业教育体系建设改革重点任务中，与数字化直接相关的有：",
+  "options": {
+   "A": "建设职业教育信息化标杆学校",
+   "B": "建设职业教育示范性虚拟仿真实训基地",
+   "C": "持续建设职业教育专业教学资源库",
+   "D": "取消所有线下教学"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "11项重点任务中有多项涉及教育数字化与信息化，与职业教育数字化转型政策方向一致。",
+  "knowledgePoints": [
+   "职教数字化",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6892671.htm",
+  "publishDate": "2023-07-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyId": "P-31",
+  "catalogId": "P-31",
+  "attributionConfirmed": true,
+  "subCategory": "现代职业教育体系建设",
+  "sourceDocument": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceArticle": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "VPOL-000046",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "single",
+  "question": "《关于加快推进现代职业教育体系建设改革重点任务的通知》发布的重点任务共有：",
+  "options": {
+   "A": "11项",
+   "B": "5项",
+   "C": "20项",
+   "D": "50项"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "教育部2023年7月发布11项现代职业教育体系建设改革重点任务（教职成厅函〔2023〕20号）。",
+  "knowledgePoints": [
+   "11项重点任务",
+   "重点任务通知"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6892671.htm",
+  "publishDate": "2023-07-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "policyId": "P-31",
+  "catalogId": "P-31",
+  "attributionConfirmed": true,
+  "subCategory": "现代职业教育体系建设",
+  "sourceDocument": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceArticle": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "VPOL-000047",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "11项现代职业教育体系建设改革重点任务包括：",
+  "options": {
+   "A": "打造市域产教联合体、打造行业产教融合共同体",
+   "B": "建设开放型区域产教融合实践中心",
+   "C": "建设职业教育信息化标杆学校、示范性虚拟仿真实训基地",
+   "D": "全面取消中等职业学校"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "11项任务涵盖联合体、共同体、实践中心、资源库、信息化标杆学校、虚仿基地、一流核心课程、优质教材、典型生产实践项目、国际标准资源装备、国际化水平职业学校。",
+  "knowledgePoints": [
+   "重点任务清单",
+   "重点任务通知"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6892671.htm",
+  "publishDate": "2023-07-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "policyId": "P-31",
+  "catalogId": "P-31",
+  "attributionConfirmed": true,
+  "subCategory": "现代职业教育体系建设",
+  "sourceDocument": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceArticle": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "VPOL-000048",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "按照重点任务通知，到2025年建成的相关目标包括：",
+  "options": {
+   "A": "300个左右全国性开放型区域产教融合实践中心",
+   "B": "1000门左右全国性职业教育一流核心课程",
+   "C": "200个全国性校企合作典型生产实践项目",
+   "D": "300所左右具有较高国际化水平的职业学校"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "通知对上述任务分别提出了到2025年的具体建设目标，还有2000种左右优质教材、300所左右信息化标杆学校等。",
+  "knowledgePoints": [
+   "建设目标",
+   "重点任务通知"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6892671.htm",
+  "publishDate": "2023-07-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "policyId": "P-31",
+  "catalogId": "P-31",
+  "attributionConfirmed": true,
+  "subCategory": "现代职业教育体系建设",
+  "sourceDocument": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceArticle": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知（教职成厅函〔2023〕20号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ }
+]

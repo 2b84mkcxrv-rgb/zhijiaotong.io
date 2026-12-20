@@ -34,6 +34,10 @@ export default function QuestionList() {
     done: params.get('done') || 'all',
     wrong: params.get('wrong') || 'all',
     fav: params.get('fav') || 'all',
+    star: params.get('star') || 'all',
+    sub: params.get('sub') || 'all',
+    classic: params.get('classic') || 'all',
+    policyId: params.get('policyId') || 'all',
   };
   const setF = (k: string, v: string) => {
     const p = new URLSearchParams(params);
@@ -47,6 +51,7 @@ export default function QuestionList() {
   const years = useMemo(() => [...new Set(data.questions.map((q) => q.publishDate.slice(0, 4)))].sort().reverse(), [data.questions]);
   const policies = useMemo(() => [...new Set(data.questions.map((q) => q.policyName || q.source))].sort(), [data.questions]);
   const categories = useMemo(() => [...new Set(data.questions.map((q) => q.category))], [data.questions]);
+  const subCats = useMemo(() => [...new Set(data.questions.map((q) => q.subCategory || '').filter(Boolean))].sort(), [data.questions]);
 
   const list = useMemo(() => data.questions.filter((q) => {
     if (f.source !== 'all' && !q.id.startsWith(`${PREFIX[f.source] || '###'}-`)) return false;
@@ -61,6 +66,10 @@ export default function QuestionList() {
     if (f.wrong === 'yes' && !wrongIds.has(q.id)) return false;
     if (f.wrong === 'no' && wrongIds.has(q.id)) return false;
     if (f.fav === 'yes' && !favIds.has(q.id)) return false;
+    if (f.star !== 'all' && (q.examFrequency || 3) < Number(f.star)) return false;
+    if (f.sub !== 'all' && (q.subCategory || '') !== f.sub) return false;
+    if (f.classic === 'yes' && q.classicQuestion !== true) return false;
+    if (f.policyId !== 'all' && (q.policyId || '') !== f.policyId) return false;
     if (f.q.trim()) {
       const k = f.q.trim().toLowerCase();
       const blob = `${q.question} ${q.explanation} ${q.knowledgePoints.join(' ')} ${q.source} ${q.id} ${Object.values(q.options).join(' ')}`.toLowerCase();
@@ -117,6 +126,15 @@ export default function QuestionList() {
         <FilterRow label="是否已做" value={f.done} options={[['all', '全部'], ['done', '已做'], ['undone', '未做']]} onChange={(v) => setF('done', v)} />
         <FilterRow label="错题" value={f.wrong} options={[['all', '全部'], ['yes', '仅错题'], ['no', '排除错题']]} onChange={(v) => setF('wrong', v)} />
         <FilterRow label="收藏" value={f.fav} options={[['all', '全部'], ['yes', '仅收藏']]} onChange={(v) => setF('fav', v)} />
+        <FilterRow label="常考星级" value={f.star} options={[['all', '全部'], ['5', '只练五星'], ['4', '四星及以上'], ['3', '三星及以上'], ['2', '二星及以上']]} onChange={(v) => setF('star', v)} />
+        <FilterRow label="经典题" value={f.classic} options={[['all', '全部'], ['yes', '仅经典题']]} onChange={(v) => setF('classic', v)} />
+        {subCats.length > 0 && <div className="field mt8">
+          <label className="label">二级分类</label>
+          <select className="select" value={f.sub} onChange={(e) => setF('sub', e.target.value)}>
+            <option value="all">全部二级分类</option>
+            {subCats.map((s) => <option key={s} value={s}>{s}</option>)}
+          </select>
+        </div>}
         <div className="row" style={{ gap: 8 }}>
           <button className="btn sm ghost" onClick={() => setParams(new URLSearchParams(), { replace: true })}><RotateCcw size={14} />重置</button>
           <span className="grow" />
@@ -140,6 +158,9 @@ export default function QuestionList() {
               <Tag color="blue">{q.category}</Tag>
               <Tag>{DIFFICULTY_LABEL[q.difficulty]}</Tag>
               {q.importance === 'high' && <Tag color="red">重点</Tag>}
+              <span className="stars" title={q.examFrequencyLabel}>{'★'.repeat(q.examFrequency || 3)}{'☆'.repeat(5 - (q.examFrequency || 3))}</span>
+              {q.classicQuestion === true && <Tag color="green">经典题</Tag>}
+              {q.subCategory && <Tag>{q.subCategory}</Tag>}
               <span className="grow" />
               <span className="tiny muted">#{i + 1} · {q.id}</span>
             </div>

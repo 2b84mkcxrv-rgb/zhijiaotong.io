@@ -18,6 +18,8 @@ const LINKS = [
   { to: '/stats', icon: BarChart3, name: '我的学习统计', desc: '每日学习记录与掌握情况' },
   { to: '/backup', icon: DatabaseBackup, name: '数据备份与恢复', desc: 'JSON / CSV 导入导出' },
   { to: '/settings', icon: Settings2, name: '网站设置', desc: '每日目标、字体大小' },
+  { to: '/quota', icon: BarChart3, name: '题量管理', desc: '逐份政策题量对照与达标状态' },
+  { to: '/categories', icon: Layers3, name: '九大分类体系', desc: '一级分类与二级分类浏览' },
   { to: '/about', icon: Info, name: '关于网站', desc: '架构、数据与隐私说明' },
 ];
 

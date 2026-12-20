@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import {
   normalizeAnswer, sameAnswer, isCorrect, gradeQuestion, validateQuestion,
-  makeSnapshot, shuffle, calcScore, answerText,
+  makeSnapshot, shuffle, calcScore, answerText, normalizeTextAnswer,
 } from '../src/utils/grading.ts';
 import { checkBackup } from '../src/services/backupService.ts';
 import { toCSV, todayKey, clockLabel, durationLabel, pct } from '../src/utils/format.ts';
@@ -53,6 +53,9 @@ t('validateQuestion 拒绝非法题目', () => {
     options: { A: '甲', B: '乙' }, answer: ['A'], explanation: '解析内容足够长',
     knowledgePoints: ['考点'], difficulty: 'medium', importance: 'high', source: '测试',
     sourceUrl: 'https://example.com', publishDate: '2026-01-01', verified: true, updatedAt: '2026-01-01',
+    policyId: 'P-35', subCategory: '国家法律', sourceDocument: '测试政策', sourceArticle: '第一条',
+    questionOrigin: 'original_derivation', classicQuestion: false,
+    examFrequency: 4, examFrequencyLabel: '四星高频考点', frequencyEvidence: [], starReason: '依据政策核心程度评定',
   };
   assert.equal(validateQuestion(base).length, 0);
   assert.ok(validateQuestion({ ...base, answer: ['Z'] }).length);
@@ -60,6 +63,41 @@ t('validateQuestion 拒绝非法题目', () => {
   assert.ok(validateQuestion({ ...base, type: 'judge', options: { A: '甲', B: '乙' } }).length);
   assert.ok(validateQuestion({ ...base, difficulty: 'impossible' }).length);
   assert.ok(validateQuestion({ ...base, explanation: '' }).length);
+});
+t('填空题：标准答案与等价答案判分', () => {
+  const q = { type: 'blank', answer: ['职业教育法', '中华人民共和国职业教育法'] };
+  assert.equal(gradeQuestion(q, ['职业教育法']), true);
+  assert.equal(gradeQuestion(q, '中华人民共和国职业教育法'), true);
+  assert.equal(gradeQuestion(q, ['职业教育法。']), true, '允许标点差异');
+  assert.equal(gradeQuestion(q, ['教育法']), false, '不等价答案应判错');
+  assert.equal(gradeQuestion(q, ''), false, '空答案应判错');
+  assert.equal(answerText(['职业教育法', '中华人民共和国职业教育法']), '职业教育法 / 中华人民共和国职业教育法');
+  const valid = { ...{ id: 'BLANK-1', category: 'C', subject: 'S', type: 'blank', question: '填写本法名称',
+    answer: ['职业教育法'], explanation: '依据第一条填写本法名称', knowledgePoints: ['名称'],
+    difficulty: 'medium', importance: 'high', source: 'S', sourceUrl: 'https://example.com',
+    publishDate: '2026-01-01', verified: true, updatedAt: '2026-01-01', policyId: '', subCategory: 'C',
+    sourceDocument: 'S', sourceArticle: 'S', questionOrigin: 'original_derivation', classicQuestion: false,
+    examFrequency: 3, examFrequencyLabel: '三星重要考点', frequencyEvidence: [], starReason: '依据原文核心程度评定' } };
+  assert.equal(validateQuestion(valid).length, 0);
+  assert.ok(validateQuestion({ ...valid, options: { A: '甲', B: '乙' } }).length, '填空题不应有选项');
+  assert.ok(validateQuestion({ ...valid, answer: [] }).length, '填空题必须有答案');
+  assert.deepEqual(normalizeTextAnswer(['  职业教育法。', '职业教育法']), ['职业教育法']);
+});
+t('经典题标签资格与星级字段校验', () => {
+  const base = {
+    id: 'CLASSIC-1', category: 'C', subject: 'S', type: 'single', question: '题干内容足够长',
+    options: { A: '甲', B: '乙' }, answer: ['A'], explanation: '详细解析内容',
+    knowledgePoints: ['k'], difficulty: 'medium', importance: 'high', source: 'S',
+    sourceUrl: 'https://example.com', publishDate: '2026-01-01', verified: true, updatedAt: '2026-01-01',
+    policyId: '', subCategory: 'C', sourceDocument: 'S', sourceArticle: 'S',
+    questionOrigin: 'public_original', starReason: '依据政策核心程度评定', frequencyEvidence: [],
+  };
+  assert.ok(validateQuestion({ ...base, classicQuestion: true, examFrequency: 5, examFrequencyLabel: '五星必考重点' }).length,
+    '无可核实来源证据不得标记经典题');
+  assert.ok(validateQuestion({ ...base, classicQuestion: false, examFrequency: 6, examFrequencyLabel: 'x' }).length,
+    '星级必须在 1-5');
+  assert.equal(validateQuestion({ ...base, classicQuestion: false, examFrequency: 5,
+    examFrequencyLabel: '五星必考重点' }).length, 0, '原创题可以有五星，与经典题标签相互独立');
 });
 t('makeSnapshot 生成独立快照', () => {
   const q = { id: 'X', question: '题干', options: { A: '1', B: '2' }, answer: ['A'], type: 'single',

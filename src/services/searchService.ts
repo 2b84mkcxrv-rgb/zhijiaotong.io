@@ -33,7 +33,7 @@ export function buildIndex(data: DataBundle, local: LocalSnapshot): SearchItem[]
   const items: SearchItem[] = [];
   data.questions.forEach((q) => items.push({
     key: `q:${q.id}`, kind: 'question', id: q.id, title: q.question,
-    subtitle: `${q.subject} · ${q.source}`, category: q.category,
+    subtitle: `${q.subject} · ${q.subCategory || ''} · ${q.examFrequencyLabel || ''} · ${q.source}`, category: q.category,
     text: textOf(q), route: `/bank/questions?q=${encodeURIComponent(q.id)}`,
   }));
   data.policies.forEach((p) => items.push({
@@ -58,6 +58,13 @@ export function buildIndex(data: DataBundle, local: LocalSnapshot): SearchItem[]
       text: textOf(it), route: `/study/item/${kind}/${it.id}`,
     }));
   });
+  // 九大分类与二级分类也可被搜到，点击后直接进入对应分类的题目列表
+  data.categories.forEach((c) => items.push({
+    key: `c:${c.id}`, kind: 'info', id: c.id, title: `${c.name} · 分类体系`,
+    subtitle: `${c.description} · 二级分类 ${c.subCategories.length} 个`, category: c.name,
+    text: `${c.name} ${c.description} ${c.subCategories.join(' ')}`,
+    route: `/bank/questions?category=${encodeURIComponent(c.name)}`,
+  }));
   local.notes.forEach((n) => items.push({
     key: `n:${n.id}`, kind: 'note', id: n.id, title: n.title || '无标题笔记',
     subtitle: `${n.kind === 'thought' ? '学习思考' : n.kind === 'point' ? '知识点笔记' : '自由笔记'} · ${n.category}`,

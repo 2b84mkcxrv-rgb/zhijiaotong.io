@@ -269,6 +269,35 @@ try {
     ok('刷新后 IndexedDB 数据表仍可用', typeof notes === 'number');
   });
 
+  await step('题量管理与九大分类体系', async () => {
+    await page.goto(BASE + '#/quota', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=逐份题量对照表');
+    ok('题量管理页加载', (await page.getByText('全站题量对照（真实统计）').count()) > 0);
+    ok('显示 59 条目录与 41 份截图清单', (await page.getByText(/截图清单 41/).count()) > 0);
+    ok('逐份题量对照表存在', (await page.locator('.quota-card').count()) >= 50);
+    ok('如实显示题量未完成', (await page.getByText(/题量未完成/).count()) > 0);
+    ok('显示尚缺题量与独立题库状态', (await page.getByText('尚缺题量').count()) > 0 && (await page.getByText('独立题库已建立').count()) > 0);
+    await page.goto(BASE + '#/categories', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=九大分类体系');
+    ok('九大分类全部显示', (await page.locator('.card .chips').count()) === 9);
+    ok('二级分类可点击', (await page.locator('.chip').count()) >= 100);
+  });
+
+  await step('星级、专项题库与政策详情增强', async () => {
+    await page.goto(BASE + '#/bank/questions?star=5', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=题目列表');
+    ok('星级筛选可用', (await page.locator('.stars').count()) > 0);
+    ok('五星筛选返回题目', (await page.locator('.card.tight').count()) > 0);
+    await page.goto(BASE + '#/bank/questions?policyId=P-35', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=题目列表');
+    ok('政策 ID 专项筛选可用', (await page.locator('.card.tight').count()) > 0);
+    await page.goto(BASE + '#/study/policy/POLICY-001', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=专项题库');
+    ok('政策详情含核心知识点与高频考点', (await page.getByText('核心知识点与高频考点').count()) > 0);
+    ok('政策详情含学习进度与答题统计', (await page.getByText('学习进度与答题统计').count()) > 0);
+    ok('政策详情含重要数字与易混内容', (await page.getByText('重要数字与时间').count()) > 0 && (await page.getByText('易混内容').count()) > 0);
+  });
+
   await step('桌面宽屏响应式', async () => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto(BASE + '#/bank', { waitUntil: 'networkidle' });

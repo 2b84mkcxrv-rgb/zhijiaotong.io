@@ -29,6 +29,8 @@ import Backup from './pages/Backup';
 import Settings from './pages/Settings';
 import About from './pages/About';
 import Announcements from './pages/Announcements';
+import Quota from './pages/Quota';
+import Categories from './pages/Categories';
 
 function Shell() {
   const { loading, loaded, error } = useData();
@@ -70,6 +72,8 @@ function Shell() {
           <Route path="/settings" element={<Settings />} />
           <Route path="/about" element={<About />} />
           <Route path="/announcements" element={<Announcements />} />
+          <Route path="/quota" element={<Quota />} />
+          <Route path="/categories" element={<Categories />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

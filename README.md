@@ -187,6 +187,19 @@ manifest 结构与数量、JSON 顶层数组、必填字段、ID 唯一性、答
 
 题目质量、政策准确性与真实出处优先于题目数量。公共政策均记录来源与发布时间，有效性 / 修订 / 废止状态单独标注，不凭发布时间判断；未核实内容明确标注「待核实」，不作为正式考试题；不编造政策文件、领导人讲话或官方原文。
 
-## 八、测试
+## 八、第二轮需求：完整目录与题量管理
 
-见 [TEST_REPORT.md](TEST_REPORT.md)，含 26 条最终验收标准逐项对照。
+- `public/data/categories.json`：九大一级分类 + 108 个二级分类（`/categories` 页可浏览、点击即筛题）。
+- `public/data/policies_catalog.json`：41 份截图资料 + 18 份其他重要政策，含政策 ID、发布机关、日期、文号、原文状态、核验状态、最低题量、有效题量、星级分布、独立题库路径。重复的同一政策复用已有 `POLICY-*` ID，不重复建库。
+- `public/data/policies/catalog_policies.json`：为目录中尚无政策记录的条目生成独立详情页数据；无法核实的标 `unverified`，不编造文号与链接。
+- `public/data/questions/policies/<ID>.json`：每份政策一个独立题库文件，按唯一题目 ID 归属，禁止跨政策凑数；综合模拟考试抽题不重复计入。
+- 题目标准字段：`policyId`、`subCategory`、`sourceDocument`、`sourceArticle`、`questionOrigin`、`classicQuestion`、`examFrequency`(1—5)、`examFrequencyLabel`、`frequencyEvidence`、`starReason`、`verified`。经典题标签仅在有可核实原题来源证据时显示，其余题目不显示任何来源标签。
+- 填空题：支持标准答案与等价答案（空白/标点归一化），答题页可输入。
+- `/quota` 题量管理页：逐份显示最低题量、当前有效题量、尚缺、经典题、五星至一星数量、知识点覆盖、原文核验状态、独立题库与达标状态；未达标明确显示「未完成」，不以全站总题量掩盖。
+- `/study/policy/<ID>` 政策详情页扩展至 17 项要素（核心知识点、高频考点、重要数字、易混内容、专项题库、学习进度、答题统计、错题、收藏、个人笔记等）。
+
+检查报告见 [CHECK_REPORT.md](CHECK_REPORT.md)（含 41 份清单与逐份题量对照表），真实数字交付报告见 [DELIVERY_REPORT.md](DELIVERY_REPORT.md)（含尚未完成项与所需资料）。
+
+## 九、测试
+
+见 [TEST_REPORT.md](TEST_REPORT.md)，含原 26 条最终验收标准逐项对照。

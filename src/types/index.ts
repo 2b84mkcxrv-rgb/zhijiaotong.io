@@ -2,7 +2,7 @@
  * 公共数据结构（JSON 文件）与本地数据结构（IndexedDB）分离
  */
 
-export type QuestionType = 'single' | 'multiple' | 'judge' | 'indefinite';
+export type QuestionType = 'single' | 'multiple' | 'judge' | 'indefinite' | 'blank';
 export type Difficulty = 'easy' | 'medium' | 'hard';
 export type Importance = 'low' | 'medium' | 'high';
 
@@ -29,6 +29,71 @@ export interface Question {
   policyName?: string;
   chapter?: string;
   status?: 'current' | 'amended' | 'abolished' | 'unverified';
+
+  /* ---- 题目标准结构（需求第十二节）---- */
+  /** 所属政策目录 ID；分类题为空串 */
+  policyId?: string;
+  catalogId?: string;
+  attributionConfirmed?: boolean;
+  subCategory?: string;
+  sourceDocument?: string;
+  sourceArticle?: string;
+  /** 来源类型：本站一律为原创/原文推导，仅核实的公开原题可标 classic */
+  questionOrigin?: string;
+  classicQuestion?: boolean;
+  /** 常考星级 1—5 */
+  examFrequency?: number;
+  examFrequencyLabel?: string;
+  frequencyEvidence?: string[];
+  starReason?: string;
+  star?: number;
+}
+
+/** 九大分类与二级分类 */
+export interface CategoryNode {
+  id: string;
+  name: string;
+  icon: string;
+  order: number;
+  description: string;
+  subCategories: string[];
+}
+
+/** 政策目录 / 题量对照条目 */
+export interface PolicyCatalogEntry {
+  id: string;
+  no: number;
+  name: string;
+  date: string;
+  minQuestions: number;
+  quotaSource: 'screenshot' | 'autonomous' | 'additional';
+  quotaConfirmed: boolean;
+  linkedPolicyId: string;
+  category: string;
+  subCategory: string;
+  issuingDepartment: string;
+  documentNumber: string;
+  sourceUrl: string;
+  originalFile: string;
+  originalHtml: string;
+  originalStatus: string;
+  verified: boolean;
+  status: 'current' | 'amended' | 'abolished' | 'unverified';
+  summary: string;
+  keyPoints: string[];
+  importantNumbers: string[];
+  confusable: string[];
+  note: string;
+  bankPath: string;
+  detailPath: string;
+  questionCount: number;
+  effectiveQuestionCount: number;
+  classicCount: number;
+  starCounts: Record<string, number>;
+  knowledgeCoverage: string[];
+  hasIndependentBank: boolean;
+  lastChecked: string;
+  isAdditional?: boolean;
 }
 
 /** 政策文件 */
@@ -136,7 +201,9 @@ export type SourceKind =
   | 'speeches'
   | 'knowledge'
   | 'exams'
-  | 'news';
+  | 'news'
+  | 'categories'
+  | 'catalog';
 
 export interface ManifestSource {
   id: string;
@@ -160,6 +227,17 @@ export interface Manifest {
   /** 一级分类定义（用于题库页分类树） */
   categories: { id: string; name: string; icon: string; description: string }[];
   sources: ManifestSource[];
+  /** 九大分类树 */
+  categoryTree?: { id: string; name: string; subCategories: string[] }[];
+  /** 题量统计摘要（由构建脚本生成） */
+  quotaSummary?: {
+    policyTotal: number;
+    quotaConfirmedCount: number;
+    quotaPendingCount: number;
+    minQuestionsTotal: number;
+    autonomousQuestionsTotal: number;
+    effectiveQuestionsTotal: number;
+  };
 }
 
 export type DataBundle = {
@@ -172,6 +250,8 @@ export type DataBundle = {
   knowledge: InfoItem[];
   exams: MockExamTemplate[];
   news: Announcement[];
+  categories: CategoryNode[];
+  catalog: PolicyCatalogEntry[];
 };
 
 /* ---------------- 本地数据（IndexedDB） ---------------- */

@@ -158,6 +158,10 @@ def main():
     print(f'资料总数: {sum(len(v) for v in CONTENT.values())}')
     print(f'数据集: {len(manifest["sources"])} 个 | 数据版本 {VERSION}')
 
+    # 完整目录（分类 / 41 份政策 / 题量对照 / 政策独立题库 / 题目标准字段回填）
+    import build_catalog
+    build_catalog.build()
+
 
 if __name__ == '__main__':
     main()

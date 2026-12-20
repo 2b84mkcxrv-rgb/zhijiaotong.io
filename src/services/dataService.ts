@@ -25,7 +25,7 @@ export interface DataState {
 
 const emptyBundle = (): DataBundle => ({
   questions: [], policies: [], theory: [], people: [], current_affairs: [],
-  speeches: [], knowledge: [], exams: [], news: [],
+  speeches: [], knowledge: [], exams: [], news: [], categories: [], catalog: [],
 });
 
 let state: DataState = {
@@ -57,11 +57,26 @@ function validateRecord(kind: string, r: unknown): string[] {
   if (!r || typeof r !== 'object') return ['不是对象'];
   const o = r as Record<string, unknown>;
   if (typeof o.id !== 'string' || !o.id) errs.push('缺少 id');
+  if (kind === 'categories') {
+    if (typeof o.name !== 'string' || !o.name) errs.push('缺少 name');
+    if (!Array.isArray(o.subCategories)) errs.push('缺少 subCategories 数组');
+    return errs;
+  }
+  if (kind === 'catalog') {
+    if (typeof o.name !== 'string' || !o.name) errs.push('缺少 name');
+    if (typeof o.minQuestions !== 'number') errs.push('缺少 minQuestions');
+    if (typeof o.quotaConfirmed !== 'boolean') errs.push('缺少 quotaConfirmed');
+    if (typeof o.bankPath !== 'string' || !o.bankPath) errs.push('缺少 bankPath');
+    return errs;
+  }
   const titleField = kind === 'people' ? 'name' : 'title';
   if (typeof o[titleField] !== 'string' || !o[titleField]) errs.push(`缺少 ${titleField}`);
   if (typeof o.category !== 'string' || !o.category) errs.push('缺少 category');
   if (kind === 'policies') {
     for (const k of ['issuingDepartment', 'publishDate', 'sourceUrl', 'summary', 'status']) {
+      // 未核验政策允许缺少发布日期/官方链接，但必须标记 unverified，不允许伪造
+      if ((o[k] === undefined || o[k] === null || o[k] === '') &&
+          (k === 'publishDate' || k === 'sourceUrl') && o.status === 'unverified' && o.verified === false) continue;
       if (o[k] === undefined || o[k] === null || o[k] === '') errs.push(`缺少 ${k}`);
     }
     if (o.verified === false && o.status !== 'unverified') errs.push('未核实政策应标记 status: unverified');
@@ -173,6 +188,23 @@ export function articleById(kind: 'theory' | 'people' | 'current_affairs' | 'spe
 }
 export function mockTemplates(): MockExamTemplate[] { return state.data.exams; }
 export function announcements(): Announcement[] { return state.data.news; }
+export function categoryTree() { return state.data.categories; }
+export function catalogEntries(): import('../types').PolicyCatalogEntry[] { return state.data.catalog; }
+export function catalogById(id: string) { return state.data.catalog.find((c) => c.id === id); }
+/** 政策目录条目对应的独立详情页 ID */
+export function detailPolicyId(c: import('../types').PolicyCatalogEntry): string {
+  return c.linkedPolicyId || c.id;
+}
+
+/** 按需加载某份政策的独立题库文件（不进入全站题目索引，避免同 ID 重复计数） */
+export async function loadPolicyBank(id: string): Promise<Question[]> {
+  const c = catalogById(id);
+  if (!c) return [];
+  const res = await fetch(dataUrl(`data/${c.bankPath}`), { cache: 'no-cache' });
+  if (!res.ok) return [];
+  const rows = await res.json();
+  return Array.isArray(rows) ? rows : [];
+}
 
 /** 搜索用的可序列化文本 */
 export function recordText(r: unknown): string {

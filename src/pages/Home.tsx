@@ -85,6 +85,40 @@ export default function Home() {
         <button className="quick" onClick={() => nav('/search')}><span className="qi"><Search size={20} /></span>题目搜索</button>
       </div>
 
+      <SectionTitle title="九大分类" more="分类体系" onMore={() => nav('/categories')} />
+      <div className="chips mb12">
+        {data.categories.map((c) => (
+          <button key={c.id} className="chip" onClick={() => nav(`/bank/questions?category=${encodeURIComponent(c.name)}`)}>
+            {c.name} <span className="tiny muted">{data.questions.filter((q) => q.category === c.name).length}</span>
+          </button>
+        ))}
+      </div>
+
+      <SectionTitle title="专项练习与考试" more="题量管理" onMore={() => nav('/quota')} />
+      <div className="quick-grid">
+        <button className="quick" onClick={() => nav('/bank/questions?star=5')}><span className="qi"><Flame size={20} /></span>五星重点题</button>
+        <button className="quick" onClick={() => nav('/bank/questions?classic=yes')}><span className="qi"><FileText size={20} /></span>经典题</button>
+        <button className="quick" onClick={() => nav('/study')}><span className="qi"><Layers3 size={20} /></span>政策专项</button>
+        <button className="quick" onClick={() => nav('/exam')}><span className="qi"><BookOpenCheck size={20} /></span>综合模拟考试</button>
+        <button className="quick" onClick={() => nav('/notes')}><span className="qi"><Search size={20} /></span>我的笔记本</button>
+        <button className="quick" onClick={() => nav('/stats')}><span className="qi"><ShieldCheck size={20} /></span>学习统计</button>
+        <button className="quick" onClick={() => nav('/quota')}><span className="qi"><Layers3 size={20} /></span>题量管理</button>
+        <button className="quick" onClick={() => nav('/categories')}><span className="qi"><Bookmark size={20} /></span>分类体系</button>
+      </div>
+
+      {local.answers.length > 0 && <>
+        <SectionTitle title="最近学习" more="答题统计" onMore={() => nav('/stats')} />
+        <div className="card tight mb12">
+          {local.answers.slice(-3).reverse().map((a) => (
+            <div className="row small mb8" key={a.id} style={{ gap: 8 }}>
+              <Tag color={a.correct ? 'green' : 'red'}>{a.correct ? '答对' : '答错'}</Tag>
+              <span className="grow ellipsis">{a.snapshot?.question || a.questionId}</span>
+              <button className="btn sm ghost" onClick={() => nav(`/bank/questions?q=${a.questionId}`)}>查看</button>
+            </div>
+          ))}
+        </div>
+      </>}
+
       <SectionTitle title="每日学习" more="学习计划" onMore={() => nav('/plans')} />
       <div className="card">
         <div className="row between mb8">
@@ -121,13 +155,18 @@ export default function Home() {
       })}
 
       <SectionTitle title="最新政策" more="备考中心" onMore={() => nav('/study')} />
-      {data.policies.slice(0, 4).map((p) => (
-        <div className="list-item" key={p.id} style={{ cursor: 'pointer' }} onClick={() => nav(`/study/policy/${p.id}`)}>
+      {(data.catalog.length ? data.catalog.filter((c) => !c.isAdditional).slice(0, 5) : []).map((c) => (
+        <div className="list-item" key={c.id} style={{ cursor: 'pointer' }} onClick={() => nav(c.detailPath)}>
           <span className="brand-mark" style={{ width: 34, height: 34, background: 'var(--blue)' }}><FileText size={16} /></span>
           <div className="grow">
-            <div className="bold clamp2">{p.title}</div>
-            <div className="small muted mt8">{p.issuingDepartment} · {dateLabel(p.publishDate)}</div>
-            <div className="row wrap mt8" style={{ gap: 6 }}><Tag color="orange">{p.category}</Tag>{p.originalAvailable && <Tag color="green">已收录原文</Tag>}</div>
+            <div className="bold clamp2">{c.name}</div>
+            <div className="small muted mt8">{c.issuingDepartment} · {dateLabel(c.date)}</div>
+            <div className="row wrap mt8" style={{ gap: 6 }}>
+              <Tag color="orange">{c.category}</Tag>
+              <Tag color="blue">题库 {c.effectiveQuestionCount} / {c.quotaConfirmed ? c.minQuestions : '待确认'} 题</Tag>
+              {c.originalStatus === 'verified' ? <Tag color="green">已收录原文</Tag> : <Tag color="orange">原文待核实</Tag>}
+              {c.quotaConfirmed && c.effectiveQuestionCount < c.minQuestions && <Tag color="red">题量未完成</Tag>}
+            </div>
           </div>
           <ChevronRight size={17} color="var(--muted)" />
         </div>

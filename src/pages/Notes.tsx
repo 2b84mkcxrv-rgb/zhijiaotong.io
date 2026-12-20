@@ -5,6 +5,7 @@ import { useLocal } from '../hooks/useAppData';
 import { Empty, Tag, Modal, Confirm, toast } from '../components/ui';
 import { saveNote, deleteNote } from '../services/localService';
 import { uid, dateTimeLabel, todayKey } from '../utils/format';
+import { catalogEntries } from '../services/dataService';
 import type { NoteKind, NoteRecord } from '../types';
 
 const KINDS: { id: NoteKind | 'all'; name: string }[] = [
@@ -20,14 +21,17 @@ export default function Notes() {
   const [kind, setKind] = useState<NoteKind | 'all'>('all');
   const [kw, setKw] = useState('');
   const [cat, setCat] = useState('all');
+  const linked = params.get('linked') || '';
+  const linkedCatalogId = useMemo(() => catalogEntries().find((x) => x.linkedPolicyId === linked)?.id || '', [linked]);
   const [edit, setEdit] = useState<NoteRecord | null>(null);
   const [del, setDel] = useState<string | null>(null);
 
   const cats = useMemo(() => ['all', ...new Set(local.notes.map((n) => n.category).filter(Boolean))], [local.notes]);
   const list = useMemo(() => local.notes.filter((n) =>
     (kind === 'all' || n.kind === kind) && (cat === 'all' || n.category === cat) &&
-    (!kw.trim() || `${n.title} ${n.content} ${n.tags.join(' ')}`.toLowerCase().includes(kw.trim().toLowerCase()))
-  ).slice().sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)), [local.notes, kind, cat, kw]);
+    (!kw.trim() || `${n.title} ${n.content} ${n.tags.join(' ')}`.toLowerCase().includes(kw.trim().toLowerCase())) &&
+    (!linked || n.linkedId === linked || (!!linkedCatalogId && n.linkedId === linkedCatalogId))
+  ).slice().sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)), [local.notes, kind, cat, kw, linked, linkedCatalogId]);
 
   useEffect(() => {
     const id = params.get('edit');
