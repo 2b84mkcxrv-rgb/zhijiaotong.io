@@ -1,0 +1,757 @@
+[
+ {
+  "id": "PSYC-000001",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "皮亚杰把儿童认知发展划分为四个阶段，正确顺序是：",
+  "options": {
+   "A": "感知运动阶段→前运算阶段→具体运算阶段→形式运算阶段",
+   "B": "前运算阶段→感知运动阶段→形式运算阶段→具体运算阶段",
+   "C": "具体运算阶段→前运算阶段→感知运动阶段→形式运算阶段",
+   "D": "感知运动阶段→具体运算阶段→前运算阶段→形式运算阶段"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "四阶段大致对应0—2岁、2—7岁、7—11岁、11岁以上；形式运算阶段出现抽象逻辑思维与假设演绎推理。",
+  "knowledgePoints": [
+   "皮亚杰",
+   "认知发展"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000002",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "维果茨基\"最近发展区\"是指：",
+  "options": {
+   "A": "儿童现有水平与在成人指导或与更有能力同伴合作下可能达到的水平之间的差距",
+   "B": "儿童已经掌握的全部知识",
+   "C": "同一年龄段儿童的平均水平",
+   "D": "智力测验的标准差范围"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "教学应走在发展前面，针对最近发展区提供支架（支架式教学），不断把潜在水平转化为现实水平。",
+  "knowledgePoints": [
+   "维果茨基",
+   "最近发展区"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000003",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "埃里克森人格发展理论中，青少年期（12—18岁）面临的主要冲突是：",
+  "options": {
+   "A": "自我同一性对角色混乱",
+   "B": "勤奋感对自卑感",
+   "C": "信任感对不信任感",
+   "D": "亲密感对孤独感"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "学龄期（6—12岁）为勤奋感对自卑感；青少年期为自我同一性对角色混乱；成年早期为亲密感对孤独感。",
+  "knowledgePoints": [
+   "埃里克森",
+   "人格发展"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000004",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "提出\"试误说\"及准备律、练习律、效果律的心理学家是：",
+  "options": {
+   "A": "桑代克",
+   "B": "斯金纳",
+   "C": "巴甫洛夫",
+   "D": "苛勒"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "桑代克通过\"饿猫开笼\"实验提出学习的联结—试误说，效果律是最重要的学习律。",
+  "knowledgePoints": [
+   "桑代克",
+   "行为主义"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000005",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "斯金纳操作性条件作用理论中，\"撤销厌恶刺激以增加行为发生频率\"属于：",
+  "options": {
+   "A": "负强化",
+   "B": "正强化",
+   "C": "惩罚",
+   "D": "消退"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "负强化是撤销厌恶刺激以提高行为概率；正强化是呈现愉快刺激；惩罚是降低行为概率；消退是无强化导致行为减少。",
+  "knowledgePoints": [
+   "斯金纳",
+   "强化理论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000006",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "班杜拉社会学习理论的核心概念包括：",
+  "options": {
+   "A": "观察学习（模仿学习）",
+   "B": "自我效能感",
+   "C": "替代性强化",
+   "D": "顿悟学习"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "班杜拉强调观察学习、三元交互决定论、自我效能感与替代强化；\"顿悟\"属于苛勒的格式塔学习理论。",
+  "knowledgePoints": [
+   "班杜拉",
+   "社会学习"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000007",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "布鲁纳主张的教学与学习观点是：",
+  "options": {
+   "A": "强调学科基本结构",
+   "B": "提倡发现学习",
+   "C": "重视认知结构",
+   "D": "主张机械接受学习"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "布鲁纳在《教育过程》中强调\"不论我们选教什么学科，务必使学生理解该学科的基本结构\"，并提倡发现学习。",
+  "knowledgePoints": [
+   "布鲁纳",
+   "认知主义"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000008",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "奥苏贝尔提出\"先行组织者\"，其作用是：",
+  "options": {
+   "A": "在学习新材料前呈现引导性材料，帮助建立新旧知识联系",
+   "B": "替代学生独立思考",
+   "C": "增加考试难度",
+   "D": "仅用于课堂纪律管理"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "先行组织者是先于学习任务呈现的、抽象概括水平更高的引导性材料，促进有意义接受学习。",
+  "knowledgePoints": [
+   "奥苏贝尔",
+   "先行组织者"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000009",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "建构主义学习理论的基本观点包括：",
+  "options": {
+   "A": "知识不是对现实的准确表征，需要不断深化",
+   "B": "学习是学习者主动建构意义的过程",
+   "C": "学习具有情境性与社会互动性",
+   "D": "学生是被动接受知识的空容器"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "建构主义强调知识观（动态性）、学习观（主动建构、情境性、社会互动）与学生观（经验世界的丰富性）。",
+  "knowledgePoints": [
+   "建构主义",
+   "学习理论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000010",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "马斯洛需要层次理论中属于\"缺失性需要\"的是：",
+  "options": {
+   "A": "生理需要",
+   "B": "安全需要",
+   "C": "归属与爱的需要、尊重需要",
+   "D": "自我实现需要"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "前四类属于缺失性需要（基本需要），求知、审美与自我实现属于成长性需要。",
+  "knowledgePoints": [
+   "马斯洛",
+   "需要层次"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000011",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "韦纳归因理论把成败归因划分为三个维度，它们是：",
+  "options": {
+   "A": "内部—外部",
+   "B": "稳定—不稳定",
+   "C": "可控—不可控",
+   "D": "简单—复杂"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "韦纳提出内外源、稳定性、可控性三个维度，六因素为能力、努力、任务难度、运气、身心状态、外界环境。",
+  "knowledgePoints": [
+   "韦纳",
+   "归因理论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000012",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "把失败归因于\"努力不够\"通常比归因于\"能力不足\"更有利于：",
+  "options": {
+   "A": "维持后续学习动机",
+   "B": "形成积极的自我效能预期",
+   "C": "促使学生加大努力",
+   "D": "让学生完全放弃努力"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "努力属内部、不稳定、可控因素，归因于努力不足能保持\"可以改变结果\"的期待，保护学习动机。",
+  "knowledgePoints": [
+   "归因与动机",
+   "学习动机"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000013",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "耶克斯—多德森定律表明动机强度与学习效率的关系是：",
+  "options": {
+   "A": "倒U形曲线关系",
+   "B": "任务越难，最佳动机水平越低",
+   "C": "任务越容易，最佳动机水平越高",
+   "D": "动机越强效率必然越高"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "中等强度动机效率最高；任务难度不同，最佳唤醒水平不同，难度越大最佳动机强度越低。",
+  "knowledgePoints": [
+   "耶克斯多德森定律",
+   "学习动机"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000014",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "自我效能感概念由谁提出，其最主要的来源是：",
+  "options": {
+   "A": "班杜拉；个体自身行为的成败经验",
+   "B": "马斯洛；他人的言语劝说",
+   "C": "韦纳；任务难度",
+   "D": "斯金纳；强化次数"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "班杜拉提出自我效能感，影响因素中\"个人自身行为的成败经验\"影响最大。",
+  "knowledgePoints": [
+   "自我效能感",
+   "学习动机"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000015",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "按迁移的性质与方向，学习迁移可分为：",
+  "options": {
+   "A": "正迁移与负迁移",
+   "B": "顺向迁移与逆向迁移",
+   "C": "横向迁移与纵向迁移",
+   "D": "有意迁移与无意迁移"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "常见分类包括正/负、顺向/逆向、水平（横向）/垂直（纵向）、近/远、一般/具体迁移。",
+  "knowledgePoints": [
+   "学习迁移",
+   "分类"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000016",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "贾德通过\"水下击靶\"实验提出的迁移理论是：",
+  "options": {
+   "A": "经验类化说（概括化理论）",
+   "B": "形式训练说",
+   "C": "共同要素说",
+   "D": "认知结构迁移理论"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "贾德认为迁移的关键在于对原理、规则的概括；桑代克提出共同要素说，奥苏贝尔提出认知结构迁移理论。",
+  "knowledgePoints": [
+   "贾德",
+   "迁移理论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000017",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "艾宾浩斯遗忘曲线揭示的遗忘规律是：",
+  "options": {
+   "A": "先快后慢",
+   "B": "先慢后快",
+   "C": "匀速遗忘",
+   "D": "永不遗忘"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "艾宾浩斯以无意义音节为材料发现遗忘在学习之后立即开始，且最初进展快、以后逐渐缓慢，故应及时复习。",
+  "knowledgePoints": [
+   "艾宾浩斯",
+   "遗忘规律"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000018",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "影响遗忘与回忆的常见现象包括：",
+  "options": {
+   "A": "前摄抑制",
+   "B": "倒摄抑制",
+   "C": "系列位置效应（首因/近因效应）",
+   "D": "舌尖现象"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "前摄抑制是先学材料干扰后学材料，倒摄抑制相反；系列位置效应与舌尖现象也是常见记忆现象。",
+  "knowledgePoints": [
+   "记忆",
+   "遗忘"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000019",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "学习策略通常分为：",
+  "options": {
+   "A": "认知策略",
+   "B": "元认知策略",
+   "C": "资源管理策略",
+   "D": "惩罚策略"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "迈克卡等将学习策略分为认知策略（复述、精细加工、组织）、元认知策略（计划、监视、调节）与资源管理策略。",
+  "knowledgePoints": [
+   "学习策略",
+   "分类"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000020",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "影响问题解决的心理因素包括：",
+  "options": {
+   "A": "定势（心向）",
+   "B": "功能固着",
+   "C": "原型启发",
+   "D": "动机强度"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "定势与功能固着可能阻碍也可能促进解决，原型启发是创造性解决问题的关键，动机过强过弱都不利。",
+  "knowledgePoints": [
+   "问题解决",
+   "思维"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000021",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "发散思维（创造性思维的核心）的主要特征有：",
+  "options": {
+   "A": "流畅性",
+   "B": "变通性（灵活性）",
+   "C": "独创性",
+   "D": "单一性"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "吉尔福特把发散思维的流畅性、变通性与独创性作为创造性思维的主要指标。",
+  "knowledgePoints": [
+   "创造性思维",
+   "发散思维"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000022",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "加德纳多元智能理论包含的智能有：",
+  "options": {
+   "A": "语言智能、逻辑—数学智能",
+   "B": "空间智能、身体—动觉智能",
+   "C": "人际智能、内省智能",
+   "D": "唯一的一般智力因素g"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "加德纳提出相对独立的多种智能（含语言、逻辑数学、空间、音乐、身体动觉、人际、内省、自然观察等），反对单一g因素观。",
+  "knowledgePoints": [
+   "加德纳",
+   "多元智能"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000023",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "科尔伯格道德发展理论的三个水平是：",
+  "options": {
+   "A": "前习俗水平",
+   "B": "习俗水平",
+   "C": "后习俗水平",
+   "D": "超习俗水平"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "科尔伯格用道德两难故事法提出三水平六阶段的发展序列。",
+  "knowledgePoints": [
+   "科尔伯格",
+   "道德发展"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000024",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "multiple",
+  "question": "罗杰斯人本主义学习理论主张：",
+  "options": {
+   "A": "以学生为中心",
+   "B": "有意义的自由学习",
+   "C": "教师作为\"促进者\"",
+   "D": "以外部奖惩控制学习"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "罗杰斯强调真诚、无条件积极关注与同感理解，主张非指导性教学与有意义学习。",
+  "knowledgePoints": [
+   "罗杰斯",
+   "人本主义"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "PSYC-000025",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "judge",
+  "question": "判断：程序性知识主要回答\"是什么\"的问题，陈述性知识主要回答\"怎么做\"的问题。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "恰好相反：陈述性知识回答\"是什么、为什么\"，程序性知识回答\"怎么做\"（含智慧技能与动作技能）。",
+  "knowledgePoints": [
+   "知识分类",
+   "知识学习"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ff7a1a" />
+    <meta name="description" content="职教通——职业教育考试刷题与备考学习平台。题库、政策原文、学习笔记、模拟考试，全部本地保存，无需登录。" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.svg" />
+    <title>职教通 · 职业教育考试刷题与备考平台</title>
+    <script>
+      // GitHub Pages 刷新兜底：若由 404.html 重定向携带路径，则还原为 hash 路由
+      (function () {
+        var s = sessionStorage.getItem('zjt_redirect');
+        if (s) {
+          sessionStorage.removeItem('zjt_redirect');
+          if (!location.hash || location.hash === '#/') location.hash = '#' + s;
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

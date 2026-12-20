@@ -1,0 +1,88 @@
+[
+ {
+  "id": "POLICY-I01",
+  "title": "国务院办公厅关于深化产教融合的若干意见",
+  "category": "产教融合文件",
+  "issuingDepartment": "国务院办公厅",
+  "documentNumber": "国办发〔2017〕95号",
+  "publishDate": "2017-12-05",
+  "effectiveDate": "2017-12-05",
+  "summary": "系统部署产教融合，提出将产教融合融入经济转型升级各环节，构建教育和产业统筹融合发展格局。",
+  "keyPoints": [
+   "构建教育和产业统筹融合发展格局",
+   "发挥企业重要主体作用",
+   "推进产教融合人才培养改革"
+  ],
+  "keywords": [
+   "产教融合",
+   "国办发〔2017〕95号"
+  ],
+  "sourceUrl": "https://www.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ },
+ {
+  "id": "POLICY-I02",
+  "title": "建设产教融合型企业实施办法（试行）",
+  "category": "产教融合文件",
+  "issuingDepartment": "国家发展改革委、教育部等",
+  "documentNumber": "发改社会〔2019〕590号",
+  "publishDate": "2019-03-28",
+  "effectiveDate": "2019-03-28",
+  "summary": "明确产教融合型企业的建设培育条件、认证程序与激励措施，落实\"金融+财政+土地+信用\"组合式激励。",
+  "keyPoints": [
+   "产教融合型企业认证制度",
+   "组合式激励与教育费附加抵免",
+   "深化校企协同育人"
+  ],
+  "keywords": [
+   "产教融合型企业",
+   "认证制度",
+   "组合式激励"
+  ],
+  "sourceUrl": "https://www.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ },
+ {
+  "id": "POLICY-I03",
+  "title": "职业教育提质培优行动计划（2020—2023年）",
+  "category": "产教融合文件",
+  "issuingDepartment": "教育部等九部门",
+  "documentNumber": "教职成〔2020〕7号",
+  "publishDate": "2020-09-16",
+  "effectiveDate": "2020-09-16",
+  "summary": "聚焦职业教育提质培优、增值赋能，部署完善职业教育体系、深化产教融合、提升治理能力等任务。",
+  "keyPoints": [
+   "完善现代职业教育体系",
+   "深化产教融合校企合作",
+   "推进职业教育治理能力现代化"
+  ],
+  "keywords": [
+   "提质培优",
+   "增值赋能",
+   "教职成〔2020〕7号"
+  ],
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ }
+]

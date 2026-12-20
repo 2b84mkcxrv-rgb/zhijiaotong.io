@@ -1,0 +1,401 @@
+[
+ {
+  "id": "SPCH-000001",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "single",
+  "question": "2018年9月全国教育大会上，习近平总书记提出教育是：",
+  "options": {
+   "A": "国之大计、党之大计",
+   "B": "立国之本、强国之基",
+   "C": "民生之首、发展之要",
+   "D": "第一生产力"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2018年全国教育大会明确提出\"教育是国之大计、党之大计\"，强调坚持优先发展教育事业。",
+  "knowledgePoints": [
+   "2018全国教育大会",
+   "教育地位"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2018年全国教育大会（新华社公开报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2018-09-10",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000002",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2018年全国教育大会概括的\"九个坚持\"包括：",
+  "options": {
+   "A": "坚持党对教育事业的全面领导，坚持立德树人",
+   "B": "坚持优先发展教育事业，坚持社会主义办学方向",
+   "C": "坚持扎根中国大地办教育，坚持以人民为中心发展教育",
+   "D": "坚持把教师队伍建设作为基础工作"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "\"九个坚持\"还包括\"坚持深化教育改革创新\"\"坚持把服务中华民族伟大复兴作为教育的重要使命\"，是新时代教育发展的重要经验总结。",
+  "knowledgePoints": [
+   "九个坚持",
+   "2018全国教育大会"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2018年全国教育大会（新华社公开报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2018-09-10",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000003",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2021年4月，习近平总书记对职业教育工作作出重要指示，强调职业教育：",
+  "options": {
+   "A": "前途广阔、大有可为",
+   "B": "是国民教育体系和人力资源开发的重要组成部分",
+   "C": "要加快构建现代职业教育体系，培养更多高素质技术技能人才、能工巧匠、大国工匠",
+   "D": "应逐步取消并并入普通教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "2021年全国职业教育大会召开前夕，习近平总书记作出重要指示，强调\"在全面建设社会主义现代化国家新征程中，职业教育前途广阔、大有可为\"。",
+  "knowledgePoints": [
+   "职业教育重要指示",
+   "2021"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2021年习近平总书记对职业教育工作的重要指示（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2021-04-13",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000004",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2021年习近平总书记对职业教育工作的重要指示提出要：",
+  "options": {
+   "A": "坚持党的领导，坚持正确办学方向，坚持立德树人",
+   "B": "优化职业教育类型定位",
+   "C": "深化产教融合、校企合作",
+   "D": "深入推进育人方式、办学模式、管理体制、保障机制改革"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "重要指示同时提出\"稳步发展职业本科教育\"\"建设一批高水平职业院校和专业\"，推动职教高质量发展。",
+  "knowledgePoints": [
+   "职业教育重要指示",
+   "改革方向"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2021年习近平总书记对职业教育工作的重要指示（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2021-04-13",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000005",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "single",
+  "question": "2024年9月全国教育大会上提出的建成教育强国目标年份，以及要正确处理的\"重大关系\"数量是：",
+  "options": {
+   "A": "2035年；五个重大关系",
+   "B": "2035年；三个重大关系",
+   "C": "2025年；五个重大关系",
+   "D": "2050年；四个重大关系"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2024年9月9日至10日全国教育大会在北京召开，习近平总书记出席并讲话，明确到2035年建成教育强国，并阐述需正确处理的五个重大关系。",
+  "knowledgePoints": [
+   "2024全国教育大会",
+   "教育强国"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2024年全国教育大会（新华社公开报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2024-09-10",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000006",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2024年全国教育大会提出建设教育强国要正确处理的\"五个重大关系\"包括：",
+  "options": {
+   "A": "支撑国家战略和满足民生需求",
+   "B": "知识学习和全面发展",
+   "C": "培养人才和满足社会需要",
+   "D": "规范有序和激发活力"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第五个是\"扎根中国大地和借鉴国际经验\"；此外还强调\"以国家战略需求为导向\"与\"处理好五对关系\"。",
+  "knowledgePoints": [
+   "五个重大关系",
+   "2024全国教育大会"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2024年全国教育大会（新华社公开报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2024-09-10",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000007",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2023年5月中央政治局第五次集体学习以\"建设教育强国\"为主题，强调：",
+  "options": {
+   "A": "教育兴则国家兴，教育强则国家强",
+   "B": "建设教育强国是实现高水平科技自立自强的重要支撑",
+   "C": "以教育之强支撑国家之强",
+   "D": "教育应脱离国家战略需求独立发展"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "这次集体学习强调加快建设中国特色社会主义教育强国，以高质量发展服务中国式现代化。",
+  "knowledgePoints": [
+   "教育强国",
+   "2023集体学习"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2023年5月29日中央政治局第五次集体学习（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2023-05-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000008",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2014年教师节前夕提出的\"四有好老师\"标准是：",
+  "options": {
+   "A": "有理想信念",
+   "B": "有道德情操",
+   "C": "有扎实学识",
+   "D": "有仁爱之心"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "2014年9月9日习近平总书记同北京师范大学师生代表座谈时提出\"四有好老师\"标准。",
+  "knowledgePoints": [
+   "四有好老师",
+   "教师队伍建设"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2014年北京师范大学师生座谈会讲话（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2014-09-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000009",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "\"四个引路人\"要求广大教师做学生：",
+  "options": {
+   "A": "锤炼品格的引路人",
+   "B": "学习知识的引路人",
+   "C": "创新思维的引路人",
+   "D": "奉献祖国的引路人"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "2016年9月9日在北京市八一学校看望师生时提出\"四个引路人\"。",
+  "knowledgePoints": [
+   "四个引路人",
+   "教师队伍建设"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2016年北京市八一学校慰问讲话（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2016-09-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000010",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2023年教师节前夕提出的中国特有的教育家精神包括：",
+  "options": {
+   "A": "心有大我、至诚报国的理想信念",
+   "B": "言为士则、行为世范的道德情操",
+   "C": "启智润心、因材施教的育人智慧",
+   "D": "勤学笃行、求是创新的躬耕态度"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "还包括\"乐教爱生、甘于奉献的仁爱之心\"\"胸怀天下、以文化人的弘道追求\"，共六个方面。",
+  "knowledgePoints": [
+   "教育家精神",
+   "教师队伍建设"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2023年致全国优秀教师代表的信（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2023-09-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000011",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "multiple",
+  "question": "2022年8月首届世界职业技术教育发展大会在天津举办，习近平主席致贺信指出：",
+  "options": {
+   "A": "中国积极推动职业教育高质量发展",
+   "B": "支持中外职业教育交流合作",
+   "C": "职业教育与经济社会发展紧密相连",
+   "D": "职业教育应仅限于国内发展"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "贺信强调职业教育与经济社会发展紧密相连，对推动高质量发展、促进就业创业等具有重要意义。",
+  "knowledgePoints": [
+   "世界职业技术教育发展大会",
+   "贺信"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2022年首届世界职业技术教育发展大会贺信（新华社报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2022-08-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000012",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "single",
+  "question": "习近平总书记关于教育的重要论述中反复强调的根本任务是：",
+  "options": {
+   "A": "立德树人",
+   "B": "提高升学率",
+   "C": "扩大办学规模",
+   "D": "发展教育产业"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "立德树人是教育的根本任务，多次出现在全国教育大会、全国职业教育大会及考察高校时的重要讲话中。",
+  "knowledgePoints": [
+   "立德树人",
+   "根本任务"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "新华社公开报道（全国教育大会等）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "SPCH-000013",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "judge",
+  "question": "判断：2021年习近平总书记对职业教育工作的重要指示中明确提出了\"稳步发展职业本科教育\"。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "这一表述在教育部公开报道与《关于推动现代职业教育高质量发展的意见》相关解读中被反复引用。",
+  "knowledgePoints": [
+   "职业本科",
+   "重要指示"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "新华社公开报道（全国教育大会等）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

@@ -1,0 +1,1020 @@
+[
+ {
+  "id": "EDUT-000001",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "教育的本质属性是：",
+  "options": {
+   "A": "有目的地培养人的社会活动",
+   "B": "一切生物的本能活动",
+   "C": "传授知识的单向灌输",
+   "D": "社会生产活动本身"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "教育区别于其他社会现象的根本特征在于\"有目的地培养人\"，这是教育的质的规定性。",
+  "knowledgePoints": [
+   "教育本质",
+   "教育属性"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000002",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "教育的社会属性包括：",
+  "options": {
+   "A": "永恒性",
+   "B": "历史性",
+   "C": "相对独立性",
+   "D": "生物遗传性"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教育的社会属性一般概括为永恒性、历史性、相对独立性（部分教材还列出继承性、长期性、生产性、民族性等）。",
+  "knowledgePoints": [
+   "社会属性",
+   "教育概论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000003",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "教育活动的基本要素通常包括：",
+  "options": {
+   "A": "教育者",
+   "B": "受教育者（学习者）",
+   "C": "教育影响（教育内容与教育手段）",
+   "D": "教育行政部门"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教育者、受教育者、教育影响构成教育活动的基本要素，三者相互联系、相互作用。",
+  "knowledgePoints": [
+   "教育要素",
+   "教育概论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000004",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "按教育功能作用的对象划分，教育功能可分为：",
+  "options": {
+   "A": "个体发展功能（本体功能）",
+   "B": "社会发展功能（派生功能）",
+   "C": "正向功能与负向功能",
+   "D": "显性功能与隐性功能"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "按作用对象分为个体发展功能与社会发展功能；按作用方向分为正向/负向，按呈现形式分为显性/隐性。",
+  "knowledgePoints": [
+   "教育功能",
+   "教育概论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000005",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "我国教育目的的理论基础是：",
+  "options": {
+   "A": "马克思主义关于人的全面发展学说",
+   "B": "实用主义教育理论",
+   "C": "要素主义教育理论",
+   "D": "永恒主义教育理论"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "我国确立教育目的的理论基础是马克思主义关于人的全面发展学说，教育与生产劳动相结合是实现人的全面发展的唯一方法。",
+  "knowledgePoints": [
+   "教育目的",
+   "全面发展"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000006",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "教育目的层次结构由宏观到微观依次为：",
+  "options": {
+   "A": "国家教育目的→各级各类学校培养目标→课程目标→教师教学目标",
+   "B": "教学目标→课程目标→培养目标→教育目的",
+   "C": "培养目标→教育目的→教学目标→课程目标",
+   "D": "课程目标→教学目标→教育目的→培养目标"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "教育目的具有层次性：国家教育目的是最高层次，向下依次为培养目标、课程目标与教学目标。",
+  "knowledgePoints": [
+   "教育目的",
+   "层次结构"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000007",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "素质教育的基本特征包括：",
+  "options": {
+   "A": "面向全体学生",
+   "B": "促进学生全面发展",
+   "C": "促进学生个性发展",
+   "D": "以培养创新精神和实践能力为重点"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "素质教育强调全体性、全面性、基础性、主体性、发展性与创新性，重点在创新精神与实践能力。",
+  "knowledgePoints": [
+   "素质教育",
+   "教育目的"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000008",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "中国近代第一个正式颁布但未实施的学制、第一个正式实施的学制分别是：",
+  "options": {
+   "A": "壬寅学制、癸卯学制",
+   "B": "癸卯学制、壬寅学制",
+   "C": "壬戌学制、癸卯学制",
+   "D": "壬子癸丑学制、壬戌学制"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "1902年\"壬寅学制\"（《钦定学堂章程》）首次颁布但未实施；1904年\"癸卯学制\"（《奏定学堂章程》）是我国第一个正式实施的现代学制。",
+  "knowledgePoints": [
+   "学制沿革",
+   "教育制度"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000009",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "1922年\"壬戌学制\"又称：",
+  "options": {
+   "A": "六三三学制",
+   "B": "癸卯学制",
+   "C": "壬子癸丑学制",
+   "D": "壬寅学制"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "1922年壬戌学制以美国学制为蓝本，采用小学六年、初中三年、高中三年的\"六三三\"分段，沿用影响深远。",
+  "knowledgePoints": [
+   "壬戌学制",
+   "教育制度"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000010",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "我国学校教育制度从层次上看包括：",
+  "options": {
+   "A": "学前教育",
+   "B": "初等教育",
+   "C": "中等教育",
+   "D": "高等教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "我国现行学制包括学前教育、初等教育、中等教育、高等教育四个层次，并有职业教育、成人教育与终身教育体系。",
+  "knowledgePoints": [
+   "学制结构",
+   "教育制度"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000011",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "\"科学性与思想性相统一\"教学原则要求教师：",
+  "options": {
+   "A": "既传授科学知识，又结合知识进行思想品德教育",
+   "B": "只讲思想观点不讲知识",
+   "C": "把课堂完全交给学生",
+   "D": "以考试成绩替代价值引导"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "该原则要求教学以马克思主义为指导，授予学生科学知识并结合知识教学进行思想品德与正确价值观教育。",
+  "knowledgePoints": [
+   "教学原则",
+   "科学性与思想性统一"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000012",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "\"不愤不启，不悱不发\"体现的教学原则是：",
+  "options": {
+   "A": "启发性原则",
+   "B": "直观性原则",
+   "C": "循序渐进原则",
+   "D": "巩固性原则"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "孔子提出\"不愤不启，不悱不发\"，强调调动学生主动性、引导学生独立思考，是启发性原则的思想源头。",
+  "knowledgePoints": [
+   "启发性原则",
+   "教学原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000013",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "\"学不躐等\"\"不陵节而施\"体现的教学原则是：",
+  "options": {
+   "A": "循序渐进原则",
+   "B": "因材施教原则",
+   "C": "量力性原则",
+   "D": "理论联系实际原则"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "《学记》中\"学不躐等\"\"不陵节而施\"要求按知识逻辑顺序与学生发展顺序进行教学，即循序渐进。",
+  "knowledgePoints": [
+   "循序渐进",
+   "教学原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000014",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "常用的教学原则包括：",
+  "options": {
+   "A": "直观性、启发性、巩固性",
+   "B": "循序渐进、因材施教、量力性",
+   "C": "理论联系实际、科学性与思想性统一",
+   "D": "以教师讲授为唯一形式"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "我国中小学常用教学原则即上述八项左右，最后一项不属于教学原则。",
+  "knowledgePoints": [
+   "教学原则体系",
+   "教学原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000015",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "以语言传递为主的教学方法包括：",
+  "options": {
+   "A": "讲授法",
+   "B": "谈话法（问答法）",
+   "C": "讨论法",
+   "D": "演示法"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "讲授、谈话、讨论、读书指导法属于以语言传递为主的方法；演示法、参观法属于以直观感知为主的方法。",
+  "knowledgePoints": [
+   "教学方法",
+   "分类"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000016",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "以实际训练为主的教学方法包括：",
+  "options": {
+   "A": "练习法",
+   "B": "实验法",
+   "C": "实习作业法（实习法）",
+   "D": "情境教学法"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "练习、实验、实习作业、实践活动等以实际训练形成技能技巧为主；情境教学法一般归入以情感陶冶为主的方法。",
+  "knowledgePoints": [
+   "教学方法",
+   "分类"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000017",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "我国最早采用班级授课制的学校与对班级授课制作系统理论论证的教育家分别是：",
+  "options": {
+   "A": "京师同文馆、夸美纽斯",
+   "B": "京师大学堂、赫尔巴特",
+   "C": "南洋公学、杜威",
+   "D": "晓庄师范、陶行知"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "1862年京师同文馆最早采用班级授课制；夸美纽斯在《大教学论》中对班级授课制作了系统理论论证。",
+  "knowledgePoints": [
+   "班级授课制",
+   "教学组织形式"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000018",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "班级授课制的主要优点是：",
+  "options": {
+   "A": "有利于大面积培养人才、提高教学效率",
+   "B": "有利于发挥教师主导作用",
+   "C": "有利于发挥班集体的教育作用",
+   "D": "最便于因材施教、完全照顾个别差异"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "班级授课制效率高、便于管理与集体教育，但难以充分照顾个别差异，这正是其局限性。",
+  "knowledgePoints": [
+   "班级授课制",
+   "优缺点"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000019",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "教学工作的基本环节中，中心环节是：",
+  "options": {
+   "A": "上课",
+   "B": "备课",
+   "C": "作业批改",
+   "D": "学业成绩检查与评定"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "教学工作包括备课、上课、作业布置与批改、课外辅导、学业成绩检查与评定；上课是中心环节，备课是前提。",
+  "knowledgePoints": [
+   "教学环节",
+   "教学实施"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000020",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "德育过程的基本要素中，衡量学生品德形成与否的关键与基础分别是：",
+  "options": {
+   "A": "道德行为是关键，道德认识是基础",
+   "B": "道德认识是关键，道德行为是基础",
+   "C": "道德情感是关键，道德意志是基础",
+   "D": "道德意志是关键，道德情感是基础"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "德育过程是知、情、意、行统一发展的过程，\"知\"是基础，\"行\"是关键和衡量标志。",
+  "knowledgePoints": [
+   "德育过程",
+   "知情意行"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000021",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "\"夫子循循然善诱人，博我以文，约我以礼\"体现的德育原则是：",
+  "options": {
+   "A": "疏导原则",
+   "B": "导向性原则",
+   "C": "知行统一原则",
+   "D": "教育影响一致性与连贯性原则"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "疏导原则即循循善诱、以理服人，从提高学生认识入手调动其主动性。",
+  "knowledgePoints": [
+   "疏导原则",
+   "德育原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000022",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "single",
+  "question": "\"一把钥匙开一把锁\"体现的德育原则是：",
+  "options": {
+   "A": "因材施教原则",
+   "B": "长善救失原则",
+   "C": "尊重学生与严格要求相结合原则",
+   "D": "正面教育与纪律约束相结合原则"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "从学生实际出发，根据年龄特征与个性差异有的放矢地进行教育，即因材施教。",
+  "knowledgePoints": [
+   "因材施教",
+   "德育原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000023",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "常用的德育方法包括：",
+  "options": {
+   "A": "说服教育法、榜样示范法",
+   "B": "实际锻炼法、情感陶冶法",
+   "C": "道德修养法、品德评价法",
+   "D": "标准化考试法"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "中小学常用德育方法主要为上述六类，标准化考试不是德育方法。",
+  "knowledgePoints": [
+   "德育方法",
+   "德育"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000024",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "按课程设计形式与管理主体分类，课程可分为：",
+  "options": {
+   "A": "学科课程与活动课程",
+   "B": "分科课程与综合课程",
+   "C": "国家课程、地方课程与校本课程",
+   "D": "必修课程与选修课程"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "课程类型可按内容属性、组织方式、管理主体、实施要求、呈现方式等作多种划分。",
+  "knowledgePoints": [
+   "课程类型",
+   "课程论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000025",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "新课程改革提出的\"三维目标\"是：",
+  "options": {
+   "A": "知识与技能",
+   "B": "过程与方法",
+   "C": "情感态度与价值观",
+   "D": "分数与升学率"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "三维目标即知识与技能、过程与方法、情感态度与价值观；当前进一步强调核心素养导向。",
+  "knowledgePoints": [
+   "三维目标",
+   "课程改革"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000026",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "按评价功能（时机）划分，教学评价可分为：",
+  "options": {
+   "A": "诊断性评价",
+   "B": "形成性评价",
+   "C": "总结性评价",
+   "D": "相对性评价"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "按评价时机/功能分为诊断性、形成性、总结性；按参照标准分为相对性、绝对性、个体内差异评价。",
+  "knowledgePoints": [
+   "教学评价",
+   "分类"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000027",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "《中小学教师职业道德规范》（2008年修订）的内容包括：",
+  "options": {
+   "A": "爱国守法、爱岗敬业",
+   "B": "关爱学生、教书育人",
+   "C": "为人师表、终身学习",
+   "D": "追求升学率"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "2008年规范共六条：爱国守法、爱岗敬业、关爱学生、教书育人、为人师表、终身学习。",
+  "knowledgePoints": [
+   "教师职业道德",
+   "师德规范"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000028",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "教师劳动的特点包括：",
+  "options": {
+   "A": "复杂性与创造性",
+   "B": "示范性与主体性",
+   "C": "长期性与间接性",
+   "D": "完全标准化与可复制性"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教师劳动具有复杂性、创造性、示范性、长期性、间接性、广延性、主体性等特点。",
+  "knowledgePoints": [
+   "教师劳动",
+   "教师专业发展"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000029",
+  "category": "教育学理论",
+  "subject": "职业教育学",
+  "type": "multiple",
+  "question": "职业教育强调\"工学结合、知行合一\"，其典型教学模式包括：",
+  "options": {
+   "A": "项目教学",
+   "B": "情境教学、模块化教学",
+   "C": "理实一体化教学",
+   "D": "纯理论讲授"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "职业教育倡导行动导向、项目/情境/模块化教学与理实一体化，国家文件亦明确\"普遍开展项目教学、情境教学、模块化教学\"。",
+  "knowledgePoints": [
+   "职业教育教学理论",
+   "教学模式"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000030",
+  "category": "教育学理论",
+  "subject": "职业教育学",
+  "type": "multiple",
+  "question": "职业教育\"岗课赛证\"综合育人中的\"赛\"与\"证\"主要指：",
+  "options": {
+   "A": "职业技能大赛",
+   "B": "职业技能等级证书（以及职业资格证书）",
+   "C": "学科奥赛",
+   "D": "学历证书"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "\"岗\"对应岗位需求、\"课\"对应课程体系、\"赛\"对应职业技能大赛、\"证\"对应职业技能等级证书等。",
+  "knowledgePoints": [
+   "岗课赛证",
+   "职业教育学"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000031",
+  "category": "教育学理论",
+  "subject": "职业教育学",
+  "type": "single",
+  "question": "德国\"双元制\"职业教育中的\"双元\"主要指：",
+  "options": {
+   "A": "企业与职业学校",
+   "B": "理论课与实训课",
+   "C": "政府与学校",
+   "D": "中职与高职"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "双元制指企业与职业学校两个学习场所（双元）协同育人，以企业实践培训为主、学校理论教学为辅。",
+  "knowledgePoints": [
+   "双元制",
+   "比较职业教育"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000032",
+  "category": "教育学理论",
+  "subject": "职业教育学",
+  "type": "multiple",
+  "question": "能力本位教育（CBE）强调：",
+  "options": {
+   "A": "以职业能力培养为核心组织课程与教学",
+   "B": "以知识体系的完整性为唯一标准",
+   "C": "以学员达成可观测的能力目标为评价依据",
+   "D": "以学年制为唯一教学制度"
+  },
+  "answer": [
+   "A",
+   "C"
+  ],
+  "explanation": "CBE（Competency-Based Education）以岗位能力分析为起点，围绕能力目标组织教学内容并据能力达成度评价。",
+  "knowledgePoints": [
+   "能力本位",
+   "职业教育学"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000033",
+  "category": "教育学理论",
+  "subject": "教育学",
+  "type": "judge",
+  "question": "判断：教育具有相对独立性，因此教育可以完全脱离社会政治经济制约。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "相对独立性指教育有自身规律、与社会发展不完全同步，但教育归根结底受社会政治经济制度与生产力水平制约。",
+  "knowledgePoints": [
+   "相对独立性",
+   "教育概论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "EDUT-000034",
+  "category": "教育学理论",
+  "subject": "职业教育学",
+  "type": "judge",
+  "question": "判断：职业教育是与普通教育具有同等重要地位的教育类型，而非普通教育的一个层次。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "这与《职业教育法》第三条及《国家职业教育改革实施方案》的类型定位一致。",
+  "knowledgePoints": [
+   "类型定位",
+   "职业教育学"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育学基本理论（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

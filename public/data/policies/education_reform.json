@@ -1,0 +1,89 @@
+[
+ {
+  "id": "POLICY-R01",
+  "title": "深化新时代教育评价改革总体方案",
+  "category": "职业教育教学改革文件",
+  "issuingDepartment": "中共中央、国务院",
+  "documentNumber": "",
+  "publishDate": "2020-10-12",
+  "effectiveDate": "2020-10-12",
+  "summary": "新中国第一个关于教育评价改革的系统性文件，强调破除\"五唯\"，完善立德树人体制机制。",
+  "keyPoints": [
+   "破除\"五唯\"顽瘴痼疾",
+   "完善不同类型教育评价机制",
+   "强化过程评价、综合评价与增值评价"
+  ],
+  "keywords": [
+   "教育评价改革",
+   "破五唯",
+   "立德树人"
+  ],
+  "sourceUrl": "https://www.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ },
+ {
+  "id": "POLICY-R02",
+  "title": "中国教育现代化2035",
+  "category": "职业教育教学改革文件",
+  "issuingDepartment": "中共中央、国务院",
+  "documentNumber": "",
+  "publishDate": "2019-02-23",
+  "effectiveDate": "2019-02-23",
+  "summary": "面向2035年的教育现代化战略规划，提出推进教育现代化的总体目标、战略任务与实施路径。",
+  "keyPoints": [
+   "到2035年总体实现教育现代化、迈入教育强国行列",
+   "推动各级各类教育高质量发展",
+   "加快教育数字化转型与终身学习体系建设"
+  ],
+  "keywords": [
+   "教育现代化",
+   "2035",
+   "战略规划"
+  ],
+  "sourceUrl": "https://www.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ },
+ {
+  "id": "POLICY-R03",
+  "title": "国家职业教育智慧教育平台建设",
+  "category": "职业教育教学改革文件",
+  "issuingDepartment": "教育部",
+  "documentNumber": "",
+  "publishDate": "2022-03-28",
+  "effectiveDate": "2022-03-28",
+  "summary": "国家智慧教育公共服务平台的重要组成部分，汇聚职业教育优质数字资源，服务教育数字化战略行动。",
+  "keyPoints": [
+   "实施教育数字化战略行动",
+   "推进优质数字资源共建共享",
+   "服务全民终身学习与技能型社会建设"
+  ],
+  "keywords": [
+   "教育数字化",
+   "智慧教育平台",
+   "资源共享"
+  ],
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "originalFile": "",
+  "originalHtml": "",
+  "originalAvailable": false,
+  "relatedQuestionIds": [],
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "sections": []
+ }
+]

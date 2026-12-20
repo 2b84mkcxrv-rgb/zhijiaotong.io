@@ -1,0 +1,1754 @@
+[
+ {
+  "id": "VLAW-000001",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "新修订的《中华人民共和国职业教育法》由哪一届全国人大常委会第几次会议修订通过？",
+  "options": {
+   "A": "十二届全国人大常委会第三十次会议",
+   "B": "十三届全国人大常委会第三十四次会议",
+   "C": "十四届全国人大常委会第二次会议",
+   "D": "十三届全国人大常委会第二十八次会议"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "2022年4月20日，第十三届全国人民代表大会常务委员会第三十四次会议表决通过新修订的职业教育法。",
+  "knowledgePoints": [
+   "修法时间",
+   "立法机关"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000002",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "新修订的《中华人民共和国职业教育法》自何时起施行？",
+  "options": {
+   "A": "2022年4月20日",
+   "B": "2022年5月1日",
+   "C": "2022年9月1日",
+   "D": "2023年1月1日"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "该法第六十九条明确规定\"本法自2022年5月1日起施行\"，即修订通过后十余日即施行。",
+  "knowledgePoints": [
+   "施行时间",
+   "第六十九条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000003",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "《中华人民共和国职业教育法》最初通过的时间和 2022 年修订后的篇章结构分别是？",
+  "options": {
+   "A": "1996年5月15日通过；由五章四十条完善至八章六十九条",
+   "B": "1998年8月29日通过；由八章六十九条修改为五章四十条",
+   "C": "1996年5月15日通过；由六章五十条完善至九章八十条",
+   "D": "2002年12月28日通过；由五章四十条完善至八章六十九条"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "该法1996年5月15日由八届全国人大常委会第十九次会议通过，2022年首次大修，从五章四十条完善为八章六十九条。",
+  "knowledgePoints": [
+   "修法沿革",
+   "篇章结构"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000004",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "新修订的职业教育法第三条对职业教育地位的定位是：",
+  "options": {
+   "A": "职业教育是普通教育的补充",
+   "B": "职业教育是与普通教育具有同等重要地位的教育类型",
+   "C": "职业教育是高等教育的组成部分",
+   "D": "职业教育属于继续教育的一个层次"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "第三条：\"职业教育是与普通教育具有同等重要地位的教育类型\"，首次在法律层面确立职业教育的类型定位。",
+  "knowledgePoints": [
+   "类型定位",
+   "第三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000005",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "依据职业教育法第二条，职业教育包括：",
+  "options": {
+   "A": "职业学校教育",
+   "B": "职业培训",
+   "C": "普通中小学学历教育",
+   "D": "机关事业单位工作人员的专门培训"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第二条规定职业教育\"包括职业学校教育和职业培训\"；机关、事业单位对其工作人员实施的专门培训由法律、行政法规另行规定。",
+  "knowledgePoints": [
+   "职业教育内涵",
+   "第二条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000006",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四条规定的办学要求包括：",
+  "options": {
+   "A": "坚持中国共产党的领导，坚持社会主义办学方向",
+   "B": "坚持立德树人、德技并修",
+   "C": "坚持产教融合、校企合作",
+   "D": "坚持面向市场、促进就业"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第四条明确坚持党的领导、社会主义办学方向、立德树人德技并修、产教融合校企合作、面向市场促进就业、面向实践强化能力、面向人人因材施教。",
+  "knowledgePoints": [
+   "办学方针",
+   "第四条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000007",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四条要求实施职业教育培育的精神包括：",
+  "options": {
+   "A": "劳模精神",
+   "B": "劳动精神",
+   "C": "工匠精神",
+   "D": "企业家精神"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第四条规定培育劳模精神、劳动精神、工匠精神，并进行思想政治教育和职业道德教育。",
+  "knowledgePoints": [
+   "劳模精神",
+   "工匠精神",
+   "第四条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000008",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "依据职业教育法第六条，职业教育实行的管理体制是：",
+  "options": {
+   "A": "政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与",
+   "B": "中央统一管理、部门分工负责",
+   "C": "省级统筹、县级实施、学校自主",
+   "D": "教育部门主管、人社部门协管"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第六条原文：\"职业教育实行政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与。\"",
+  "knowledgePoints": [
+   "管理体制",
+   "第六条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000009",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第八条规定，负责职业教育工作统筹规划、综合协调、宏观管理的是：",
+  "options": {
+   "A": "国务院教育行政部门",
+   "B": "国务院人力资源社会保障行政部门",
+   "C": "省级人民政府",
+   "D": "中华职业教育社"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第八条：国务院建立职业教育工作协调机制；国务院教育行政部门负责职业教育工作的统筹规划、综合协调、宏观管理。",
+  "knowledgePoints": [
+   "部门职责",
+   "第八条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000010",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "按照职业教育法第九条，国家发挥哪一主体的重要办学主体作用？",
+  "options": {
+   "A": "行业组织",
+   "B": "企业",
+   "C": "群团组织",
+   "D": "事业单位"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "第九条：\"国家发挥企业的重要办学主体作用，推动企业深度参与职业教育，鼓励企业举办高质量职业教育。\"",
+  "knowledgePoints": [
+   "企业办学主体",
+   "第九条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000011",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第十一条规定实行的证书制度包括：",
+  "options": {
+   "A": "学历证书及其他学业证书",
+   "B": "培训证书",
+   "C": "职业资格证书和职业技能等级证书",
+   "D": "学位证书"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第十一条：实行学历证书及其他学业证书、培训证书、职业资格证书和职业技能等级证书制度。",
+  "knowledgePoints": [
+   "证书制度",
+   "第十一条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000012",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法规定\"每年5月的第二周\"为：",
+  "options": {
+   "A": "职业教育活动周",
+   "B": "职业技能大赛周",
+   "C": "全民终身学习活动周",
+   "D": "劳动教育宣传周"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第十二条：\"每年5月的第二周为职业教育活动周。\"",
+  "knowledgePoints": [
+   "职业教育活动周",
+   "第十二条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000013",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第十四条关于现代职业教育体系的表述包括：",
+  "options": {
+   "A": "产教深度融合",
+   "B": "职业学校教育和职业培训并重",
+   "C": "职业教育与普通教育相互融通",
+   "D": "不同层次职业教育有效贯通、服务全民终身学习"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第十四条完整表述了现代职业教育体系的五个特征：适应经济社会发展需要、产教深度融合、职业学校教育和职业培训并重、职普相互融通、不同层次有效贯通、服务全民终身学习。",
+  "knowledgePoints": [
+   "现代职业教育体系",
+   "第十四条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000014",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "依据职业教育法第十五条，职业学校教育分为：",
+  "options": {
+   "A": "中等职业学校教育",
+   "B": "高等职业学校教育",
+   "C": "初等职业学校教育",
+   "D": "研究生层次职业教育"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第十五条：\"职业学校教育分为中等职业学校教育、高等职业学校教育。\"",
+  "knowledgePoints": [
+   "职业学校教育层次",
+   "第十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000015",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第十五条规定，高等职业学校教育由哪些机构实施？",
+  "options": {
+   "A": "专科、本科及以上教育层次的高等职业学校",
+   "B": "普通高等学校",
+   "C": "符合条件并纳入高等职业学校序列的技师学院",
+   "D": "仅高职专科学校"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第十五条明确高等职业学校教育由专科、本科及以上教育层次的高等职业学校和普通高等学校实施，符合条件的技师学院可纳入高等职业学校序列。",
+  "knowledgePoints": [
+   "高职教育实施机构",
+   "第十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000016",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "按照职业教育法第十六条，职业培训包括：",
+  "options": {
+   "A": "就业前培训",
+   "B": "在职培训",
+   "C": "再就业培训",
+   "D": "其他职业性培训"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第十六条：\"职业培训包括就业前培训、在职培训、再就业培训及其他职业性培训，可以根据实际情况分级分类实施。\"",
+  "knowledgePoints": [
+   "职业培训分类",
+   "第十六条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000017",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第十七条提出推进建设的机制是：",
+  "options": {
+   "A": "职业教育国家学分银行",
+   "B": "国家资历框架认证中心",
+   "C": "全国统一职业资格考试平台",
+   "D": "职业教育学位授予制度"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第十七条：建立健全学习成果的认证、积累和转换机制，推进职业教育国家学分银行建设，促进职业教育与普通教育的学习成果融通、互认。",
+  "knowledgePoints": [
+   "学分银行",
+   "第十七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000018",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第十八条规定，从事残疾人职业教育的特殊教育教师：",
+  "options": {
+   "A": "按照规定享受特殊教育津贴",
+   "B": "不得兼任其他课程",
+   "C": "必须由残疾人教育机构派遣",
+   "D": "不纳入教师编制"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第十八条末款：\"从事残疾人职业教育的特殊教育教师按照规定享受特殊教育津贴。\"",
+  "knowledgePoints": [
+   "残疾人职业教育",
+   "第十八条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000019",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "依据职业教育法第十九条，普通中小学、普通高等学校可开展的职业教育相关活动有：",
+  "options": {
+   "A": "职业启蒙、职业认知、职业体验",
+   "B": "职业规划指导、劳动教育",
+   "C": "增加职业教育相关教学内容",
+   "D": "独立颁发职业资格证书"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第十九条鼓励和支持普通中小学、普通高等学校增加职业教育相关教学内容，开展职业启蒙、职业认知、职业体验、职业规划指导、劳动教育。",
+  "knowledgePoints": [
+   "职普融通",
+   "职业启蒙",
+   "第十九条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000020",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第二十条规定，组织制定、修订职业教育专业目录的是：",
+  "options": {
+   "A": "国务院教育行政部门会同有关部门",
+   "B": "省级人民政府",
+   "C": "行业组织自主",
+   "D": "人力资源社会保障行政部门单独"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第二十条：国务院教育行政部门会同有关部门根据经济社会发展需要和职业教育特点，组织制定、修订职业教育专业目录。",
+  "knowledgePoints": [
+   "专业目录",
+   "第二十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000021",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第二十一条提出国家采取措施加快培养哪些方面技术技能人才？",
+  "options": {
+   "A": "托育、护理、康养、家政",
+   "B": "先进制造等产业需要的新兴专业",
+   "C": "仅信息技术领域",
+   "D": "仅现代服务业"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第二十一条：大力发展先进制造等产业需要的新兴专业，支持高水平职业学校、专业建设；加快培养托育、护理、康养、家政等方面技术技能人才。",
+  "knowledgePoints": [
+   "紧缺人才",
+   "第二十一条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000022",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第二十二条规定，可以根据县域经济社会发展需要设立职业教育中心学校的是：",
+  "options": {
+   "A": "县级人民政府",
+   "B": "乡镇人民政府",
+   "C": "中等职业学校自行",
+   "D": "省级教育行政部门"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第二十二条：\"县级人民政府可以根据县域经济社会发展的需要，设立职业教育中心学校。\"",
+  "knowledgePoints": [
+   "职业教育中心学校",
+   "第二十二条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000023",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "依据职业教育法第二十四条，关于企业实施职业教育正确的说法是：",
+  "options": {
+   "A": "企业可以设置专职或者兼职实施职业教育的岗位",
+   "B": "企业应当按照国家有关规定实行培训上岗制度",
+   "C": "企业开展职业教育的情况应当纳入企业社会责任报告",
+   "D": "企业无需对准备招用的人员实施职业教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第二十四条要求企业有计划地对本单位职工和准备招用的人员实施职业教育，设置专兼职岗位，实行培训上岗制度，并纳入企业社会责任报告。",
+  "knowledgePoints": [
+   "企业责任",
+   "第二十四条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000024",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第二十五条允许企业以哪些要素举办或者联合举办职业学校、职业培训机构？",
+  "options": {
+   "A": "资本、技术、知识",
+   "B": "设施、设备、场地",
+   "C": "管理",
+   "D": "财政拨款"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第二十五条：\"企业可以利用资本、技术、知识、设施、设备、场地和管理等要素，举办或者联合举办职业学校、职业培训机构。\"",
+  "knowledgePoints": [
+   "企业办学要素",
+   "第二十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000025",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第二十七条规定对认定为产教融合型企业的支持措施包括：",
+  "options": {
+   "A": "金融、财政、土地等支持",
+   "B": "落实教育费附加、地方教育附加减免及其他税费优惠",
+   "C": "对深度参与产教融合、校企合作发挥重要主体作用的企业给予奖励",
+   "D": "直接免除企业所得税"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第二十七条规定给予奖励，对产教融合型企业按规定给予金融、财政、土地等支持，落实教育费附加、地方教育附加减免及其他税费优惠。",
+  "knowledgePoints": [
+   "产教融合型企业",
+   "第二十七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000026",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第二十九条要求建设的实习实训基地特征是：",
+  "options": {
+   "A": "高水平",
+   "B": "专业化",
+   "C": "开放共享",
+   "D": "仅限本校使用"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第二十九条：组织建设高水平、专业化、开放共享的产教融合实习实训基地。",
+  "knowledgePoints": [
+   "实训基地",
+   "第二十九条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000027",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十条明确规定国家推行：",
+  "options": {
+   "A": "中国特色学徒制",
+   "B": "德国双元制",
+   "C": "现代学徒制试点",
+   "D": "企业新型学徒制"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十条：\"国家推行中国特色学徒制，引导企业按照岗位总量的一定比例设立学徒岗位。\"",
+  "knowledgePoints": [
+   "中国特色学徒制",
+   "第三十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000028",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十条要求企业与职业学校联合招收学生、以工学结合方式进行学徒培养时：",
+  "options": {
+   "A": "应当签订学徒培养协议",
+   "B": "只需口头约定",
+   "C": "须报教育部审批",
+   "D": "须由企业单方决定"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十条末款：\"应当签订学徒培养协议。\"",
+  "knowledgePoints": [
+   "学徒培养协议",
+   "第三十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000029",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第三十一条关于教材的表述正确的有：",
+  "options": {
+   "A": "鼓励行业组织、企业等参与职业教育专业教材开发",
+   "B": "将新技术、新工艺、新理念纳入职业学校教材",
+   "C": "可以通过活页式教材等多种方式进行动态更新",
+   "D": "教材一经审定不得更新"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第三十一条鼓励多元主体参与教材开发，纳入新技术新工艺新理念，并可通过活页式教材等动态更新。",
+  "knowledgePoints": [
+   "教材建设",
+   "第三十一条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000030",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十三条规定，设立实施专科层次教育的高等职业学校，审批机关是：",
+  "options": {
+   "A": "省、自治区、直辖市人民政府，报国务院教育行政部门备案",
+   "B": "国务院教育行政部门",
+   "C": "县级以上地方人民政府",
+   "D": "设区的市人民政府"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十三条：中等职业学校由县级以上地方人民政府或者有关部门审批；专科层次高职由省级人民政府审批并报国务院教育行政部门备案；本科及以上层次高职由国务院教育行政部门审批。",
+  "knowledgePoints": [
+   "学校设置审批",
+   "第三十三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000031",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十三条规定，专科层次高等职业学校设置的部分培养高端技术技能人才的专业，经国务院教育行政部门审批后可以：",
+  "options": {
+   "A": "实施本科层次的职业教育",
+   "B": "直接升格为普通本科高校",
+   "C": "授予博士学位",
+   "D": "自主设置研究生专业"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十三条末款明确了符合条件（产教深度融合、办学特色鲜明、培养质量较高）的部分专业可实施本科层次职业教育。",
+  "knowledgePoints": [
+   "职业本科",
+   "第三十三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000032",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十五条规定，公办职业学校实行：",
+  "options": {
+   "A": "中国共产党职业学校基层组织领导的校长负责制",
+   "B": "董事会领导下的校长负责制",
+   "C": "教授治校制度",
+   "D": "举办者直接管理制度"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十五条明确公办职业学校实行中国共产党职业学校基层组织领导的校长负责制；民办职业学校依法健全决策机制并强化党组织政治功能。",
+  "knowledgePoints": [
+   "领导体制",
+   "第三十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000033",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "依据职业教育法第三十六条，职业学校在办学中可以自主开展的活动包括：",
+  "options": {
+   "A": "根据产业需求依法自主设置专业",
+   "B": "依法自主选用或者编写专业课程教材",
+   "C": "在基本学制基础上适当调整修业年限，实行弹性学习制度",
+   "D": "依法自主选聘专业课教师"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第三十六条列举了五项自主权：设置专业、选用或编写教材、设置学习制度与安排教学过程、弹性学习与调整修业年限、选聘专业课教师。",
+  "knowledgePoints": [
+   "办学自主权",
+   "第三十六条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000034",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第三十七条规定，高等职业学校可采取的招生考核方式是：",
+  "options": {
+   "A": "文化素质与职业技能相结合的考核方式",
+   "B": "仅按普通高考成绩录取",
+   "C": "仅由企业推荐免试录取",
+   "D": "仅按职业技能竞赛成绩录取"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十七条：建立符合职业教育特点的考试招生制度，高职可采取文化素质与职业技能相结合的考核方式；对有突出贡献的技术技能人才经考核合格可破格录取。",
+  "knowledgePoints": [
+   "考试招生制度",
+   "第三十七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000035",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四十条列举的校企合作形式包括：",
+  "options": {
+   "A": "共同举办职业教育机构",
+   "B": "组建职业教育集团",
+   "C": "开展订单培养",
+   "D": "与行业企业建立合作机制并签订协议明确权利义务"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "第四十条明确注重产教融合、实行校企合作，列举共同举办机构、组建集团、订单培养以及建立合作机制并签订协议。",
+  "knowledgePoints": [
+   "校企合作",
+   "第四十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000036",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第四十二条规定，职业学校不得以何种名义违法收取费用？",
+  "options": {
+   "A": "介绍工作、安排实习实训",
+   "B": "住宿与教材",
+   "C": "技能培训",
+   "D": "职业技能等级认定"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第四十二条：\"不得以介绍工作、安排实习实训等名义违法收取费用。\"",
+  "knowledgePoints": [
+   "收费规范",
+   "第四十二条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000037",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四十三条规定，职业教育质量评价应当突出就业导向，把哪些作为重要指标？",
+  "options": {
+   "A": "受教育者的职业道德",
+   "B": "技术技能水平",
+   "C": "就业质量",
+   "D": "学校占地面积"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第四十三条：质量评价应突出就业导向，把职业道德、技术技能水平、就业质量作为重要指标，并吸纳行业组织、企业参与评价。",
+  "knowledgePoints": [
+   "质量评价",
+   "第四十三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000038",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四十五条关于职业教育教师培养培训的规定包括：",
+  "options": {
+   "A": "鼓励设立专门的职业教育师范院校",
+   "B": "鼓励行业组织、企业共同参与职业教育教师培养培训",
+   "C": "产教融合型企业、规模以上企业应安排一定比例岗位接纳教师实践",
+   "D": "教师培养培训仅由师范类高校承担"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第四十五条明确建立健全职业教育教师培养培训体系，鼓励设立专门职教师范院校、支持高校设相关专业、行业企业共同参与，并要求产教融合型企业和规模以上企业安排岗位接纳教师实践。",
+  "knowledgePoints": [
+   "教师培养培训",
+   "第四十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000039",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四十六条规定，职业学校的专业课教师（含实习指导教师）应当：",
+  "options": {
+   "A": "具有一定年限的相应工作经历或者实践经验",
+   "B": "达到相应的技术技能水平",
+   "C": "一律具有博士学位",
+   "D": "必须为企业全职在岗人员"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第四十六条要求专业课教师具有一定年限的相应工作经历或实践经验并达到相应技术技能水平；其他有专业知识或特殊技能人员经教育教学能力培训合格可担任专兼职专业课教师。",
+  "knowledgePoints": [
+   "双师型教师",
+   "第四十六条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000040",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第四十七条鼓励职业学校聘请的高技能人才包括：",
+  "options": {
+   "A": "技能大师",
+   "B": "劳动模范、能工巧匠",
+   "C": "非物质文化遗产代表性传承人",
+   "D": "仅院士与教授"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第四十七条：鼓励聘请技能大师、劳动模范、能工巧匠、非遗代表性传承人等高技能人才，通过担任专兼职专业课教师、设立工作室等方式参与人才培养。",
+  "knowledgePoints": [
+   "高技能人才",
+   "第四十七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000041",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第五十条要求，接纳实习的单位对上岗实习的学生应当：",
+  "options": {
+   "A": "签订实习协议",
+   "B": "给予适当的劳动报酬",
+   "C": "保障休息休假、劳动安全卫生保护、参加相关保险等权利",
+   "D": "安排与所学专业无关的实习实训"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第五十条保障学生实习权利，要求签订实习协议并给予适当劳动报酬；第五十条同时禁止安排与所学专业无关的实习实训。",
+  "knowledgePoints": [
+   "学生实习",
+   "第五十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000042",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第五十一条规定，接受高等职业学校教育、学业水平达到国家规定学位标准的，可以：",
+  "options": {
+   "A": "依法申请相应学位",
+   "B": "自动取得学位",
+   "C": "免试攻读研究生",
+   "D": "直接认定专业技术职称"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第五十一条末款为职业本科等高等职业学校教育学生依法申请相应学位提供了法律依据。",
+  "knowledgePoints": [
+   "学位制度",
+   "第五十一条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000043",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第五十三条关于职业学校毕业生平等机会的规定包括：",
+  "options": {
+   "A": "在升学、就业、职业发展等方面与同层次普通学校学生享有平等机会",
+   "B": "用人单位不得设置妨碍职业学校毕业生平等就业、公平竞争的报考录用聘用条件",
+   "C": "事业单位公开招聘中有职业技能等级要求的岗位可适当降低学历要求",
+   "D": "机关事业单位招录一律不得设置学历要求"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "第五十三条确立平等机会，并明确不得设置妨碍平等就业的条件、事业单位有职业技能等级要求的岗位可适当降低学历要求。",
+  "knowledgePoints": [
+   "平等就业",
+   "第五十三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000044",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第五十五条规定，省、自治区、直辖市人民政府应当制定本地区职业学校：",
+  "options": {
+   "A": "生均经费标准或者公用经费标准",
+   "B": "学费统一标准",
+   "C": "教师工资标准",
+   "D": "招生规模上限"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第五十五条要求省级政府制定生均经费标准或公用经费标准，举办者按时足额拨付，且不得以学费、社会服务收入冲抵生均拨款。",
+  "knowledgePoints": [
+   "经费保障",
+   "第五十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000045",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第五十八条规定，企业应当按照职工工资总额一定比例提取和使用：",
+  "options": {
+   "A": "职工教育经费",
+   "B": "职业教育捐赠基金",
+   "C": "失业保险基金",
+   "D": "产学研合作专项经费"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第五十八条：企业应根据国务院规定的标准，按照职工工资总额一定比例提取和使用职工教育经费，其中用于一线职工职业教育的经费应达到国家规定比例。",
+  "knowledgePoints": [
+   "职工教育经费",
+   "第五十八条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000046",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "single",
+  "question": "职业教育法第六十四条规定，企业未依法实施职业教育、提取和使用职工教育经费且拒不改正的：",
+  "options": {
+   "A": "由县级以上人民政府收取其应当承担的职工教育经费，用于职业教育",
+   "B": "直接吊销营业执照",
+   "C": "对企业负责人处以行政拘留",
+   "D": "由学校代为其培训且不收取费用"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第六十四条明确了企业未履行职业教育义务的法律责任：责令改正；拒不改正的，由县级以上人民政府收取其应承担的职工教育经费用于职业教育。",
+  "knowledgePoints": [
+   "法律责任",
+   "第六十四条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000047",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第六十五条规定，职业学校教育教学质量低下或者管理混乱造成严重后果的，可责令：",
+  "options": {
+   "A": "暂停招生、限期整顿",
+   "B": "逾期不整顿或整顿仍不达标的吊销办学许可证或责令停止办学",
+   "C": "立即追究刑事责任",
+   "D": "取消所有学生学籍"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第六十五条规定责令改正、暂停招生、限期整顿，逾期不整顿或经整顿仍达不到要求的吊销办学许可证或责令停止办学。",
+  "knowledgePoints": [
+   "法律责任",
+   "第六十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000048",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "职业教育法第五十三条规定，高等职业学校和实施职业教育的普通高等学校招收职业学校毕业生可以：",
+  "options": {
+   "A": "在招生计划中确定相应比例",
+   "B": "采取单独考试办法",
+   "C": "一律免试录取",
+   "D": "仅限对口专业且不得跨省"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "第五十三条第二款明确\"应当在招生计划中确定相应比例或者采取单独考试办法，专门招收职业学校毕业生\"。",
+  "knowledgePoints": [
+   "升学通道",
+   "第五十三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000049",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据职业教育法第九条，国家鼓励发展多种层次和形式的职业教育，推进多元办学，支持社会力量广泛、平等参与职业教育。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第九条原文如此表述，体现职业教育多元办学格局。",
+  "knowledgePoints": [
+   "多元办学",
+   "第九条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000050",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据职业教育法第三十七条，对有突出贡献的技术技能人才，经考核合格，高等职业学校可以破格录取。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "第三十七条明确规定对有突出贡献的技术技能人才经考核合格可以破格录取。",
+  "knowledgePoints": [
+   "破格录取",
+   "第三十七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000051",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据职业教育法第五十条，职业学校可以通过劳务派遣单位组织、安排、管理学生实习实训。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "第五十条明确\"不得违反相关规定通过人力资源服务机构、劳务派遣单位……组织、安排、管理学生实习实训\"，第六十六条还规定了相应罚则。",
+  "knowledgePoints": [
+   "实习管理",
+   "第五十条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000052",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据职业教育法第五十五条，职业学校举办者可以用学费、社会服务收入冲抵生均拨款。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "第五十五条明确\"不得以学费、社会服务收入冲抵生均拨款\"。",
+  "knowledgePoints": [
+   "经费保障",
+   "第五十五条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（2022年修订）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "policyName": "中华人民共和国职业教育法"
+ },
+ {
+  "id": "VLAW-000053",
+  "category": "职业教育法律法规",
+  "subject": "教育法律法规",
+  "type": "single",
+  "question": "《中华人民共和国教师法》对教师身份的界定是：",
+  "options": {
+   "A": "履行教育教学职责的专业人员",
+   "B": "国家公务员",
+   "C": "事业单位管理人员",
+   "D": "自由职业者"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "《教师法》规定\"教师是履行教育教学职责的专业人员，承担教书育人，培养社会主义事业建设者和接班人、提高民族素质的使命\"。",
+  "knowledgePoints": [
+   "教师法",
+   "教师身份"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育法律法规（教育部法律法规栏目）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "VLAW-000054",
+  "category": "职业教育法律法规",
+  "subject": "教育法律法规",
+  "type": "single",
+  "question": "《中华人民共和国教育法》规定，国家适应社会主义市场经济发展和社会进步的需要，推进教育改革，促进各级各类教育协调发展，建立和完善：",
+  "options": {
+   "A": "终身教育体系",
+   "B": "单一学制体系",
+   "C": "精英教育体系",
+   "D": "仅面向就业的短期培训体系"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "《教育法》提出建立和完善终身教育体系，国家鼓励发展多种形式的教育，促进各级各类教育协调发展。",
+  "knowledgePoints": [
+   "教育法",
+   "终身教育体系"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育法律法规（教育部法律法规栏目）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "VLAW-000055",
+  "category": "职业教育法律法规",
+  "subject": "教育法律法规",
+  "type": "single",
+  "question": "《中华人民共和国民办教育促进法》确立的对民办学校实行的管理制度是：",
+  "options": {
+   "A": "非营利性和营利性分类管理",
+   "B": "一律按营利性企业管理",
+   "C": "一律按事业单位管理",
+   "D": "由举办者自主决定登记性质，无须审批"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2016年修订的《民办教育促进法》确立民办学校举办者可以自主选择设立非营利性或者营利性民办学校，实行分类管理；但不得设立实施义务教育的营利性民办学校。",
+  "knowledgePoints": [
+   "民办教育促进法",
+   "分类管理"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育法律法规（教育部法律法规栏目）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "VLAW-000056",
+  "category": "职业教育法律法规",
+  "subject": "教育法律法规",
+  "type": "multiple",
+  "question": "《中华人民共和国高等教育法》规定，高等学历教育分为：",
+  "options": {
+   "A": "专科教育",
+   "B": "本科教育",
+   "C": "研究生教育",
+   "D": "高中阶段教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "《高等教育法》第十六条规定高等学历教育分为专科教育、本科教育和研究生教育；高等教育则包括学历教育和非学历教育。",
+  "knowledgePoints": [
+   "高等教育法",
+   "教育层次"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育法律法规（教育部法律法规栏目）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "VLAW-000057",
+  "category": "职业教育法律法规",
+  "subject": "教育学",
+  "type": "multiple",
+  "question": "依据《中华人民共和国教育法》，我国教育的基本方针强调教育必须：",
+  "options": {
+   "A": "为社会主义现代化建设服务、为人民服务",
+   "B": "与生产劳动和社会实践相结合",
+   "C": "培养德智体美劳全面发展的社会主义建设者和接班人",
+   "D": "以升学率为唯一评价标准"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "《教育法》规定教育必须为社会主义现代化建设服务、为人民服务，必须与生产劳动和社会实践相结合，培养德智体美劳全面发展的社会主义建设者和接班人。",
+  "knowledgePoints": [
+   "教育方针",
+   "教育法"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育法律法规（教育部法律法规栏目）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

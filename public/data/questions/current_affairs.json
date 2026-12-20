@@ -1,0 +1,481 @@
+[
+ {
+  "id": "CAFF-000001",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "党的二十大报告对教育、科技、人才作出的部署是：",
+  "options": {
+   "A": "首次将教育、科技、人才一体化部署，强调其基础性、战略性支撑作用",
+   "B": "把教育单独列为经济建设内容",
+   "C": "把职业教育并入基础教育章节",
+   "D": "取消教育优先发展战略"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "党的二十大报告以\"实施科教兴国战略，强化现代化建设人才支撑\"为题，对教育、科技、人才进行一体部署。",
+  "knowledgePoints": [
+   "党的二十大",
+   "科教兴国"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "党的二十大报告（新华社公开发布）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2022-10-16",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000002",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "党的二十大明确提出到2035年建成的目标包括：",
+  "options": {
+   "A": "教育强国",
+   "B": "科技强国",
+   "C": "人才强国",
+   "D": "文化弱国"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "党的二十大提出到2035年建成教育强国、科技强国、人才强国等目标，并明确建成教育强国的时间表。",
+  "knowledgePoints": [
+   "2035目标",
+   "党的二十大"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "党的二十大报告（新华社公开发布）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2022-10-16",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000003",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "我国\"十五五\"规划期是：",
+  "options": {
+   "A": "2026—2030年",
+   "B": "2021—2025年",
+   "C": "2031—2035年",
+   "D": "2016—2020年"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2026年是\"十五五\"开局之年；\"十四五\"规划期为2021—2025年。",
+  "knowledgePoints": [
+   "十五五",
+   "国家规划"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国家公开文件与权威媒体报道",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000004",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "新发展理念的内容是：",
+  "options": {
+   "A": "创新、协调、绿色、开放、共享",
+   "B": "富强、民主、文明、和谐",
+   "C": "自由、平等、公正、法治",
+   "D": "爱国、敬业、诚信、友善"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "创新、协调、绿色、开放、共享的新发展理念是习近平经济思想的重要内容；后三项分别为社会主义核心价值观的不同层面。",
+  "knowledgePoints": [
+   "新发展理念",
+   "国家政策"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国家公开文件与权威媒体报道",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000005",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "\"新质生产力\"这一重大概念首次提出的时间与场合是：",
+  "options": {
+   "A": "2023年9月，习近平总书记在黑龙江考察调研时",
+   "B": "2022年10月，党的二十大",
+   "C": "2025年1月，教育强国纲要发布",
+   "D": "2019年2月，职教20条发布"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2023年9月习近平总书记在黑龙江考察时首次提出\"新质生产力\"，此后在中央政治局集体学习等场合系统阐释。",
+  "knowledgePoints": [
+   "新质生产力",
+   "科技创新"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国家公开文件与权威媒体报道",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000006",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "中国式现代化的中国特色包括：",
+  "options": {
+   "A": "人口规模巨大的现代化",
+   "B": "全体人民共同富裕的现代化",
+   "C": "物质文明和精神文明相协调的现代化",
+   "D": "人与自然和谐共生的现代化、走和平发展道路的现代化"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "党的二十大概括了中国式现代化五个方面的中国特色。",
+  "knowledgePoints": [
+   "中国式现代化",
+   "党的二十大"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "党的二十大报告（新华社公开发布）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2022-10-16",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000007",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "《教育强国建设规划纲要（2024—2035年）》的印发机关与公开发布时间是：",
+  "options": {
+   "A": "中共中央、国务院；2025年1月",
+   "B": "教育部；2023年7月",
+   "C": "国务院办公厅；2022年12月",
+   "D": "全国人大常委会；2022年4月"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2025年1月19日新华社报道：近日中共中央、国务院印发《教育强国建设规划纲要（2024—2035年）》。",
+  "knowledgePoints": [
+   "教育强国纲要",
+   "时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育强国建设规划纲要（2024—2035年）",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "publishDate": "2025-01-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000008",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "《教育强国建设规划纲要（2024—2035年）》\"两步走\"安排是：",
+  "options": {
+   "A": "到2027年教育强国建设取得重要阶段性成效",
+   "B": "到2035年建成教育强国",
+   "C": "到2025年全面建成教育强国",
+   "D": "到2050年基本实现教育现代化"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "纲要坚持远近结合，分2027、2035年\"两步走\"，共11部分，对应总体要求、\"八大体系\"、综合改革和组织实施。",
+  "knowledgePoints": [
+   "两步走",
+   "教育强国纲要"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育强国建设规划纲要（2024—2035年）",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "publishDate": "2025-01-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000009",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "《教育强国建设规划纲要（2024—2035年）》提出的教育\"三大属性\"是：",
+  "options": {
+   "A": "政治属性",
+   "B": "人民属性",
+   "C": "战略属性",
+   "D": "产业属性"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "纲要总体要求提出\"全面把握教育的政治属性、人民属性、战略属性\"。",
+  "knowledgePoints": [
+   "三大属性",
+   "教育强国纲要"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育强国建设规划纲要（2024—2035年）",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "publishDate": "2025-01-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000010",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "《教育强国建设规划纲要（2024—2035年）》提出加快建设具有强大哪些特质的中国特色社会主义教育强国？",
+  "options": {
+   "A": "思政引领力、人才竞争力",
+   "B": "科技支撑力、民生保障力",
+   "C": "社会协同力、国际影响力",
+   "D": "资源垄断力"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "纲要总体要求提出\"六大特质\"，即上述六个方面。",
+  "knowledgePoints": [
+   "六大特质",
+   "教育强国纲要"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育强国建设规划纲要（2024—2035年）",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "publishDate": "2025-01-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000011",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "2026年是：",
+  "options": {
+   "A": "\"十五五\"开局之年",
+   "B": "教育强国建设三年行动计划承上启下的关键之年",
+   "C": "\"十四五\"开局之年",
+   "D": "职业教育法颁布之年"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "2026年全国教育工作会议报道明确：2026年是\"十五五\"开局之年，也是教育强国建设三年行动计划承上启下关键之年。",
+  "knowledgePoints": [
+   "2026时政",
+   "教育工作会议"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000012",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "2026年全国教育工作会议提出的八方面重点任务中，与职业教育直接相关的是：",
+  "options": {
+   "A": "围绕办学能力高水平、产教融合高质量，加快现代职业教育体系建设步伐",
+   "B": "完善协同发展机制、深化供需适配机制",
+   "C": "提升终身学习服务品质",
+   "D": "取消中等职业教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "会议第五项重点任务聚焦现代职业教育体系建设；第三项还提出\"统筹高技能人才集群培养计划与'双高建设计划'\"。",
+  "knowledgePoints": [
+   "2026教育工作会议",
+   "职业教育"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000013",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "2026年全国教育工作会议提出要高质量编制：",
+  "options": {
+   "A": "\"十五五\"教育规划",
+   "B": "\"十四五\"教育规划",
+   "C": "职业教育法修订草案",
+   "D": "国家中长期科技规划"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "会议强调提高统筹水平，高质量编制\"十五五\"教育规划，汇聚强大合力。",
+  "knowledgePoints": [
+   "十五五教育规划",
+   "2026会议"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000014",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "2026年全国教育工作会议在教育综合改革方面提出：",
+  "options": {
+   "A": "深化评价改革",
+   "B": "扎实推进人工智能赋能教育",
+   "C": "加快普及全学段的人工智能通识教育",
+   "D": "取消所有考试评价"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "会议第六项重点任务为持续深化教育综合改革，并明确提出人工智能赋能教育与全学段人工智能通识教育。",
+  "knowledgePoints": [
+   "人工智能赋能教育",
+   "2026会议"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000015",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "党的二十届四中全会强调加快建设国家战略人才力量，培养造就的人才类型包括：",
+  "options": {
+   "A": "战略科学家、科技领军人才",
+   "B": "卓越工程师",
+   "C": "大国工匠、高技能人才",
+   "D": "仅基础学科学术人才"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "中国职业技术教育网报道引述二十届四中全会精神，强调培养造就各类战略人才，与高技能人才集群培养计划相衔接。",
+  "knowledgePoints": [
+   "二十届四中全会",
+   "人才战略"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "党的二十届四中全会精神（权威媒体公开报道）",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21282.htm",
+  "publishDate": "2026-01-01",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "CAFF-000016",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "judge",
+  "question": "判断：2026年全国教育工作会议提出\"统筹高技能人才集群培养计划与'双高建设计划'\"。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "该表述见于会议第三项重点任务（优化高等教育结构布局、分类推进高校改革）相关部署。",
+  "knowledgePoints": [
+   "高技能人才集群",
+   "2026会议"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

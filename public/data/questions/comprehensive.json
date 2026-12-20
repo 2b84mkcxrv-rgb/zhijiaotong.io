@@ -1,0 +1,397 @@
+[
+ {
+  "id": "COMP-000001",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "下列重要时间对应正确的有：",
+  "options": {
+   "A": "1996年5月15日：职业教育法首次通过",
+   "B": "2022年5月1日：新修订职业教育法施行",
+   "C": "2019年1月24日：国家职业教育改革实施方案成文",
+   "D": "2021年10月12日：高质量发展意见公开发布"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "以上均为职业教育政策法规的重要时间节点，属高频考点。",
+  "knowledgePoints": [
+   "重要时间节点",
+   "必背数字"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000002",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "《国家职业教育改革实施方案》中的关键数字包括：",
+  "options": {
+   "A": "50所高水平高等职业学校",
+   "B": "150个骨干专业（群）",
+   "C": "300个高水平专业化产教融合实训基地",
+   "D": "1000所职业本科学校"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "文件具体指标中的\"50、150、300\"常作为数字类考点；另有\"双师型\"教师占专业课教师总数超过一半、实践性教学课时占总课时一半以上等。",
+  "knowledgePoints": [
+   "必背数字",
+   "职教20条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000003",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "职业教育现场工程师专项培养计划中的关键数字是：",
+  "options": {
+   "A": "500所职业院校",
+   "B": "1000家企业",
+   "C": "20万名现场工程师",
+   "D": "2000所职业本科学校"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教职成厅〔2022〕2号提出到2025年累计不少于500所职业院校、1000家企业参加，累计培养不少于20万名现场工程师。",
+  "knowledgePoints": [
+   "必背数字",
+   "现场工程师"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000004",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "关于\"职业本科教育招生规模不低于高等职业教育招生规模的10%\"，正确的说法是：",
+  "options": {
+   "A": "出自《关于推动现代职业教育高质量发展的意见》",
+   "B": "目标年份为2025年",
+   "C": "出自《中华人民共和国职业教育法》条文",
+   "D": "指占全部高等教育招生规模的10%"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "该量化目标出自2021年《关于推动现代职业教育高质量发展的意见》\"主要目标\"，指占高等职业教育招生规模的比例。",
+  "knowledgePoints": [
+   "易混淆知识点",
+   "职业本科"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000005",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "\"职教20条\"与\"高质量发展意见\"都涉及的内容有：",
+  "options": {
+   "A": "建立/加快建立\"职教高考\"制度",
+   "B": "深化产教融合、校企合作",
+   "C": "加强\"双师型\"教师队伍建设",
+   "D": "提出职业本科招生规模10%的量化目标"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "10%的量化目标仅见于《关于推动现代职业教育高质量发展的意见》，属易混淆点。",
+  "knowledgePoints": [
+   "易混淆知识点",
+   "政策对比"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000006",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "下列表述与\"类型教育\"定位相符的有：",
+  "options": {
+   "A": "职业教育是与普通教育具有同等重要地位的教育类型",
+   "B": "职业教育与普通教育是两种不同教育类型",
+   "C": "优化职业教育类型定位",
+   "D": "职业教育是普通教育低一层次的补充教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "前三项分别出自新职业教育法、《国家职业教育改革实施方案》与2021年重要指示；最后一项与类型定位相悖。",
+  "knowledgePoints": [
+   "高频考点",
+   "类型定位"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000007",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "\"一体两翼\"中的\"一体\"与\"两翼\"分别指：",
+  "options": {
+   "A": "探索省域现代职业教育体系建设新模式",
+   "B": "市域产教联合体",
+   "C": "行业产教融合共同体",
+   "D": "国家\"双高计划\""
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "\"一体两翼\"是对《关于深化现代职业教育体系建设改革的意见》战略任务的概括，不含\"双高计划\"。",
+  "knowledgePoints": [
+   "高频考点",
+   "一体两翼"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000008",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "关于\"1+X证书制度\"，正确的说法有：",
+  "options": {
+   "A": "\"1\"指学历证书",
+   "B": "\"X\"指若干职业技能等级证书",
+   "C": "从2019年开始在职业院校、应用型本科高校启动试点",
+   "D": "\"X\"指若干学位证书"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "1+X证书制度试点出自《国家职业教育改革实施方案》，与新职业教育法中的证书制度相衔接。",
+  "knowledgePoints": [
+   "高频考点",
+   "1+X"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000009",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "下列关于中国特色学徒制的表述正确的有：",
+  "options": {
+   "A": "职业教育法第三十条明确\"国家推行中国特色学徒制\"",
+   "B": "企业按岗位总量的一定比例设立学徒岗位",
+   "C": "校企联合招收学生以工学结合培养的应签订学徒培养协议",
+   "D": "学徒制等同于德国双元制"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "中国特色学徒制是我国法律与政策确立的制度，借鉴国际经验但不等同于德国双元制。",
+  "knowledgePoints": [
+   "易混淆知识点",
+   "学徒制"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000010",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "下列人物与理论对应正确的有：",
+  "options": {
+   "A": "黄炎培—使无业者有业，使有业者乐业",
+   "B": "陶行知—生活即教育、教学做合一",
+   "C": "杜威—教育即生活、从做中学",
+   "D": "赫尔巴特—儿童中心与活动课程"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "赫尔巴特主张传统三中心（教师、教材、课堂），\"儿童中心\"是杜威的主张。",
+  "knowledgePoints": [
+   "常考人物",
+   "易混淆"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000011",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "multiple",
+  "question": "下列关于教育心理学概念对应正确的有：",
+  "options": {
+   "A": "维果茨基—最近发展区",
+   "B": "皮亚杰—认知发展四阶段",
+   "C": "班杜拉—自我效能感",
+   "D": "桑代克—顿悟学习"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "顿悟学习是苛勒（格式塔学派）提出的；桑代克提出试误说与三大学习律。",
+  "knowledgePoints": [
+   "常考人物",
+   "教育心理学"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000012",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "judge",
+  "question": "判断：多选题只选中部分正确选项，也应判定为答对并计分。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "本站判分规则与各考试通行规则一致：多选、不定项须与完整正确答案集合一致才判正确，漏选、多选、错选均判错。",
+  "knowledgePoints": [
+   "考试规则",
+   "判分"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "COMP-000013",
+  "category": "综合模拟题",
+  "subject": "综合知识",
+  "type": "judge",
+  "question": "判断：政策文件的现行有效性、修订或废止状态，不能仅凭发布时间推断。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "本站政策数据以 status 字段单独记录 current/amended/abolished/unverified 状态，不以发布日期代替有效性判断。",
+  "knowledgePoints": [
+   "资料规范",
+   "政策状态"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "职业教育考试综合知识",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]

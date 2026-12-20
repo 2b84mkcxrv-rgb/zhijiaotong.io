@@ -1,0 +1,128 @@
+[
+ {
+  "id": "CA-E01",
+  "title": "教育数字化战略行动与国家智慧教育平台",
+  "category": "教育数字化",
+  "date": "2022-03-28",
+  "source": "教育部",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "tags": [
+   "教育数字化",
+   "智慧教育平台"
+  ],
+  "summary": "国家智慧教育公共服务平台上线，职业教育智慧教育平台是其重要组成部分。",
+  "points": [
+   "实施教育数字化战略行动",
+   "优质数字资源共建共享",
+   "服务全民终身学习"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ },
+ {
+  "id": "CA-E02",
+  "title": "人工智能赋能教育与全学段通识教育",
+  "category": "教育数字化",
+  "date": "2026-01-08",
+  "source": "教育部",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "tags": [
+   "人工智能",
+   "教育评价改革"
+  ],
+  "summary": "2026年全国教育工作会议提出扎实推进人工智能赋能教育、加快普及全学段人工智能通识教育。",
+  "points": [
+   "深化教育评价改革",
+   "人工智能赋能教育",
+   "全学段人工智能通识教育"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ },
+ {
+  "id": "CA-E03",
+  "title": "职业本科教育制度建设",
+  "category": "教育改革",
+  "date": "2021-11-01",
+  "source": "教育部公开报道",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "tags": [
+   "职业本科",
+   "学士学位"
+  ],
+  "summary": "职业本科纳入现有学士学位工作体系，职业本科证书效用与普通本科价值等同。",
+  "points": [
+   "职业本科纳入学士学位工作体系",
+   "在就业、考研、考公等方面具有同样效力",
+   "到2025年职业本科招生规模不低于高等职业教育招生规模的10%"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ },
+ {
+  "id": "CA-E04",
+  "title": "教育家精神铸魂强师行动",
+  "category": "教师队伍建设",
+  "date": "2026-01-08",
+  "source": "教育部",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "tags": [
+   "教育家精神",
+   "教师队伍"
+  ],
+  "summary": "2026年全国教育工作会议提出深入实施教育家精神铸魂强师行动，加快优化教师资源配置。",
+  "points": [
+   "中国特有的教育家精神六个方面",
+   "全面深化教师教育改革",
+   "夯实教育强国建设根基"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ },
+ {
+  "id": "CA-E05",
+  "title": "深化新时代教育评价改革",
+  "category": "教育改革",
+  "date": "2020-10-12",
+  "source": "中共中央、国务院",
+  "sourceUrl": "https://www.gov.cn/",
+  "tags": [
+   "破五唯",
+   "评价改革"
+  ],
+  "summary": "《深化新时代教育评价改革总体方案》强调破除\"五唯\"，完善立德树人体制机制。",
+  "points": [
+   "破除\"五唯\"顽瘴痼疾",
+   "强化过程评价、综合评价、增值评价",
+   "健全职业教育质量评价与督导评估"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ },
+ {
+  "id": "CA-E06",
+  "title": "教育强国建设三年行动计划",
+  "category": "教育强国建设",
+  "date": "2025-01-19",
+  "source": "教育部负责人答记者问",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "tags": [
+   "三年行动计划",
+   "教育强国"
+  ],
+  "summary": "为落实《教育强国建设规划纲要》而启动的三年行动计划，开展试点探索与监测评价。",
+  "points": [
+   "加快建设教育强国三年行动计划",
+   "开展试点探索、加强监测评价",
+   "推动纲要重大部署落地落实"
+  ],
+  "verified": true,
+  "updatedAt": "2026-12-20",
+  "relatedQuestionIds": []
+ }
+]

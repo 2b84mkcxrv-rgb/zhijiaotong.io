@@ -1,0 +1,339 @@
+[
+ {
+  "id": "ENEW-000001",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "single",
+  "question": "新修订的《中华人民共和国职业教育法》自2022年5月1日施行，其最核心的制度突破之一是：",
+  "options": {
+   "A": "以法律形式明确职业教育是与普通教育具有同等重要地位的教育类型",
+   "B": "取消职业培训",
+   "C": "将职业学校全部转为普通高校",
+   "D": "取消职业教育考试招生制度"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "新法第三条首次以法律形式确立职业教育类型定位，被称为本次修法的核心突破。",
+  "knowledgePoints": [
+   "职业教育法",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中华人民共和国职业教育法（教育部公布全文）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html",
+  "publishDate": "2022-04-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000002",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "国家智慧教育公共服务平台及国家职业教育智慧教育平台上线，体现的教育政策方向是：",
+  "options": {
+   "A": "实施教育数字化战略行动",
+   "B": "推进优质资源共享",
+   "C": "服务全民终身学习",
+   "D": "限制职业学校信息化建设"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "2022年国家智慧教育公共服务平台上线，职业教育智慧教育平台是其重要组成部分，服务教育数字化与资源共享。",
+  "knowledgePoints": [
+   "教育数字化",
+   "国家智慧教育平台"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部公开发布信息",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000003",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "2021年教育部印发新版《职业教育专业目录》，其意义在于：",
+  "options": {
+   "A": "推动专业升级和数字化改造",
+   "B": "提高职业教育适应性",
+   "C": "对接产业需求优化专业结构",
+   "D": "固化所有专业不再调整"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "新版目录推动专业升级与数字化改造；此后教育部仍持续对高职专业布局点进行动态调整。",
+  "knowledgePoints": [
+   "专业目录",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部公开发布信息",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000004",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "据《中国教育报》报道，2024年教育部对高职专业布局点进行较大调整，其做法是：",
+  "options": {
+   "A": "新增专业点6068个",
+   "B": "撤销专业点5052个",
+   "C": "为产业发展提供更精准人才支撑",
+   "D": "永久冻结专业设置"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "报道指出2024年新增专业点6068个、撤销专业点5052个，体现职业教育专业动态调整机制。",
+  "knowledgePoints": [
+   "专业动态调整",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000005",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "据公开报道，截至2023年我国职业教育体系规模包括：",
+  "options": {
+   "A": "职业学校（含技工学校）1.1万多所",
+   "B": "在校生近3500万人",
+   "C": "每年培养超过1000万名毕业生",
+   "D": "形成中职、高职专科、职业本科完整层次"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "《中国教育报》综述指出我国建成世界规模最大的职业教育体系，形成中职、高职专科、职业本科完整学校职业教育层次。",
+  "knowledgePoints": [
+   "职教体系规模",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000006",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "single",
+  "question": "据《中国教育报》报道，现代制造业、战略性新兴产业和现代服务业新增一线从业人员中，来自职业院校的比例：",
+  "options": {
+   "A": "70%以上",
+   "B": "约30%",
+   "C": "不足10%",
+   "D": "100%"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "报道指出上述领域70%以上的新增一线从业人员来自职业院校，职业院校成为培养大国工匠、能工巧匠、高技能人才的主阵地。",
+  "knowledgePoints": [
+   "职教贡献",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000007",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "教育部支持建设的职业教育改革载体包括：",
+  "options": {
+   "A": "市域产教联合体",
+   "B": "国家轨道交通装备行业产教融合共同体",
+   "C": "国家有色金属行业产教融合共同体",
+   "D": "完全由学校独立运行的封闭学院"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "《中国教育报》综述提到教育部支持建设34家市域产教联合体，以及轨道交通装备、有色金属等行业产教融合共同体。",
+  "knowledgePoints": [
+   "一体两翼",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000008",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "职业本科教育制度建设的进展包括：",
+  "options": {
+   "A": "《关于做好本科层次职业学校学士学位授权与授予工作的意见》将职业本科纳入现有学士学位工作体系",
+   "B": "明确职业本科证书效用与普通本科价值等同",
+   "C": "在就业、考研、考公等方面具有同样效力",
+   "D": "职业本科毕业生不得继续升学"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教育部相关报道明确职业本科已形成专业设置、学校设置、学位授予等方面的国家专项文件，构建了人才培养\"闭环\"。",
+  "knowledgePoints": [
+   "职业本科",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部关于职业本科教育的公开报道",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jjyzt_2022/2022_zt01/lianghuishengyinjy/zhijiao/202203/t20220307_605209.html",
+  "publishDate": "2022-03-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000009",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "2024年世界职业技术教育发展大会在中国举办，其相关背景包括：",
+  "options": {
+   "A": "首届世界职业技术教育发展大会于2022年8月在天津举办",
+   "B": "习近平主席向首届大会致贺信",
+   "C": "中国持续深化职业教育改革，形成中国特色职业教育发展道路",
+   "D": "首届大会在北京举办"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "首届大会2022年8月在天津成功举办，2024年大会再次举办；中国职业教育国际合作品牌如鲁班工坊持续发展。",
+  "knowledgePoints": [
+   "世界职业技术教育发展大会",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000010",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "教育部2023年发布的11项现代职业教育体系建设改革重点任务中，与数字化直接相关的有：",
+  "options": {
+   "A": "建设职业教育信息化标杆学校",
+   "B": "建设职业教育示范性虚拟仿真实训基地",
+   "C": "持续建设职业教育专业教学资源库",
+   "D": "取消所有线下教学"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "11项重点任务中有多项涉及教育数字化与信息化，与职业教育数字化转型政策方向一致。",
+  "knowledgePoints": [
+   "职教数字化",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅关于加快推进现代职业教育体系建设改革重点任务的通知",
+  "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/202307/content_6892671.htm",
+  "publishDate": "2023-07-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ },
+ {
+  "id": "ENEW-000011",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "multiple",
+  "question": "当前职业教育\"五金\"建设通常指：",
+  "options": {
+   "A": "金专、金课、金师",
+   "B": "金地（基地）、金教材",
+   "C": "金校、金奖",
+   "D": "金牌、金牌、金牌"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "公开报道中把\"金专、金课、金师、金基地、金教材\"称为职业教育新基建的\"五金\"，对应专业、课程、教师、基地与教材关键要素。",
+  "knowledgePoints": [
+   "五金建设",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20"
+ }
+]
