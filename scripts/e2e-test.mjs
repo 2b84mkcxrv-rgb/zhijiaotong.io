@@ -313,7 +313,16 @@ try {
     ok('题量管理页加载', (await page.getByText('全站题量对照（真实统计）').count()) > 0);
     ok('显示 59 条目录与 41 份截图清单', (await page.getByText(/截图清单 41/).count()) > 0);
     ok('逐份题量对照表存在', (await page.locator('.quota-card').count()) >= 50);
-    ok('如实显示题量未完成', (await page.getByText(/题量未完成/).count()) > 0);
+    const catalogRows = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/policies_catalog.json'), 'utf8'));
+    const shortfall = catalogRows.filter((c) => !c.isAdditional && c.quotaConfirmed)
+      .reduce((s, c) => s + Math.max(0, c.minQuestions - c.effectiveQuestionCount), 0);
+    if (shortfall > 0) {
+      ok('如实显示题量未完成缺口', (await page.getByText(/题量未完成/).count()) > 0);
+    } else {
+      ok('缺口为 0 时不再虚报题量未完成',
+        (await page.getByText(/题量未完成/).count()) === 0
+        && (await page.getByText(/已达到截图最低题量要求/).count()) >= 38);
+    }
     ok('显示尚缺题量与独立题库状态', (await page.getByText('尚缺题量').count()) > 0 && (await page.getByText('独立题库已建立').count()) > 0);
     await page.goto(BASE + '#/categories', { waitUntil: 'networkidle' });
     await page.waitForSelector('text=九大分类体系');

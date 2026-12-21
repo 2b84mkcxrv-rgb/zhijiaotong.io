@@ -200,12 +200,13 @@ manifest 结构与数量、JSON 顶层数组、必填字段、ID 唯一性、答
 
 检查报告见 [CHECK_REPORT.md](CHECK_REPORT.md)（含 41 份清单与逐份题量对照表），真实数字交付报告见 [DELIVERY_REPORT.md](DELIVERY_REPORT.md)（含尚未完成项与所需资料）。
 
-## 九、从 ima 知识库持续补充原文与题目
+## 九、从 ima 知识库与官方网站持续补充原文与题目
 
-本轮已把 ima「教招考试职业教育」知识库中的 14 条官方政策网页核实导入。后续继续补充资料时按此顺序执行（都在项目根目录）：
+已核实导入 41 份政策原文：其中 14 份来自 ima「教招考试职业教育」知识库，另有 27 份是知识库中尚未收录、经教育部/中国政府网/人社部等官方来源联网核实后补充的（含 3 份官方 PDF：P-05、P-40 为 PDF 直读，P-34 为通知页 + PDF 附件）。后续继续补充资料时按此顺序执行（都在项目根目录）：
 
 ```bash
-# 1. 在 scripts/import_ima_docs.py 的 DOCS 中登记新条目（目录ID、正式名称、发布机关、文号、日期、官方网址）
+# 1. 在 scripts/import_ima_docs.py 的 DOCS 中登记新条目（目录ID、正式名称、发布机关、文号、日期、官方网址/PDF）
+#    PDF 类条目加 pdf_only=True 与 pdf/pdf_url；需要只截取某一部分时用 start_marker / end_marker
 python scripts/import_ima_docs.py      # 抓官方原文 → public/documents/policies/<ID>.html + scripts/generated/ima_*.json
 python scripts/build_ima_questions.py  # 按原文逐条挖掘 → public/data/questions/ima/<ID>.json
 python scripts/build_data.py           # 重建全部 JSON、回填字段、生成独立题库并登记 manifest
@@ -214,9 +215,10 @@ npm test && npm run test:e2e           # 全量回归
 ```
 
 要点：
-- 原始网页备份放在 `scripts/source_docs/ima/`，阅读用原文备份放在 `public/documents/policies/`；官方 PDF 附件原样保留。
-- `scripts/build_ima_questions.py` 一题只考原文一个明确成分，干扰项全部取自**同一份政策**其他条款的真实表述，解析引用原文句子；重复运行幂等，不会把已有题目重复计入。
-- 生成器按 `questions/policies/<ID>.json` 中的非自有题目数计算缺口，只补到目录登记的最低题量；题量不足会在 `/quota` 页如实显示。
+- 原始网页备份放在 `scripts/source_docs/ima/`，阅读用原文备份放在 `public/documents/policies/`；官方 PDF 附件原样保留（PDF 条目会剔除水印、页眉页脚与目录引导点，不修改正文文字）。
+- 无法在官方渠道核实的文件不编造：如 P-24 截图所列《教育部关于职业院校校企合作促进与实施工作的指导意见》在教育部官网与中国政府网均不存在，已如实改用同主题现行规章《职业学校校企合作促进办法》（教职成〔2018〕1号）并在目录备注中说明；P-15 的「十部门」按原文更正为「九部门」；P-40 按官方名称《中国职业教育白皮书（2026年10月）》建档。
+- `scripts/build_ima_questions.py` 一题只考原文一个明确成分，干扰项全部取自**同一份政策**其他条款的真实表述，解析引用原文句子；会过滤公文标题、主送机关、联系人等非考点句子；重复运行幂等，不会把已有题目重复计入。
+- 生成器按 `questions/policies/<ID>.json` 中的非自有题目数计算缺口，只补到目录登记的最低题量；所有题目按出题顺序统一重排 ID，避免多轮候选产生重复编号。
 - 新增题目一律 `classicQuestion=false`，只有能核实的公开原题才允许打「经典题」标签。
 
 ## 十、测试

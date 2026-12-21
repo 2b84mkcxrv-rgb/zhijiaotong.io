@@ -35,7 +35,10 @@ with open(os.path.join(DATA, 'policies_catalog.json'), encoding='utf-8') as f:
 # ---------------------------------------------------------------- 原文句子切分
 BAD = ('此件公开发布', '扫一扫', '责任编辑', '各省、自治区、直辖市人民政府，国务院各部委',
        '目 录', '目　录', '重点任务分工', '序号', '责任单位', '信息来源', '附件：',
-       '国务院办公厅', '教育部　　　', '2025年1月21日', '（此件', '版权所有')
+       '国务院办公厅', '教育部　　　', '2025年1月21日', '（此件', '版权所有',
+       '各省、自治区、直辖市', '自治区、直辖市', '新疆生产建设兵团', '现将《', '印发给你们',
+       '的通知', '联系人', '电子邮箱', '联系电话', '邮政编码', '邮编', '答记者问', '点击右上角',
+       '扫描二维码', '关注我们', '来源：', '编辑：', '审核：', '发布：')
 SENT_SPLIT = re.compile(r'(?<=[。！？；])')
 CN = re.compile(r'[\u4e00-\u9fa5]')
 
@@ -46,7 +49,7 @@ def sentences(paras, section):
         for s in SENT_SPLIT.split(p):
             s = s.strip().strip('　 ')
             n = len(CN.findall(s))
-            if n < 14 or n > 260:
+            if n < 14 or n > 190:
                 continue
             if any(b in s for b in BAD):
                 continue
@@ -339,6 +342,8 @@ ALLOW_NOUN_START = ('促进就业', '促进创业', '产教融合', '校企合�
 def noun_phrase(p):
     """从一个原文片段中取完整的名词性政策短语（去掉谓词后缀与连词），不产生截断残句。"""
     x = p.strip('　 ，,。；;：:、"“”「」《》（）()')
+    if '会同' in x or '印发' in x or '贯彻' in x or '落实' in x:
+        return None
     m = PREDICATE.search(x)
     if m:
         if m.start() < 3:
@@ -451,7 +456,9 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
         )
     elif t == 'judge':
         wrong = (idx % 3 == 1)
-        stmt = s if not wrong else s.replace(key, dis[0], 1)
+        # 错误项替换词不能是本句已出现的词，避免出现「财政部、财政部」式明显重复
+        repl = next((x for x in dis if x not in s), dis[0])
+        stmt = s if not wrong else s.replace(key, repl, 1)
         sub['stmt'] = stmt.rstrip('。；;，,：: ') + '。'
         question = TPL_JUDGE[idx % 2].format(**sub)
         options = {'A': '正确', 'B': '错误'}
@@ -459,7 +466,7 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
         explanation = (
             f'判断题依据《{name}》{sec or "原文"}：「{s}」。'
             + ('本题表述与原文一致，故判"正确"。' if not wrong else
-               f'本题把原文中的 "{key}" 替换成了 "{dis[0]}"，与原文不符，故判"错误"；"{dis[0]}" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。')
+               f'本题把原文中的 "{key}" 替换成了 "{repl}"，与原文不符，故判"错误"；"{repl}" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。')
             + f'该条款的核心考点是 {key}。'
         )
     elif t == 'multiple':
@@ -593,7 +600,8 @@ def main():
                                   skip=used_keys.get(sig, set()))
                 if accept(q, sig):
                     break
-        for q in rows:
+        for i, q in enumerate(rows):
+            q['id'] = f'{cid}-Q{i + 1:04d}'      # 统一按出题顺序重排，避免多轮候选产生重复编号
             q.pop('_key', None)
         with open(os.path.join(OUT, cid + '.json'), 'w', encoding='utf-8') as f:
             json.dump(rows, f, ensure_ascii=False, indent=1)

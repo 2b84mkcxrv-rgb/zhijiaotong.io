@@ -1,5 +1,381 @@
 [
  {
+  "cid": "P-01",
+  "name": "关于进一步加强和改进职业院校学生心理健康",
+  "min": 13,
+  "have": 0,
+  "added": 13,
+  "total": 13,
+  "types": {
+   "single": 10,
+   "judge": 3
+  },
+  "stars": {
+   "3": 12,
+   "4": 1
+  },
+  "units": 26
+ },
+ {
+  "cid": "P-02",
+  "name": "关于加强新时代高技能人才队伍建设的意见",
+  "min": 23,
+  "have": 0,
+  "added": 23,
+  "total": 23,
+  "types": {
+   "single": 17,
+   "judge": 5,
+   "blank": 1
+  },
+  "stars": {
+   "4": 6,
+   "3": 17
+  },
+  "units": 100
+ },
+ {
+  "cid": "P-03",
+  "name": "关于实施职业教育现场工程师专项培养计划的",
+  "min": 11,
+  "have": 6,
+  "added": 5,
+  "total": 11,
+  "types": {
+   "single": 4,
+   "judge": 1
+  },
+  "stars": {
+   "4": 2,
+   "3": 3
+  },
+  "units": 50
+ },
+ {
+  "cid": "P-04",
+  "name": "高技能领军人才培育计划",
+  "min": 11,
+  "have": 0,
+  "added": 11,
+  "total": 11,
+  "types": {
+   "single": 8,
+   "judge": 2,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 4,
+   "3": 7
+  },
+  "units": 45
+ },
+ {
+  "cid": "P-05",
+  "name": "大国工匠人才培育工程实施办法（试行）",
+  "min": 13,
+  "have": 0,
+  "added": 13,
+  "total": 13,
+  "types": {
+   "single": 10,
+   "judge": 3
+  },
+  "stars": {
+   "4": 3,
+   "3": 10
+  },
+  "units": 65
+ },
+ {
+  "cid": "P-06",
+  "name": "本科层次职业教育专业设置管理办法（试行）",
+  "min": 25,
+  "have": 0,
+  "added": 25,
+  "total": 25,
+  "types": {
+   "single": 16,
+   "judge": 5,
+   "blank": 2,
+   "multiple": 2
+  },
+  "stars": {
+   "3": 14,
+   "4": 10,
+   "5": 1
+  },
+  "units": 46
+ },
+ {
+  "cid": "P-07",
+  "name": "本科层次职业学校设置标准（试行）",
+  "min": 24,
+  "have": 0,
+  "added": 24,
+  "total": 24,
+  "types": {
+   "single": 15,
+   "judge": 4,
+   "multiple": 4,
+   "blank": 1
+  },
+  "stars": {
+   "5": 6,
+   "3": 10,
+   "4": 7,
+   "2": 1
+  },
+  "units": 40
+ },
+ {
+  "cid": "P-08",
+  "name": "关于印发《全国职业教育教师企业实践基地管",
+  "min": 14,
+  "have": 0,
+  "added": 14,
+  "total": 14,
+  "types": {
+   "single": 11,
+   "judge": 3
+  },
+  "stars": {
+   "4": 4,
+   "3": 10
+  },
+  "units": 55
+ },
+ {
+  "cid": "P-09",
+  "name": "教育部等四部门关于印发《职业学校兼职教师",
+  "min": 16,
+  "have": 0,
+  "added": 16,
+  "total": 16,
+  "types": {
+   "single": 12,
+   "judge": 3,
+   "blank": 1
+  },
+  "stars": {
+   "3": 12,
+   "4": 3,
+   "2": 1
+  },
+  "units": 66
+ },
+ {
+  "cid": "P-10",
+  "name": "教育部办公厅关于进一步加强全国职业院校教",
+  "min": 12,
+  "have": 0,
+  "added": 12,
+  "total": 12,
+  "types": {
+   "single": 8,
+   "judge": 3,
+   "blank": 1
+  },
+  "stars": {
+   "3": 6,
+   "5": 2,
+   "4": 4
+  },
+  "units": 31
+ },
+ {
+  "cid": "P-11",
+  "name": "关于在院校实施\"学历证书+若干职业技能等",
+  "min": 19,
+  "have": 0,
+  "added": 19,
+  "total": 19,
+  "types": {
+   "single": 14,
+   "judge": 4,
+   "multiple": 1
+  },
+  "stars": {
+   "5": 2,
+   "4": 6,
+   "3": 11
+  },
+  "units": 74
+ },
+ {
+  "cid": "P-12",
+  "name": "关于做好职业教育国家学分银行建设相关工作",
+  "min": 7,
+  "have": 0,
+  "added": 7,
+  "total": 7,
+  "types": {
+   "single": 4,
+   "judge": 2,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 5,
+   "3": 2
+  },
+  "units": 13
+ },
+ {
+  "cid": "P-13",
+  "name": "职业学校学生实习管理规定（2021年修订",
+  "min": 20,
+  "have": 0,
+  "added": 20,
+  "total": 20,
+  "types": {
+   "single": 13,
+   "judge": 4,
+   "multiple": 1,
+   "blank": 2
+  },
+  "stars": {
+   "3": 15,
+   "5": 1,
+   "4": 4
+  },
+  "units": 150
+ },
+ {
+  "cid": "P-14",
+  "name": "关于印发加强和改进新时代中国特色企业新型",
+  "min": 12,
+  "have": 0,
+  "added": 12,
+  "total": 12,
+  "types": {
+   "single": 7,
+   "judge": 3,
+   "multiple": 1,
+   "blank": 1
+  },
+  "stars": {
+   "4": 3,
+   "3": 8,
+   "2": 1
+  },
+  "units": 39
+ },
+ {
+  "cid": "P-15",
+  "name": "教育部等九部门关于办好2025年职业教育",
+  "min": 11,
+  "have": 0,
+  "added": 11,
+  "total": 11,
+  "types": {
+   "single": 7,
+   "judge": 2,
+   "blank": 1,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 3,
+   "5": 2,
+   "3": 6
+  },
+  "units": 35
+ },
+ {
+  "cid": "P-16",
+  "name": "关于印发《深化新时代职业教育\"双师型\"教",
+  "min": 23,
+  "have": 0,
+  "added": 23,
+  "total": 23,
+  "types": {
+   "single": 14,
+   "judge": 5,
+   "multiple": 3,
+   "blank": 1
+  },
+  "stars": {
+   "4": 7,
+   "5": 4,
+   "3": 12
+  },
+  "units": 82
+ },
+ {
+  "cid": "P-17",
+  "name": "教育部办公厅关于做好职业教育\"双师型\"教",
+  "min": 19,
+  "have": 0,
+  "added": 19,
+  "total": 19,
+  "types": {
+   "single": 14,
+   "judge": 4,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 13,
+   "3": 4,
+   "5": 2
+  },
+  "units": 27
+ },
+ {
+  "cid": "P-18",
+  "name": "国家级职业教育教师和校长培训基地管理办法",
+  "min": 20,
+  "have": 0,
+  "added": 20,
+  "total": 20,
+  "types": {
+   "single": 13,
+   "judge": 4,
+   "multiple": 3
+  },
+  "stars": {
+   "4": 4,
+   "3": 14,
+   "5": 2
+  },
+  "units": 55
+ },
+ {
+  "cid": "P-19",
+  "name": "关于实施职业院校教师素质提高计划（202",
+  "min": 17,
+  "have": 0,
+  "added": 17,
+  "total": 17,
+  "types": {
+   "single": 12,
+   "judge": 4,
+   "multiple": 1
+  },
+  "stars": {
+   "5": 1,
+   "4": 4,
+   "3": 12
+  },
+  "units": 71
+ },
+ {
+  "cid": "P-20",
+  "name": "教育部办公厅关于开展职业教育教师队伍能力",
+  "min": 9,
+  "have": 0,
+  "added": 9,
+  "total": 9,
+  "types": {
+   "single": 4,
+   "judge": 2,
+   "multiple": 2,
+   "blank": 1
+  },
+  "stars": {
+   "4": 1,
+   "3": 8
+  },
+  "units": 48
+ },
+ {
   "cid": "P-21",
   "name": "国务院办公厅关于深化产教融合的若干意见",
   "min": 26,
@@ -7,8 +383,9 @@
   "added": 26,
   "total": 26,
   "types": {
-   "single": 20,
+   "single": 18,
    "judge": 5,
+   "multiple": 2,
    "blank": 1
   },
   "stars": {
@@ -16,7 +393,7 @@
    "3": 16,
    "5": 1
   },
-  "units": 171
+  "units": 170
  },
  {
   "cid": "P-22",
@@ -39,6 +416,101 @@
   "units": 108
  },
  {
+  "cid": "P-23",
+  "name": "关于实施中国特色高水平高职学校和专业建设",
+  "min": 36,
+  "have": 0,
+  "added": 36,
+  "total": 36,
+  "types": {
+   "single": 24,
+   "judge": 7,
+   "multiple": 5
+  },
+  "stars": {
+   "3": 25,
+   "4": 10,
+   "5": 1
+  },
+  "units": 83
+ },
+ {
+  "cid": "P-24",
+  "name": "职业学校校企合作促进办法",
+  "min": 25,
+  "have": 0,
+  "added": 25,
+  "total": 25,
+  "types": {
+   "single": 16,
+   "judge": 5,
+   "blank": 3,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 13,
+   "5": 5,
+   "3": 6,
+   "2": 1
+  },
+  "units": 79
+ },
+ {
+  "cid": "P-25",
+  "name": "职业院校教材管理办法",
+  "min": 25,
+  "have": 0,
+  "added": 25,
+  "total": 25,
+  "types": {
+   "single": 14,
+   "judge": 5,
+   "multiple": 4,
+   "blank": 2
+  },
+  "stars": {
+   "3": 20,
+   "4": 5
+  },
+  "units": 137
+ },
+ {
+  "cid": "P-26",
+  "name": "关于深化产业工人队伍建设改革的意见",
+  "min": 30,
+  "have": 0,
+  "added": 30,
+  "total": 30,
+  "types": {
+   "single": 23,
+   "judge": 6,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 6,
+   "3": 24
+  },
+  "units": 122
+ },
+ {
+  "cid": "P-27",
+  "name": "教育部办公厅关于进一步完善高职院校分类考",
+  "min": 8,
+  "have": 0,
+  "added": 8,
+  "total": 8,
+  "types": {
+   "single": 5,
+   "judge": 2,
+   "multiple": 1
+  },
+  "stars": {
+   "4": 4,
+   "3": 4
+  },
+  "units": 45
+ },
+ {
   "cid": "P-28",
   "name": "2025职业教育改革与发展报告",
   "min": 30,
@@ -48,15 +520,14 @@
   "types": {
    "single": 22,
    "judge": 6,
-   "blank": 1,
-   "multiple": 1
+   "multiple": 2
   },
   "stars": {
    "5": 6,
-   "3": 15,
-   "4": 9
+   "3": 16,
+   "4": 8
   },
-  "units": 74
+  "units": 72
  },
  {
   "cid": "P-29",
@@ -66,16 +537,16 @@
   "added": 23,
   "total": 23,
   "types": {
-   "single": 14,
+   "single": 13,
    "judge": 5,
-   "multiple": 2,
+   "multiple": 3,
    "blank": 2
   },
   "stars": {
-   "4": 7,
-   "3": 16
+   "4": 8,
+   "3": 15
   },
-  "units": 26
+  "units": 24
  },
  {
   "cid": "P-30",
@@ -85,17 +556,16 @@
   "added": 15,
   "total": 15,
   "types": {
-   "single": 9,
+   "single": 11,
    "judge": 3,
-   "blank": 1,
-   "multiple": 2
+   "multiple": 1
   },
   "stars": {
-   "3": 8,
    "5": 2,
-   "4": 5
+   "3": 9,
+   "4": 4
   },
-  "units": 93
+  "units": 91
  },
  {
   "cid": "P-31",
@@ -105,16 +575,35 @@
   "added": 36,
   "total": 40,
   "types": {
-   "single": 22,
+   "single": 24,
    "judge": 7,
-   "multiple": 4,
-   "blank": 3
+   "multiple": 3,
+   "blank": 2
   },
   "stars": {
-   "4": 17,
-   "3": 19
+   "3": 20,
+   "4": 16
   },
-  "units": 53
+  "units": 46
+ },
+ {
+  "cid": "P-32",
+  "name": "2025年世界职业院校技能大赛实施方案",
+  "min": 12,
+  "have": 0,
+  "added": 12,
+  "total": 12,
+  "types": {
+   "single": 8,
+   "judge": 3,
+   "multiple": 1
+  },
+  "stars": {
+   "5": 1,
+   "3": 8,
+   "4": 3
+  },
+  "units": 83
  },
  {
   "cid": "P-33",
@@ -132,7 +621,7 @@
    "4": 6,
    "3": 14
   },
-  "units": 35
+  "units": 34
  },
  {
   "cid": "P-34",
@@ -148,11 +637,11 @@
    "blank": 1
   },
   "stars": {
+   "5": 6,
    "4": 10,
-   "3": 2,
-   "5": 6
+   "3": 2
   },
-  "units": 55
+  "units": 52
  },
  {
   "cid": "P-35",
@@ -162,18 +651,18 @@
   "added": 289,
   "total": 342,
   "types": {
-   "single": 168,
+   "single": 172,
    "judge": 44,
-   "multiple": 56,
-   "blank": 21
+   "multiple": 53,
+   "blank": 20
   },
   "stars": {
-   "4": 110,
+   "5": 19,
+   "4": 106,
    "3": 122,
-   "5": 15,
    "2": 42
   },
-  "units": 197
+  "units": 193
  },
  {
   "cid": "P-36",
@@ -185,15 +674,15 @@
   "types": {
    "single": 20,
    "judge": 7,
-   "multiple": 3,
-   "blank": 2
+   "multiple": 4,
+   "blank": 1
   },
   "stars": {
-   "3": 21,
-   "4": 7,
+   "4": 8,
+   "3": 20,
    "5": 4
   },
-  "units": 143
+  "units": 142
  },
  {
   "cid": "P-37",
@@ -203,18 +692,18 @@
   "added": 40,
   "total": 40,
   "types": {
-   "single": 27,
+   "single": 25,
    "judge": 8,
-   "multiple": 3,
+   "multiple": 5,
    "blank": 2
   },
   "stars": {
-   "4": 8,
    "5": 2,
    "3": 29,
+   "4": 8,
    "2": 1
   },
-  "units": 80
+  "units": 78
  },
  {
   "cid": "P-38",
@@ -224,16 +713,16 @@
   "added": 16,
   "total": 24,
   "types": {
-   "single": 9,
+   "single": 10,
    "judge": 3,
-   "multiple": 3,
+   "multiple": 2,
    "blank": 1
   },
   "stars": {
-   "4": 8,
-   "3": 8
+   "4": 6,
+   "3": 10
   },
-  "units": 60
+  "units": 57
  },
  {
   "cid": "P-39",
@@ -243,16 +732,36 @@
   "added": 19,
   "total": 19,
   "types": {
-   "single": 14,
+   "single": 13,
    "judge": 4,
-   "blank": 1
+   "blank": 2
   },
   "stars": {
-   "3": 14,
    "5": 3,
+   "3": 14,
    "4": 2
   },
-  "units": 36
+  "units": 33
+ },
+ {
+  "cid": "P-40",
+  "name": "中国职业教育白皮书（2026年10月）",
+  "min": 55,
+  "have": 0,
+  "added": 55,
+  "total": 55,
+  "types": {
+   "single": 37,
+   "judge": 11,
+   "multiple": 5,
+   "blank": 2
+  },
+  "stars": {
+   "3": 20,
+   "4": 27,
+   "5": 8
+  },
+  "units": 235
  },
  {
   "cid": "P-41",
@@ -262,14 +771,15 @@
   "added": 20,
   "total": 20,
   "types": {
-   "single": 15,
+   "single": 14,
    "judge": 4,
-   "multiple": 1
+   "multiple": 1,
+   "blank": 1
   },
   "stars": {
-   "4": 5,
-   "3": 15
+   "4": 3,
+   "3": 17
   },
-  "units": 46
+  "units": 43
  }
 ]
