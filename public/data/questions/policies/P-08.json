@@ -608,5 +608,53 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-08-Q0015",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "《全国职业教育教师企业实践基地管理办法（试行）》要求，国家级基地围绕企业核心业务配备的培训团队由哪些人员组成（　）。",
+  "options": {
+   "A": "行业评审专家",
+   "B": "技术能手",
+   "C": "技能大师",
+   "D": "企业管理骨干",
+   "E": "工程技术人员"
+  },
+  "answer": [
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于印发《全国职业教育教师企业实践基地管理办法（试行）》的通知》第十一条：「第十一条国家级基地要提高项目实施能力，围绕企业核心业务，配备一支由工程技术人员、企业管理骨干、技术能手、技能大师等组成的具有丰富一线生产、管理、服务实践经验的培训团队。」，属于该条所列内容的是 工程技术人员、企业管理骨干、技术能手、技能大师。\"行业评审专家\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "工程技术人员",
+   "第十一条"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于印发《全国职业教育教师企业实践基地管理办法（试行）》的通知｜第十一条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096641.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "关于印发《全国职业教育教师企业实践基地管理办法（试行）》的通知",
+  "policyId": "P-08",
+  "catalogId": "P-08",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "关于印发《全国职业教育教师企业实践基地管理办法（试行）》的通知",
+  "sourceArticle": "关于印发《全国职业教育教师企业实践基地管理办法（试行）》的通知｜第十一条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

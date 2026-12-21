@@ -515,5 +515,53 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
+ },
+ {
+  "id": "P-10-Q0013",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "教育部办公厅《关于进一步加强全国职业院校教师教学创新团队建设的通知》要求，各地各校在创新团队建设过程中要突出哪些重点任务（　）。",
+  "options": {
+   "A": "专业建设成果",
+   "B": "模块化教学模式运用",
+   "C": "招生规模扩大",
+   "D": "可复制推广的团队建设范式",
+   "E": "团队教师能力提升"
+  },
+  "answer": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《教育部办公厅关于进一步加强全国职业院校教师教学创新团队建设的通知》七：「各地各校在创新团队建设过程中，要突出可复制推广的团队建设范式、团队教师能力提升、模块化教学模式运用、专业建设成果等重点任务。」，属于该条所列内容的是 可复制推广的团队建设范式、团队教师能力提升、模块化教学模式运用、专业建设成果。\"招生规模扩大\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "可复制推广的团队建设范式",
+   "七"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "教育部办公厅关于进一步加强全国职业院校教师教学创新团队建设的通知｜七",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202210/t20221011_668830.html",
+  "publishDate": "2022-09-20",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "教育部办公厅关于进一步加强全国职业院校教师教学创新团队建设的通知",
+  "policyId": "P-10",
+  "catalogId": "P-10",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "教育部办公厅关于进一步加强全国职业院校教师教学创新团队建设的通知",
+  "sourceArticle": "教育部办公厅关于进一步加强全国职业院校教师教学创新团队建设的通知｜七",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

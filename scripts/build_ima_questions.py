@@ -543,6 +543,134 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
     }
 
 
+# 题型兜底：少数政策原文并列结构零散，自动抽取的选项会出现残片；这些政策的多选题手工作成，
+# 仍严格取自同一政策原文的并列要点，干扰项用同文件其他条款的真实表述或明显不符的表述。
+FIXED_MULTI = {
+    'P-01': [{
+        'find': '通过个体咨询、团体辅导、电话咨询、网络咨询等多种形式',
+        'stem': '根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，职业院校要通过多种形式向学生提供经常、及时、有效的心理健康咨询与指导服务。下列属于通知所列咨询服务形式的有（　）。',
+        'correct': ['个体咨询', '团体辅导', '电话咨询', '网络咨询'],
+        'wrong': ['家庭走访'],
+    }],
+    'P-02': [{
+        'find': '高技能人才制度政策更加健全、培养体系更加完善',
+        'stem': '《关于加强新时代高技能人才队伍建设的意见》提出，到“十四五”时期末，高技能人才发展目标包括（　）。',
+        'correct': ['培养体系更加完善', '岗位使用更加合理', '评价机制更加科学', '激励保障更加有力'],
+        'wrong': ['高技能人才占技能人才的比例达到50%'],
+    }],
+    'P-05': [{
+        'find': '长期践行精益求精、执着专注、一丝不苟、追求卓越的工匠精神',
+        'stem': '根据《大国工匠人才培育工程实施办法（试行）》，培育对象要长期践行的工匠精神包括（　）。',
+        'correct': ['精益求精', '执着专注', '一丝不苟', '追求卓越'],
+        'wrong': ['团结协作'],
+    }],
+    'P-08': [{
+        'find': '工程技术人员、企业管理骨干、技术能手、技能大师',
+        'stem': '《全国职业教育教师企业实践基地管理办法（试行）》要求，国家级基地围绕企业核心业务配备的培训团队由哪些人员组成（　）。',
+        'correct': ['工程技术人员', '企业管理骨干', '技术能手', '技能大师'],
+        'wrong': ['行业评审专家'],
+    }],
+    'P-09': [{
+        'find': '工作时间、工作方式、工作任务及要求、工作报酬、劳动保护',
+        'stem': '《职业学校兼职教师管理办法》规定，职业学校与兼职教师依法签订的工作协议应明确双方的权利和义务。下列属于协议应包括内容的有（　）。',
+        'correct': ['工作时间', '工作报酬', '劳动保护'],
+        'wrong': ['职称评审', '学历提升'],
+    }],
+    'P-10': [{
+        'find': '可复制推广的团队建设范式、团队教师能力提升、模块化教学模式运用、专业建设成果',
+        'stem': '教育部办公厅《关于进一步加强全国职业院校教师教学创新团队建设的通知》要求，各地各校在创新团队建设过程中要突出哪些重点任务（　）。',
+        'correct': ['可复制推广的团队建设范式', '团队教师能力提升', '模块化教学模式运用', '专业建设成果'],
+        'wrong': ['招生规模扩大'],
+    }],
+    'P-39': [{
+        'find': '“四开放”（开放企业、开放校园、开放院所、开放赛场）',
+        'stem': '《教育部等九部门关于办好2026年职业教育活动周的通知》提出，各地要通过“四开放”加强“身边的职业教育”展示宣传。“四开放”包括（　）。',
+        'correct': ['开放企业', '开放校园', '开放院所', '开放赛场'],
+        'wrong': ['开放课堂'],
+    }],
+    'P-24': [{
+        'find': '包括专业名称及代码、入学要求、修业年限、职业面向',
+        'section': '二、主要内容及要求',
+        'stem': '根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，专业人才培养方案应当包括哪些内容（　）。',
+        'correct': ['专业名称及代码', '入学要求', '修业年限', '课程设置'],
+        'wrong': ['教师职称结构'],
+    }, {
+        'find': '三年制中职总学时数不低于3000',
+        'section': '二、主要内容及要求',
+        'quote': '（三）合理安排学时。三年制中职、高职每学年安排40周教学活动。三年制中职总学时数不低于3000，公共基础课程学时一般占总学时的1/3；三年制高职总学时数不低于2500，鼓励学生自主学习，公共基础课程学时应当不少于总学时的1/4。中、高职选修课教学时数占总学时的比例均应当不少于10%。一般以16—18学时计为1个学分。',
+        'stem': '根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》关于学时安排的规定，下列说法正确的有（　）。',
+        'correct': ['三年制中职总学时数不低于3000', '三年制高职总学时数不低于2500', '中、高职选修课教学时数占总学时的比例均应当不少于10%', '一般以16—18学时计为1个学分'],
+        'wrong': ['三年制中职公共基础课程学时一般占总学时的1/4'],
+    }, {
+        'find': '学校应当根据本意见要求，统筹规划，制定专业人才培养方案',
+        'section': '三、制订程序',
+        'quote': '（一）规划与设计……（二）调研与分析……（三）起草与审定……（四）发布与更新……',
+        'stem': '《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》规定，专业人才培养方案的制订程序包括哪些环节（　）。',
+        'correct': ['规划与设计', '调研与分析', '起草与审定', '发布与更新'],
+        'wrong': ['专家论证后即可直接发布实施'],
+    }],
+}
+
+
+def make_fixed_multi(cid, us, spec, idx, pool, rng):
+    meta, cat = META[cid], CATALOG[cid]
+    u = next((x for x in us if spec['find'] in x['text']), None)
+    if not u:
+        return None
+    s = u['text']
+    sec_full = u['section'] if u['section'] != '全文' else ''
+    sec = spec.get('section') or short_section(sec_full, cat['name'])
+    quote = spec.get('quote') or s
+    name = cat['name']
+    corrects, wrongs = spec['correct'], spec['wrong']
+    opts_src = corrects + wrongs
+    rng.shuffle(opts_src)
+    options = {chr(65 + i): v for i, v in enumerate(opts_src)}
+    answer = sorted(k for k, v in options.items() if v in corrects)
+    question = spec['stem']
+    explanation = (
+        f'多选题须完整选对方可得分。依据《{name}》{sec}：「{quote}」，'
+        f'属于该条所列内容的是 {"、".join(corrects)}。'
+        + ('；'.join(f'"{x}"' for x in wrongs))
+        + ' 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。'
+    )
+    star = star_of(u, corrects[0], 'quote')
+    return {
+        'id': f'{cid}-Q{idx + 1:04d}',
+        'category': cat['category'],
+        'subject': cat['category'],
+        'type': 'multiple',
+        'question': question,
+        'options': options,
+        'answer': answer,
+        'explanation': explanation,
+        'knowledgePoints': [corrects[0], (sec if sec != '原文' else name)[:24]],
+        'difficulty': 'hard',
+        'importance': 'high' if star >= 4 else 'medium',
+        'source': f'{name}｜{sec}',
+        'sourceUrl': meta['url'],
+        'publishDate': meta['date'] or '2026-12-20',
+        'verified': True,
+        'status': 'current',
+        'updatedAt': TODAY,
+        'year': int((meta['date'] or '2026')[:4]),
+        'policyName': name,
+        'policyId': cid,
+        'catalogId': cid,
+        'attributionConfirmed': True,
+        'subCategory': cat['subCategory'],
+        'sourceDocument': name,
+        'sourceArticle': f'{name} {sec}',
+        'questionOrigin': 'policy_original_derivation',
+        'classicQuestion': False,
+        'examFrequency': star,
+        'examFrequencyLabel': STAR_LABEL[star],
+        'frequencyEvidence': [],
+        'starReason': star_reason(u, star, 'quote'),
+        'star': star,
+    }
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     total, report = 0, []
@@ -552,8 +680,10 @@ def main():
         existing = json.load(open(existing_path, encoding='utf-8')) if os.path.exists(existing_path) else []
         # 只把「非本生成器产出」的题目算作原有题，保证重复运行生成器是幂等的
         own = re.compile(rf'^{re.escape(cid)}-Q\d{{4}}$')
-        have = len({q['id'] for q in existing
-                    if q.get('verified') and q.get('explanation') and not own.match(q['id'])})
+        base_qs = [q for q in existing
+                   if q.get('verified') and q.get('explanation') and not own.match(q['id'])]
+        have = len({q['id'] for q in base_qs})
+        have_types = {q['type'] for q in base_qs}
         need = max(0, cat['minQuestions'] - have)
         us = units(cid)
         pool = build_pool(us)
@@ -599,6 +729,40 @@ def main():
                 q = make_question(cid, u, len(rows) + step * 3, pool, rng,
                                   skip=used_keys.get(sig, set()))
                 if accept(q, sig):
+                    break
+        # 题型兜底：每份政策独立题库（原有题 + 本次生成题）必须同时有单选、多选、判断
+        present = {q['type'] for q in rows} | have_types
+        if cid in FIXED_MULTI:
+            # 用人工校准的多选题替换自动生成的同类题，避免选项出现残片
+            rows = [q for q in rows if q['type'] != 'multiple']
+            for spec in FIXED_MULTI[cid]:
+                q = make_fixed_multi(cid, us, spec, len(rows), pool, rng)
+                if q and q['question'] not in {r['question'] for r in rows}:
+                    rows.append(q)
+            # 替换后若低于最低题量，用非多选原句补足（多选已由上面保证）
+            if len(rows) < need:
+                for u in us:
+                    if len(rows) >= need:
+                        break
+                    sig = re.sub(r'\s+', '', u['text'])[:40]
+                    for step in range(4):
+                        q = make_question(cid, u, len(rows) + step * 3, pool, rng,
+                                          skip=used_keys.get(sig, set()))
+                        if q and q['type'] != 'multiple' and q['question'] not in {r['question'] for r in rows}:
+                            rows.append(q)
+                            break
+            present = {q['type'] for q in rows} | have_types
+        for need_type in ('single', 'multiple', 'judge'):
+            if need_type in present:
+                continue
+            for u in us:
+                sig = re.sub(r'\s+', '', u['text'])[:40]
+                q = make_question(cid, u, len(rows), pool, rng, force_type=need_type,
+                                  skip=used_keys.get(sig, set()))
+                if q and q['type'] == need_type and q['question'] not in {r['question'] for r in rows}:
+                    rows.append(q)
+                    used_keys.setdefault(sig, set()).add(q.pop('_key'))
+                    present.add(need_type)
                     break
         for i, q in enumerate(rows):
             q['id'] = f'{cid}-Q{i + 1:04d}'      # 统一按出题顺序重排，避免多轮候选产生重复编号

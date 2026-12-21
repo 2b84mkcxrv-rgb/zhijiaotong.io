@@ -691,5 +691,52 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-09-Q0017",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "《职业学校兼职教师管理办法》规定，职业学校与兼职教师依法签订的工作协议应明确双方的权利和义务。下列属于协议应包括内容的有（　）。",
+  "options": {
+   "A": "工作报酬",
+   "B": "工作时间",
+   "C": "学历提升",
+   "D": "劳动保护",
+   "E": "职称评审"
+  },
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第十四条：「第十四条职业学校与对口合作企事业单位的选派人员及与面向社会聘请人员依法签订的工作协议均应明确双方的权利和义务，包括但不限于：工作时间、工作方式、工作任务及要求、工作报酬、劳动保护、工作考核、协议解除、协议终止条件等内容。」，属于该条所列内容的是 工作时间、工作报酬、劳动保护。\"职称评审\"；\"学历提升\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "工作时间",
+   "第十四条"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十四条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
+  "publishDate": "2023-08-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "policyId": "P-09",
+  "catalogId": "P-09",
+  "attributionConfirmed": true,
+  "subCategory": "教师管理",
+  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十四条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

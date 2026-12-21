@@ -995,5 +995,53 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-02-Q0024",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "《关于加强新时代高技能人才队伍建设的意见》提出，到“十四五”时期末，高技能人才发展目标包括（　）。",
+  "options": {
+   "A": "评价机制更加科学",
+   "B": "高技能人才占技能人才的比例达到50%",
+   "C": "岗位使用更加合理",
+   "D": "培养体系更加完善",
+   "E": "激励保障更加有力"
+  },
+  "answer": [
+   "A",
+   "C",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于加强新时代高技能人才队伍建设的意见》一：「到“十四五”时期末，高技能人才制度政策更加健全、培养体系更加完善、岗位使用更加合理、评价机制更加科学、激励保障更加有力，尊重技能尊重劳动的社会氛围更加浓厚，技能人才规模不断壮大、素质稳步提升、结构持续优化、收入稳定增加，技能人才占就业人员的比例达到30%以上，高技能人才占技能人才的比例达到1/3，东部省份高技能人才占技能人才的比例达到35%。」，属于该条所列内容的是 培养体系更加完善、岗位使用更加合理、评价机制更加科学、激励保障更加有力。\"高技能人才占技能人才的比例达到50%\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "培养体系更加完善",
+   "一"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

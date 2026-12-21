@@ -149,6 +149,13 @@ if (Array.isArray(catalog)) {
       const main = questionMap.get(q.id);
       if (main && JSON.stringify(main) !== JSON.stringify(q)) errors.push(`${c.id} 题库题目 ${q.id} 与主题库内容不一致`);
     }
+    if (c.minQuestions > 0) {
+      if (rows.length < c.minQuestions) errors.push(`${c.id} 独立题库 ${rows.length} 题，低于最低要求 ${c.minQuestions} 题`);
+      const typeSet = new Set(rows.map((q) => q.type));
+      for (const [t, label] of [['single', '单选题'], ['multiple', '多选题'], ['judge', '判断题']]) {
+        if (!typeSet.has(t)) errors.push(`${c.id} 独立题库缺少${label}（单选/多选/判断须同时具备）`);
+      }
+    }
     if (c.quotaConfirmed) {
       quota.target += c.minQuestions;
       quota.gap += Math.max(0, c.minQuestions - c.effectiveQuestionCount);

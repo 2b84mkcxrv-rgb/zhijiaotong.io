@@ -423,7 +423,7 @@
    "category": "国家职业教育政策",
    "name": "关于进一步加强和改进职业院校学生心理健康工作的通 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-01.json",
-   "count": 13,
+   "count": 14,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -434,7 +434,7 @@
    "category": "国家职业教育政策",
    "name": "关于加强新时代高技能人才队伍建设的意见 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-02.json",
-   "count": 23,
+   "count": 24,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -467,7 +467,7 @@
    "category": "国家职业教育政策",
    "name": "大国工匠人才培育工程实施办法（试行） 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-05.json",
-   "count": 13,
+   "count": 14,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -500,7 +500,7 @@
    "category": "国家职业教育政策",
    "name": "关于印发《全国职业教育教师企业实践基地管理办法（ 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-08.json",
-   "count": 14,
+   "count": 15,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -511,7 +511,7 @@
    "category": "职业教育法律法规",
    "name": "教育部等四部门关于印发《职业学校兼职教师管理办法 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-09.json",
-   "count": 16,
+   "count": 17,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -522,7 +522,7 @@
    "category": "国家职业教育政策",
    "name": "教育部办公厅关于进一步加强全国职业院校教师教学创 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-10.json",
-   "count": 12,
+   "count": 13,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -674,7 +674,7 @@
    "id": "ima-P-24",
    "kind": "questions",
    "category": "国家职业教育政策",
-   "name": "职业学校校企合作促进办法 政策专项题库（官方原文衍生）",
+   "name": "教育部关于职业院校专业人才培养方案制订与实施工作 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-24.json",
    "count": 25,
    "updatedAt": "2026-12-20",
@@ -841,7 +841,7 @@
    "category": "国家职业教育政策",
    "name": "教育部等九部门关于办好2026年职业教育活动周的 政策专项题库（官方原文衍生）",
    "path": "questions/ima/P-39.json",
-   "count": 19,
+   "count": 20,
    "updatedAt": "2026-12-20",
    "description": "依据 ima 知识库核实的官方政策原文逐条挖掘考点，含原文条款出处与详细解析",
    "enabled": true
@@ -1039,6 +1039,6 @@
   "quotaPendingCount": 3,
   "minQuestionsTotal": 1173,
   "autonomousQuestionsTotal": 50,
-  "effectiveQuestionsTotal": 1367
+  "effectiveQuestionsTotal": 1374
  }
 }

@@ -816,5 +816,53 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-39-Q0020",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "《教育部等九部门关于办好2026年职业教育活动周的通知》提出，各地要通过“四开放”加强“身边的职业教育”展示宣传。“四开放”包括（　）。",
+  "options": {
+   "A": "开放赛场",
+   "B": "开放校园",
+   "C": "开放课堂",
+   "D": "开放企业",
+   "E": "开放院所"
+  },
+  "answer": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《教育部等九部门关于办好2026年职业教育活动周的通知》（二）地方特色活动：「各地要充分运用人工智能、短视频等新技术新载体，通过“四开放”（开放企业、开放校园、开放院所、开放赛场）、“三贴近”（贴近社会、贴近生活、贴近群众）、“两走进”（走进社区、走进乡村）等，以可感可及的方式，加强“身边的职业教育”展示宣传。」，属于该条所列内容的是 开放企业、开放校园、开放院所、开放赛场。\"开放课堂\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "开放企业",
+   "（二）地方特色活动"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "教育部等九部门关于办好2026年职业教育活动周的通知｜（二）地方特色活动",
+  "sourceUrl": "http://www.moe.gov.cn/srcsite/A07/s7055/202604/t20260430_1435284.html",
+  "publishDate": "2026-04-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "教育部等九部门关于办好2026年职业教育活动周的通知",
+  "policyId": "P-39",
+  "catalogId": "P-39",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育活动周",
+  "sourceDocument": "教育部等九部门关于办好2026年职业教育活动周的通知",
+  "sourceArticle": "教育部等九部门关于办好2026年职业教育活动周的通知｜（二）地方特色活动",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

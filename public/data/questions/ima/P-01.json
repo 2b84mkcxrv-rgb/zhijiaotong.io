@@ -564,5 +564,53 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-01-Q0014",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，职业院校要通过多种形式向学生提供经常、及时、有效的心理健康咨询与指导服务。下列属于通知所列咨询服务形式的有（　）。",
+  "options": {
+   "A": "网络咨询",
+   "B": "个体咨询",
+   "C": "电话咨询",
+   "D": "家庭走访",
+   "E": "团体辅导"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「用好心理辅导室、心理咨询服务平台，通过个体咨询、团体辅导、电话咨询、网络咨询等多种形式，向学生提供经常、及时、有效的心理健康咨询与指导服务，对咨询中发现的重要异常情况及时响应。」，属于该条所列内容的是 个体咨询、团体辅导、电话咨询、网络咨询。\"家庭走访\" 不属于该条款所列内容（或与原文表述不符），不选。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "个体咨询",
+   "关于进一步加强和改进职业院校学生心理健康工作的通"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
+  "publishDate": "2023-07-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "policyId": "P-01",
+  "catalogId": "P-01",
+  "attributionConfirmed": true,
+  "subCategory": "学生实习",
+  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

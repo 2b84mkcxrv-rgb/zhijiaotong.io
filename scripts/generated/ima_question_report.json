@@ -4,14 +4,15 @@
   "name": "关于进一步加强和改进职业院校学生心理健康",
   "min": 13,
   "have": 0,
-  "added": 13,
-  "total": 13,
+  "added": 14,
+  "total": 14,
   "types": {
    "single": 10,
-   "judge": 3
+   "judge": 3,
+   "multiple": 1
   },
   "stars": {
-   "3": 12,
+   "3": 13,
    "4": 1
   },
   "units": 26
@@ -21,16 +22,17 @@
   "name": "关于加强新时代高技能人才队伍建设的意见",
   "min": 23,
   "have": 0,
-  "added": 23,
-  "total": 23,
+  "added": 24,
+  "total": 24,
   "types": {
    "single": 17,
    "judge": 5,
-   "blank": 1
+   "blank": 1,
+   "multiple": 1
   },
   "stars": {
    "4": 6,
-   "3": 17
+   "3": 18
   },
   "units": 100
  },
@@ -74,15 +76,16 @@
   "name": "大国工匠人才培育工程实施办法（试行）",
   "min": 13,
   "have": 0,
-  "added": 13,
-  "total": 13,
+  "added": 14,
+  "total": 14,
   "types": {
    "single": 10,
-   "judge": 3
+   "judge": 3,
+   "multiple": 1
   },
   "stars": {
    "4": 3,
-   "3": 10
+   "3": 11
   },
   "units": 65
  },
@@ -132,15 +135,16 @@
   "name": "关于印发《全国职业教育教师企业实践基地管",
   "min": 14,
   "have": 0,
-  "added": 14,
-  "total": 14,
+  "added": 15,
+  "total": 15,
   "types": {
    "single": 11,
-   "judge": 3
+   "judge": 3,
+   "multiple": 1
   },
   "stars": {
    "4": 4,
-   "3": 10
+   "3": 11
   },
   "units": 55
  },
@@ -149,15 +153,16 @@
   "name": "教育部等四部门关于印发《职业学校兼职教师",
   "min": 16,
   "have": 0,
-  "added": 16,
-  "total": 16,
+  "added": 17,
+  "total": 17,
   "types": {
    "single": 12,
    "judge": 3,
-   "blank": 1
+   "blank": 1,
+   "multiple": 1
   },
   "stars": {
-   "3": 12,
+   "3": 13,
    "4": 3,
    "2": 1
   },
@@ -168,15 +173,16 @@
   "name": "教育部办公厅关于进一步加强全国职业院校教",
   "min": 12,
   "have": 0,
-  "added": 12,
-  "total": 12,
+  "added": 13,
+  "total": 13,
   "types": {
    "single": 8,
    "judge": 3,
-   "blank": 1
+   "blank": 1,
+   "multiple": 1
   },
   "stars": {
-   "3": 6,
+   "3": 7,
    "5": 2,
    "4": 4
   },
@@ -436,7 +442,7 @@
  },
  {
   "cid": "P-24",
-  "name": "职业学校校企合作促进办法",
+  "name": "教育部关于职业院校专业人才培养方案制订与",
   "min": 25,
   "have": 0,
   "added": 25,
@@ -444,16 +450,14 @@
   "types": {
    "single": 16,
    "judge": 5,
-   "blank": 3,
-   "multiple": 1
+   "blank": 1,
+   "multiple": 3
   },
   "stars": {
-   "4": 13,
-   "5": 5,
-   "3": 6,
-   "2": 1
+   "3": 21,
+   "4": 4
   },
-  "units": 79
+  "units": 78
  },
  {
   "cid": "P-25",
@@ -729,16 +733,17 @@
   "name": "教育部等九部门关于办好2026年职业教育",
   "min": 19,
   "have": 0,
-  "added": 19,
-  "total": 19,
+  "added": 20,
+  "total": 20,
   "types": {
    "single": 13,
    "judge": 4,
-   "blank": 2
+   "blank": 2,
+   "multiple": 1
   },
   "stars": {
    "5": 3,
-   "3": 14,
+   "3": 15,
    "4": 2
   },
   "units": 33
