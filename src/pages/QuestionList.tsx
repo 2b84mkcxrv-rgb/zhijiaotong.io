@@ -7,13 +7,7 @@ import { Empty, Tag, toast, Highlight, SectionTitle } from '../components/ui';
 import { DIFFICULTY_LABEL, TYPE_LABEL, shuffle, answerText } from '../utils/grading';
 import { dateLabel } from '../utils/format';
 import { isFav, toggleFavorite } from '../services/localService';
-
-const PREFIX: Record<string, string> = {
-  'q-vocational-law': 'VLAW', 'q-vocational-policy': 'VPOL',
-  'q-education-theory': 'EDUT', 'q-psychology': 'PSYC',
-  'q-current-affairs': 'CAFF', 'q-education-news': 'ENEW',
-  'q-vocational-people': 'PEOP', 'q-leaders-speeches': 'SPCH', 'q-comprehensive': 'COMP',
-};
+import { questionInSource } from '../utils/questionSource';
 
 export default function QuestionList() {
   const nav = useNavigate();
@@ -54,7 +48,7 @@ export default function QuestionList() {
   const subCats = useMemo(() => [...new Set(data.questions.map((q) => q.subCategory || '').filter(Boolean))].sort(), [data.questions]);
 
   const list = useMemo(() => data.questions.filter((q) => {
-    if (f.source !== 'all' && !q.id.startsWith(`${PREFIX[f.source] || '###'}-`)) return false;
+    if (f.source !== 'all' && !questionInSource(q.id, f.source)) return false;
     if (f.category !== 'all' && q.category !== f.category) return false;
     if (f.type !== 'all' && q.type !== f.type) return false;
     if (f.difficulty !== 'all' && q.difficulty !== f.difficulty) return false;

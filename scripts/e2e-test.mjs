@@ -345,6 +345,20 @@ try {
     ok('政策详情含重要数字与易混内容', (await page.getByText('重要数字与时间').count()) > 0 && (await page.getByText('易混内容').count()) > 0);
   });
 
+  await step('政策专项题库可打开练习', async () => {
+    await page.goto(BASE + '#/bank/questions?source=ima-P-01', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=题目列表');
+    ok('按题库筛选政策专项题返回题目', (await page.locator('.card.tight').count()) === 14, `实际 ${await page.locator('.card.tight').count()}`);
+    await page.goto(BASE + '#/bank', { waitUntil: 'networkidle' });
+    await page.waitForSelector('text=按题库浏览');
+    const row = page.locator('.list-item', { hasText: '心理健康' }).first();
+    await row.getByRole('button', { name: '练习' }).click();
+    await page.waitForSelector('.practice-head', { timeout: 8000 });
+    const head = await page.locator('.practice-head').textContent();
+    ok('题库中心练习政策专项题库可进入答题', /1 \/ 14/.test(head || ''), head || '');
+    ok('未出现没有符合范围的题目提示', (await page.getByText('没有符合范围的题目').count()) === 0);
+  });
+
   await step('桌面宽屏响应式', async () => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto(BASE + '#/bank', { waitUntil: 'networkidle' });

@@ -9,6 +9,7 @@ import { practice } from '../services/sessionService';
 import { Empty, SectionTitle, Tag, toast } from '../components/ui';
 import { dateLabel, pct } from '../utils/format';
 import { shuffle } from '../utils/grading';
+import { filterBySource, questionInSource } from '../utils/questionSource';
 
 export default function Bank() {
   const nav = useNavigate();
@@ -22,14 +23,7 @@ export default function Bank() {
     return s ? s.count : 0;
   };
   const answerStat = (sid: string) => {
-    const prefix: Record<string, string> = {
-      'q-vocational-law': 'VLAW', 'q-vocational-policy': 'VPOL',
-      'q-education-theory': 'EDUT', 'q-psychology': 'PSYC',
-      'q-current-affairs': 'CAFF', 'q-education-news': 'ENEW',
-      'q-vocational-people': 'PEOP', 'q-leaders-speeches': 'SPCH', 'q-comprehensive': 'COMP',
-    };
-    const p = `${prefix[sid] || '###'}-`;
-    const ans = local.answers.filter((a) => a.questionId.startsWith(p));
+    const ans = local.answers.filter((a) => questionInSource(a.questionId, sid));
     return { done: ans.length, acc: pct(ans.filter((a) => a.correct).length, ans.length) };
   };
 
@@ -39,13 +33,7 @@ export default function Bank() {
     nav('/practice');
   };
   const startSource = (sid: string, name: string) => {
-    const prefix: Record<string, string> = {
-      'q-vocational-law': 'VLAW', 'q-vocational-policy': 'VPOL',
-      'q-education-theory': 'EDUT', 'q-psychology': 'PSYC',
-      'q-current-affairs': 'CAFF', 'q-education-news': 'ENEW',
-      'q-vocational-people': 'PEOP', 'q-leaders-speeches': 'SPCH', 'q-comprehensive': 'COMP',
-    };
-    startIds(data.questions.filter((q) => q.id.startsWith(`${prefix[sid]}-`)).map((q) => q.id), 'chapter', `${name} · 章节练习`);
+    startIds(filterBySource(data.questions, sid).map((q) => q.id), 'chapter', `${name} · 章节练习`);
   };
 
   return (

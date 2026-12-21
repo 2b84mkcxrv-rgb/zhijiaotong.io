@@ -9,6 +9,7 @@ import { practice } from '../services/sessionService';
 import { SectionTitle, ProgressBar, Tag, toast } from '../components/ui';
 import { weekdayLabel, todayKey, dateLabel, pct } from '../utils/format';
 import { shuffle } from '../utils/grading';
+import { questionInSource } from '../utils/questionSource';
 
 export default function Home() {
   const nav = useNavigate();
@@ -21,23 +22,9 @@ export default function Home() {
   const qSources = (manifest?.sources || []).filter((s) => s.kind === 'questions' && s.enabled)
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   const answersBySource = (sid: string) => {
-    const ids = new Set((data.questions || []).filter((q) => {
-      const s = manifest?.sources.find((x) => x.id === sid);
-      return s && qBelongs(q.id, s.id);
-    }).map((q) => q.id));
+    const ids = new Set((data.questions || []).filter((q) => questionInSource(q.id, sid)).map((q) => q.id));
     const ans = local.answers.filter((a) => ids.has(a.questionId));
     return { done: ans.length, accuracy: pct(ans.filter((a) => a.correct).length, ans.length) };
-  };
-  // 依据题目 ID 前缀判定所属题库
-  const qBelongs = (qid: string, sid: string) => {
-    const prefix: Record<string, string> = {
-      'q-vocational-law': 'VLAW', 'q-vocational-policy': 'VPOL',
-      'q-education-theory': 'EDUT', 'q-psychology': 'PSYC',
-      'q-current-affairs': 'CAFF', 'q-education-news': 'ENEW',
-      'q-vocational-people': 'PEOP', 'q-leaders-speeches': 'SPCH',
-      'q-comprehensive': 'COMP',
-    };
-    return qid.startsWith(`${prefix[sid] || '###'}-`);
   };
 
   const todayTasks = local.plans.flatMap((p) => p.dailyTasks

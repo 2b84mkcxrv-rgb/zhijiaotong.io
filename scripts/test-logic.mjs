@@ -9,6 +9,7 @@ import {
 } from '../src/utils/grading.ts';
 import { checkBackup } from '../src/services/backupService.ts';
 import { toCSV, todayKey, clockLabel, durationLabel, pct, localDateKey } from '../src/utils/format.ts';
+import { questionInSource, filterBySource } from '../src/utils/questionSource.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 let passed = 0;
@@ -148,6 +149,16 @@ const qSources = manifest.sources.filter((s) => s.kind === 'questions');
 const questions = qSources.flatMap((s) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', s.path), 'utf8')));
 const typeCount = {};
 let wrongCaseCount = 0;
+// 题量管理/题库中心按数据源筛题：每个题库（含 41 个政策专项题库）必须能筛出自己的全部题目
+t('每个题库数据源都能筛出全部题目', () => {
+  for (const s of qSources) {
+    const rows = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', s.path), 'utf8'));
+    const own = filterBySource(questions, s.id).map((q) => q.id);
+    assert.equal(rows.length, s.count, `${s.id} 文件题数 ${rows.length} 与 manifest ${s.count} 不一致`);
+    assert.equal(own.length, rows.length, `${s.id} 只能筛出 ${own.length}/${rows.length} 题`);
+    for (const q of rows) assert.ok(questionInSource(q.id, s.id), `${s.id} 未识别题目 ${q.id}`);
+  }
+});
 for (const q of questions) {
   typeCount[q.type] = (typeCount[q.type] || 0) + 1;
   t(`题目 ${q.id} 格式`, () => assert.deepEqual(validateQuestion(q), []));
