@@ -43,7 +43,8 @@ function Shell() {
   }
   if (error) {
     return <div className="loading"><p style={{ color: 'var(--red)' }}>数据加载失败：{error}</p>
-      <p className="small mt8">请检查 public/data/manifest.json 是否存在，或刷新页面重试。</p></div>;
+      <p className="small mt8">请检查网络或 public/data/manifest.json 是否存在，然后重试。</p>
+      <button className="btn primary mt12" onClick={() => { void loadAll().catch(() => {}); }}>重新加载</button></div>;
   }
   return (
     <HashRouter>

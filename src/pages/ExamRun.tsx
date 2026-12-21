@@ -106,7 +106,14 @@ export default function ExamRun() {
       <div className="q-body">
         <div className="q-meta"><Tag color="orange">{TYPE_LABEL[q.type]}</Tag><span className="small muted">第 {s.cursor + 1} / {s.ids.length} 题</span><span className="tiny muted">{q.id}</span></div>
         <div className="q-stem">{q.question}</div>
-        {Object.entries(q.options).map(([k, v]) => {
+        {q.type === 'blank' ? (
+          <div className="field mt8">
+            <label className="label">填写答案（交卷后统一判分，忽略空白与常见标点）</label>
+            <input className="input" placeholder="在此输入答案"
+              value={(s.answers[q.id] || [''])[0] || ''}
+              onChange={(e) => update({ ...s, answers: { ...s.answers, [q.id]: e.target.value ? [e.target.value] : [] } })} />
+          </div>
+        ) : Object.entries(q.options).map(([k, v]) => {
           const sel = (s.answers[q.id] || []).includes(k);
           return <button key={k} className={`option ${sel ? 'selected' : ''}`} onClick={() => choose(k)}>
             <span className="okey">{k}</span><span className="grow">{v}</span>

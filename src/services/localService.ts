@@ -5,7 +5,7 @@ import type {
   Question, QuestionSnapshot,
 } from '../types';
 import { makeSnapshot, gradeQuestion } from '../utils/grading';
-import { todayKey, uid, pct } from '../utils/format';
+import { todayKey, uid, pct, localDateKey } from '../utils/format';
 
 export interface LocalSnapshot {
   answers: AnswerRecord[];
@@ -237,10 +237,10 @@ export function computeStats(s: LocalSnapshot): Stats {
   const totalAnswered = answers.length;
   const totalCorrect = answers.filter((a) => a.correct).length;
   const today = todayKey();
-  const todayAnswers = answers.filter((a) => a.at.slice(0, 10) === today);
-  const studySet = new Set<string>(answers.map((a) => a.at.slice(0, 10)));
+  const todayAnswers = answers.filter((a) => localDateKey(a.at) === today);
+  const studySet = new Set<string>(answers.map((a) => localDateKey(a.at)));
   s.daily.forEach((d) => { if (d.answered > 0 || d.exams > 0) studySet.add(d.date); });
-  s.exams.forEach((e) => studySet.add(e.startedAt.slice(0, 10)));
+  s.exams.forEach((e) => studySet.add(localDateKey(e.startedAt)));
   const days = [...studySet].sort();
   let streak = 0;
   let cursor = new Date();

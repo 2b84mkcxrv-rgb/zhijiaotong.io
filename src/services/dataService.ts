@@ -161,6 +161,7 @@ export function loadAll(): Promise<DataState> {
       state = { loading: false, loaded: true, error: '', manifest, data, warnings };
     } catch (e) {
       state = { ...state, loading: false, loaded: true, error: e instanceof Error ? e.message : String(e), warnings };
+      loadPromise = null; // 允许加载失败后再次重试
     }
     emit();
     return state;

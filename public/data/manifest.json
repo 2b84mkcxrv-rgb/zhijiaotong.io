@@ -1,7 +1,7 @@
 {
  "app": "职教通",
  "dataVersion": "1.0.0",
- "generatedAt": "2026-12-20",
+ "generatedAt": "2026-12-21",
  "categories": [
   {
    "id": "law",
@@ -72,7 +72,7 @@
    "name": "职业教育法律法规题库",
    "path": "questions/vocational_law.json",
    "count": 57,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "以职业教育法、教育法、高等教育法、教师法、民办教育促进法等为依据的题目",
    "enabled": true
   },
@@ -83,7 +83,7 @@
    "name": "国家职业教育政策题库",
    "path": "questions/vocational_policy.json",
    "count": 52,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "职教20条、高质量发展意见、体系建设改革意见、双师型队伍、产教融合等政策题目",
    "enabled": true
   },
@@ -94,7 +94,7 @@
    "name": "教育学理论题库",
    "path": "questions/education_theory.json",
    "count": 34,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育学基本理论、教学原则与方法、德育、课程与职业教育学",
    "enabled": true
   },
@@ -105,7 +105,7 @@
    "name": "教育心理学题库",
    "path": "questions/psychology.json",
    "count": 25,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育心理学、学习理论、学生心理发展与教师专业发展",
    "enabled": true
   },
@@ -116,7 +116,7 @@
    "name": "时事政治题库",
    "path": "questions/current_affairs.json",
    "count": 16,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "国家重要会议、重大规划、科技创新与人才发展时政",
    "enabled": true
   },
@@ -127,7 +127,7 @@
    "name": "教育时政题库",
    "path": "questions/education_news.json",
    "count": 11,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育部最新政策、教育强国建设、教育数字化、职业院校发展",
    "enabled": true
   },
@@ -138,7 +138,7 @@
    "name": "职教人物与教育家题库",
    "path": "questions/vocational_people.json",
    "count": 26,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "中外教育家、职业教育代表人物及其理论著作",
    "enabled": true
   },
@@ -149,7 +149,7 @@
    "name": "领导人重要讲话题库",
    "path": "questions/leaders_speeches.json",
    "count": 13,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "关于教育、职业教育、教师队伍、技能人才与教育强国的重要论述",
    "enabled": true
   },
@@ -160,7 +160,7 @@
    "name": "职教考试重点与综合题库",
    "path": "questions/comprehensive.json",
    "count": 13,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "高频考点、易混淆知识点、重要数字与跨分类综合练习",
    "enabled": true
   },
@@ -171,7 +171,7 @@
    "name": "法律法规原文",
    "path": "policies/laws.json",
    "count": 5,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "法律全文与法规文件",
    "enabled": true
   },
@@ -182,7 +182,7 @@
    "name": "国家职业教育政策",
    "path": "policies/national_policies.json",
    "count": 7,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "党中央国务院印发的职教重大政策",
    "enabled": true
   },
@@ -193,7 +193,7 @@
    "name": "教育部文件",
    "path": "policies/education_department.json",
    "count": 4,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育部等部门发布的重要文件",
    "enabled": true
   },
@@ -204,7 +204,7 @@
    "name": "教师队伍建设文件",
    "path": "policies/teacher_development.json",
    "count": 2,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "双师型教师队伍与教师发展文件",
    "enabled": true
   },
@@ -215,7 +215,7 @@
    "name": "产教融合文件",
    "path": "policies/industry_education.json",
    "count": 3,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "产教融合、校企合作、现场工程师等文件",
    "enabled": true
   },
@@ -226,7 +226,7 @@
    "name": "职业教育教学改革文件",
    "path": "policies/education_reform.json",
    "count": 3,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教学改革、评价改革与教育强国相关文件",
    "enabled": true
   },
@@ -237,7 +237,7 @@
    "name": "教育学理论知识",
    "path": "theory/education.json",
    "count": 8,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育学基本理论、教学原则、德育与课程论",
    "enabled": true
   },
@@ -248,7 +248,7 @@
    "name": "教育心理学知识",
    "path": "theory/psychology.json",
    "count": 6,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "学习理论、认知发展、学习动机",
    "enabled": true
   },
@@ -259,7 +259,7 @@
    "name": "职业教育学知识",
    "path": "theory/vocational_education.json",
    "count": 6,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "职业教育学、职教教学理论、产教融合理论",
    "enabled": true
   },
@@ -270,7 +270,7 @@
    "name": "中国近现代教育家",
    "path": "people/chinese_educators.json",
    "count": 8,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "黄炎培、陶行知、蔡元培、陈鹤琴等",
    "enabled": true
   },
@@ -281,7 +281,7 @@
    "name": "国外教育学家与心理学家",
    "path": "people/foreign_educators.json",
    "count": 14,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "夸美纽斯、赫尔巴特、杜威、皮亚杰等",
    "enabled": true
   },
@@ -292,7 +292,7 @@
    "name": "国内职业教育代表人物",
    "path": "people/vocational_experts.json",
    "count": 4,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "中华职业教育社与职业教育实践人物",
    "enabled": true
   },
@@ -303,7 +303,7 @@
    "name": "国家重要时政",
    "path": "current_affairs/national.json",
    "count": 8,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "国家重要会议与重大规划",
    "enabled": true
   },
@@ -314,7 +314,7 @@
    "name": "教育时政要闻",
    "path": "current_affairs/education.json",
    "count": 6,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "教育部政策与教育强国建设进展",
    "enabled": true
   },
@@ -325,7 +325,7 @@
    "name": "职业教育时政",
    "path": "current_affairs/vocational_education.json",
    "count": 8,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "职业院校发展、技能人才培养、世界职教发展",
    "enabled": true
   },
@@ -336,7 +336,7 @@
    "name": "关于教育的重要论述",
    "path": "speeches/education_speeches.json",
    "count": 7,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "全国教育大会、教育强国、教师队伍建设相关论述",
    "enabled": true
   },
@@ -347,7 +347,7 @@
    "name": "关于职业教育的重要论述",
    "path": "speeches/vocational_education_speeches.json",
    "count": 4,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "职业教育、技能人才、产教融合相关重要指示",
    "enabled": true
   },
@@ -358,7 +358,7 @@
    "name": "考试重点知识卡",
    "path": "knowledge/exam_points.json",
    "count": 8,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "高频考点、必背数字、易混概念、重要时间节点",
    "enabled": true
   },
@@ -369,7 +369,7 @@
    "name": "模拟试卷模板",
    "path": "exams/mock_exams.json",
    "count": 6,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "可自定义题量与时间的专项/综合试卷",
    "enabled": true
   },
@@ -380,7 +380,7 @@
    "name": "网站公告",
    "path": "news/announcements.json",
    "count": 4,
-   "updatedAt": "2026-12-20",
+   "updatedAt": "2026-12-21",
    "description": "版本更新与数据更新公告",
    "enabled": true
   },

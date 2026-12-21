@@ -17,6 +17,7 @@ export default function Quota() {
   const stats = useMemo(() => {
     const shot = catalog.filter((c) => !c.isAdditional);
     const confirmed = shot.filter((c) => c.quotaConfirmed);
+    const shortfall = confirmed.reduce((s, c) => s + Math.max(0, c.minQuestions - c.effectiveQuestionCount), 0);
     return {
       shot: shot.length,
       confirmed: confirmed.length,
@@ -25,6 +26,9 @@ export default function Quota() {
       target: confirmed.reduce((s, c) => s + c.minQuestions, 0),
       autonomous: shot.filter((c) => !c.quotaConfirmed).reduce((s, c) => s + c.minQuestions, 0),
       actual: catalog.reduce((s, c) => s + c.effectiveQuestionCount, 0),
+      // 逐份缺口之和：超额完成的政策不能抵扣未达标政策的缺口
+      confirmedEffective: confirmed.reduce((s, c) => s + c.effectiveQuestionCount, 0),
+      shortfall,
       reached: confirmed.filter((c) => c.effectiveQuestionCount >= c.minQuestions).length,
       banks: catalog.filter((c) => c.hasIndependentBank).length,
       classic: catalog.reduce((s, c) => s + c.classicCount, 0),
@@ -65,23 +69,23 @@ export default function Quota() {
           <Stat v={stats.additional} t="其他重要政策" />
           <Stat v={stats.target} t="截图最低合计" c="var(--orange)" />
           <Stat v={stats.autonomous} t="自主规划合计" />
-          <Stat v={stats.actual} t="当前有效题量" c="var(--blue)" />
-          <Stat v={Math.max(0, stats.target - stats.actual)} t="尚缺题量" c="var(--red)" />
+          <Stat v={stats.confirmedEffective} t="明确政策已满足题量" c="var(--blue)" />
+          <Stat v={stats.shortfall} t="尚缺题量（逐份缺口之和）" c="var(--red)" />
           <Stat v={`${stats.reached}/${stats.confirmed}`} t="达标份数" />
           <Stat v={stats.banks} t="独立题库" />
           <Stat v={stats.verifiedOriginal} t="原文已核验" />
           <Stat v={stats.classic} t="经典题" />
         </div>
-        <div className="mt12"><ProgressBar value={stats.target ? (stats.actual / stats.target) * 100 : 0} /></div>
+        <div className="mt12"><ProgressBar value={stats.target ? ((stats.target - stats.shortfall) / stats.target) * 100 : 0} /></div>
         <div className="tiny muted mt8">
           星级分布（按唯一题目 ID）：五星 {stats.starTotal[0]} / 四星 {stats.starTotal[1]} / 三星 {stats.starTotal[2]} / 二星 {stats.starTotal[3]} / 一星 {stats.starTotal[4]}。
-          题量依据唯一题目 ID 统计，综合模拟考试抽题不重复计入任何政策题库。
+          全部政策有效题量合计 {stats.actual} 题（含题量待确认与补充政策）。题量依据唯一题目 ID 统计，综合模拟考试抽题不重复计入任何政策题库。
         </div>
-        {stats.actual < stats.target && <div className="card tight mt12" style={{ background: 'var(--orange-soft)' }}>
+        {stats.shortfall > 0 && <div className="card tight mt12" style={{ background: 'var(--orange-soft)' }}>
           <div className="row small" style={{ gap: 8, alignItems: 'flex-start' }}>
             <AlertTriangle size={16} color="var(--orange-deep)" style={{ flex: 'none', marginTop: 2 }} />
             <span><b>题量未完成，不用全站总题量掩盖单份政策缺口。</b><br />
-              当前有效政策题 {stats.actual} 题，距截图明确最低合计 {stats.target} 题还差 {stats.target - stats.actual} 题；
+              38 份题量明确政策中，当前已满足题量 {stats.confirmedEffective} / {stats.target} 题，尚缺 {stats.shortfall} 题（逐份缺口之和，超额政策不抵扣其他政策缺口）；
               {stats.reached} / {stats.confirmed} 份达标。逐份缺口见下表。补充题目需依据政策官方原文逐份核写出题，本站不以改写、复制或跨政策凑数填充。</span>
           </div>
         </div>}

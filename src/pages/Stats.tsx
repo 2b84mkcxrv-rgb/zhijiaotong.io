@@ -4,7 +4,7 @@ import { ArrowLeft, BarChart3, CalendarDays } from 'lucide-react';
 import { useLocal } from '../hooks/useAppData';
 import { computeStats } from '../services/localService';
 import { Empty, SectionTitle, Tag, ProgressBar } from '../components/ui';
-import { dateLabel, todayKey } from '../utils/format';
+import { dateLabel, todayKey, localDateKey } from '../utils/format';
 
 export default function Stats() {
   const nav = useNavigate();
@@ -14,7 +14,7 @@ export default function Stats() {
   const daily = useMemo(() => {
     const m = new Map<string, { answered: number; correct: number; exams: number }>();
     local.answers.forEach((a) => {
-      const d = a.at.slice(0, 10);
+      const d = localDateKey(a.at);
       const v = m.get(d) || { answered: 0, correct: 0, exams: 0 };
       v.answered++; if (a.correct) v.correct++;
       m.set(d, v);
@@ -25,7 +25,7 @@ export default function Stats() {
       m.set(r.date, v);
     });
     local.exams.forEach((e) => {
-      const d = e.startedAt.slice(0, 10);
+      const d = localDateKey(e.startedAt);
       const v = m.get(d) || { answered: 0, correct: 0, exams: 0 };
       v.exams++;
       m.set(d, v);
@@ -48,7 +48,7 @@ export default function Stats() {
     const out: { date: string; count: number }[] = [];
     for (let i = 13; i >= 0; i--) {
       const d = todayKey(new Date(Date.now() - i * 86400000));
-      out.push({ date: d, count: local.answers.filter((a) => a.at.slice(0, 10) === d).length });
+      out.push({ date: d, count: local.answers.filter((a) => localDateKey(a.at) === d).length });
     }
     return out;
   }, [local.answers]);

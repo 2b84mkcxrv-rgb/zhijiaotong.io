@@ -47,18 +47,23 @@ export default function Practice() {
     window.scrollTo({ top: 0 });
   };
 
-  const submit = async () => {
+  const submit = async (overrideSelected?: string[], asWrong = false) => {
     if (!session || !q || submitted) return;
+    const ans = asWrong ? [] : (overrideSelected ?? selected);
+    if (!asWrong && !ans.some((x) => x.trim())) {
+      toast(q.type === 'blank' ? '请先填写答案' : '请先选择答案');
+      return;
+    }
     const real = questionById(q.id);
     if (!real) { toast('题目数据已更新，无法判分'); return; }
-    const correct = await recordAnswer(real, selected, session.mode, 0);
+    const correct = await recordAnswer(real, ans, session.mode, 0);
     const next: PracticeSession = {
       ...session,
-      results: { ...session.results, [q.id]: { selected: [...selected], correct } },
+      results: { ...session.results, [q.id]: { selected: [...ans], correct } },
     };
     update(next);
     void saveProgress(`practice:${next.id}`, Object.keys(next.results), next.cursor);
-    toast(correct ? '回答正确' : '回答错误，已加入错题本');
+    toast(asWrong ? '已按答错记入错题本，请对照解析复习' : correct ? '回答正确' : '回答错误，已加入错题本');
   };
 
   const doFav = async () => {
@@ -188,7 +193,7 @@ export default function Practice() {
           <>
             <button className="btn ghost" onClick={() => { setSelected([]); }}>清空</button>
             <button className="btn primary" onClick={() => void submit()}>提交答案</button>
-            <button className="btn outline" onClick={() => void submit()}>查看解析</button>
+            <button className="btn outline" onClick={() => void submit([], true)}>不会，看解析</button>
           </>
         ) : session.cursor === session.ids.length - 1 ? (
           <button className="btn primary grow" onClick={finish}>完成练习</button>

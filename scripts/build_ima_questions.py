@@ -126,9 +126,16 @@ BAD_END = ('等', '和', '与', '及', '的', '或', '在', '把', '将', '为',
            '国家采取措施', '有关部门', '相关工作', '其他')
 
 
+def balanced(x):
+    """括号必须成对，避免把「直辖市教育厅(教委)」截成「直辖市教育厅(教委」。"""
+    return x.count('（') + x.count('(') == x.count('）') + x.count(')')
+
+
 def clean_option(x):
     """选项必须是完整、可作考点的政策短语，不能是被截断的残句。"""
     if not substantive(x):
+        return False
+    if '…' in x or not balanced(x):
         return False
     if len(x) < 4 or len(x) > 26 or x.endswith(BAD_END):
         return False
@@ -173,6 +180,13 @@ def phrase_candidates(s):
         x = (x or '').strip('　 ，,。；;：:、"“”「」《》（）()')
         if not x or len(x) < 2 or len(x) > 26:
             return
+        if '…' in x or not balanced(x):
+            return
+        # 以介词/连词/副词性成分开头的切分残片不能作为选项或考点
+        if x.startswith(('及时', '加快', '积极', '大力', '全面', '统筹', '协同', '共同', '进一步',
+                         '持续', '不断', '切实', '有序', '稳步', '目标', '或者', '以及', '并且',
+                         '同时', '从而', '因此')) or x[0] in '在对向为以把将由从于与和及或并而':
+            return
         if cat == 'concept' and not clean_option(x):
             return
         if cat == 'quote' and not substantive(x):
@@ -194,12 +208,13 @@ def phrase_candidates(s):
         part = part.strip()
         if 3 <= len(part) <= 20 and not re.search(r'[。；]', part):
             add(part, 'concept')
-    # 「应当/不得/…」后的动宾短语
+    # 「应当/不得/…」后的动宾短语：只取到下一个标点为止的完整片段，不按字数硬截断
     for h in KEY_HINT:
         i = s.find(h)
         if i >= 0:
-            tail = s[i:i + 16]
-            add(tail.split('，')[0].split('；')[0], 'concept')
+            seg = re.split(r'[，,。；;：:！？]', s[i:])[0].strip()
+            if 3 <= len(seg) <= 24:
+                add(seg, 'concept')
     return out
 
 
@@ -314,6 +329,11 @@ PREDICATE = re.compile(r'应当|必须|不得|可以|负责|明确|规定|提出
                        r'发展|建设|加强|设立|采取|开展|组织|推动|按照|纳入|委托|实施|接受|'
                        r'通过|为了|根据|由|对|将|把|是|有|为|并|或|以及|其中|分别|围绕|涉及')
 NOUN_END = set('育学校师生业构织门府部委会系制度化性务作设施程目案划准则点项类所心地台站库证书分能力才养训践革合融通价管督导障费金贴励助额例数量期年月日家万名次元件种级岗位工题标%)％')
+# 动词开头且长度很短的残片（如「成立政府」「构建教育」）不能作为并列要点
+BAD_NOUN_START = ('成立', '构建', '包括', '推动', '加强', '完善', '建立', '健全', '推进', '深化',
+                  '坚持', '实施', '开展', '支持', '鼓励', '引导', '落实', '强化', '优化', '扩大',
+                  '提高', '提升', '打造', '形成', '激发', '增强', '发挥', '接纳', '吸引', '允许')
+ALLOW_NOUN_START = ('促进就业', '促进创业', '产教融合', '校企合作', '工学结合', '育训结合', '德技并修')
 
 
 def noun_phrase(p):
@@ -325,6 +345,15 @@ def noun_phrase(p):
             return None
         x = x[:m.start()]
     x = re.sub(r'(和|与|及|或|的|等|并|中|上|下|方面|时|后|前)$', '', x).strip()
+    if not x or '…' in x or not balanced(x):
+        return None
+    if x[0] in '在对向为以把将由从于与和及或并而':
+        return None
+    if x.startswith(('及时', '加快', '积极', '大力', '全面', '统筹', '协同', '共同', '进一步', '持续',
+                     '不断', '切实', '有序', '稳步', '目标', '或者', '以及', '并且', '同时', '从而', '因此')):
+        return None
+    if len(x) <= 6 and x not in ALLOW_NOUN_START and x.startswith(BAD_NOUN_START):
+        return None
     if not (3 <= len(x) <= 18):
         return None
     if PREDICATE.search(x) or not substantive(x):
@@ -357,7 +386,7 @@ TPL_SINGLE = [
 ]
 TPL_JUDGE = [
     '判断：依据《{name}》{sec}，「{stmt}」这一表述是否正确？',
-    '根据《{name}》，下列表述是否正确：{stmt}。（　）',
+    '根据《{name}》，下列表述是否正确：{stmt}（　）',
 ]
 TPL_MULTI = [
     '《{name}》{sec}原文：「{clue}」下列哪些表述出自该条款？（多选，须完整选对）',
@@ -409,39 +438,21 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
     knowledge = [key, (sec or name)[:24]]
 
     if t in ('single',):
-        if idx % 4 == 2:
-            # 选出正确的原文表述：正确项为原句，干扰项为政策中其他条款的同类真实片段
-            question = TPL_SINGLE[2].format(**sub)
-            for i, v in enumerate(opts_src):
-                options[chr(65 + i)] = v
-            # 正确项用原句压缩，干扰项用同政策其他句子片段
-            others = [x['text'][:44] + '…' for x in pool['_units'] if x['text'] != s][:3]
-            if len(others) < 3:
-                question = TPL_SINGLE[0].format(**sub)
-            else:
-                opts2 = [s[:80] + ('…' if len(s) > 80 else '')] + others
-                rng.shuffle(opts2)
-                options = {chr(65 + i): v for i, v in enumerate(opts2)}
-                answer = [next(k for k, v in options.items() if v.startswith(s[:60]))]
-                explanation = (
-                    f'本题考查《{name}》{sec or "原文"}关于{key}的表述。'
-                    f'原文为：「{s}」。因此 "{s[:60]}{"…" if len(s) > 60 else ""}" 是唯一与原文一致的表述。'
-                    + '其余选项分别截取自本文件其他条款的原文片段，虽同属该政策内容，但并非本题所问条款的表述，属于典型的条款混淆项。'
-                )
-        if not explanation:
-            question = TPL_SINGLE[idx % 4].format(**sub)
-            options = {chr(65 + i): v for i, v in enumerate(opts_src)}
-            answer = [letter[key]]
-            explanation = (
-                f'本题考查《{name}》{sec or "原文"}中的{kc and ("重要数字/时间" if kc == "num" else "责任主体" if kc == "org" else "固定表述")}。'
-                f'原文表述为：「{s}」，故空缺处应为 "{key}"。'
-                + '；'.join(f'"{x}" 见本文件其他条款' for x in dis[:3])
-                + '，与本题所问位置不符，容易因记忆混淆而误选。'
-            )
+        # 选项为完整短语的原文挖空/固定表述题，不再生成「截取长句选正确项」的变体
+        question = TPL_SINGLE[[0, 1, 3][idx % 3]].format(**sub)
+        options = {chr(65 + i): v for i, v in enumerate(opts_src)}
+        answer = [letter[key]]
+        kind_label = '重要数字/时间' if kc == 'num' else '责任主体' if kc == 'org' else '固定表述'
+        explanation = (
+            f'本题考查《{name}》{sec or "原文"}中的{kind_label}。'
+            f'原文表述为：「{s}」因此空缺处应为 "{key}"。'
+            + '；'.join(f'"{x}" 见本文件其他条款' for x in dis[:3])
+            + '，与本题所问位置不符，容易因记忆混淆而误选。'
+        )
     elif t == 'judge':
         wrong = (idx % 3 == 1)
         stmt = s if not wrong else s.replace(key, dis[0], 1)
-        sub['stmt'] = stmt
+        sub['stmt'] = stmt.rstrip('。；;，,：: ') + '。'
         question = TPL_JUDGE[idx % 2].format(**sub)
         options = {'A': '正确', 'B': '错误'}
         answer = ['B' if wrong else 'A']
@@ -454,7 +465,8 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
     elif t == 'multiple':
         # 正确项 = 本句并列要点；干扰项 = 同政策其他条款的同类短语
         corrects = uniq_list[:3]
-        pool_c = [x for x in pool['items'] if x not in corrects
+        # 干扰项不能出现在本条款原文里（否则「属于该条款原文」的设问会产生歧义与错误解析）
+        pool_c = [x for x in pool['items'] if x not in corrects and x not in s and x not in name
                   and all(overlap(x, y) < 0.45 for y in corrects)]
         rng.shuffle(pool_c)
         wrongs = pool_c[:max(2, 4 - len(corrects))]
@@ -462,7 +474,12 @@ def make_question(cid, u, idx, pool, rng, force_type=None, skip=None):
         rng.shuffle(mix)
         options = {chr(65 + i): v for i, v in enumerate(mix)}
         answer = sorted(k for k, v in options.items() if v in corrects)
-        question = TPL_MULTI[idx % 2].format(**sub)
+        # 题干引文把正确项遮挡成横线：既保持题干唯一、可定位条款，又不泄露答案
+        red = s
+        for c in corrects:
+            red = red.replace(c, '____')
+        sub_m = {**sub, 'clue': red[:80] + ('…' if len(red) > 80 else '')}
+        question = TPL_MULTI[idx % 2].format(**sub_m)
         explanation = (
             f'多选题须完整选对方可得分。依据《{name}》{sec or "原文"}：「{s}」，'
             f'原文中出现且属于该条款的表述包括 {"、".join(corrects)}。'

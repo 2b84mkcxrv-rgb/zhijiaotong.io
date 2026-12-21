@@ -8,7 +8,7 @@ import {
   makeSnapshot, shuffle, calcScore, answerText, normalizeTextAnswer,
 } from '../src/utils/grading.ts';
 import { checkBackup } from '../src/services/backupService.ts';
-import { toCSV, todayKey, clockLabel, durationLabel, pct } from '../src/utils/format.ts';
+import { toCSV, todayKey, clockLabel, durationLabel, pct, localDateKey } from '../src/utils/format.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 let passed = 0;
@@ -166,6 +166,14 @@ for (const q of questions) {
 }
 
 console.log(`题目 ${questions.length} 道，题型分布: ${JSON.stringify(typeCount)}，漏选/错选反例 ${wrongCaseCount} 组`);
+
+t('localDateKey 按本地日期归类（避免 UTC 凌晨日期错位）', () => {
+  const early = new Date(2026, 11, 21, 0, 30, 0); // 本地时间 00:30
+  assert.equal(localDateKey(early.toISOString()), '2026-12-21');
+  const late = new Date(2026, 11, 21, 23, 50, 0);
+  assert.equal(localDateKey(late.toISOString()), '2026-12-21');
+});
+
 if (process.exitCode) {
   console.error(`\n测试未全部通过`);
   process.exit(1);

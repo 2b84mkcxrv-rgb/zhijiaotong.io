@@ -189,13 +189,51 @@ try {
     await page.getByRole('button', { name: /开始模拟考试/ }).click();
     await page.waitForSelector('.q-stem');
     ok('考试界面显示倒计时', (await page.locator('.practice-head').textContent()).includes(':'));
-    await page.locator('.option').first().click();
+    // 随机抽题可能抽到填空题或无选项题，两种作答控件都要能操作
+    if (await page.locator('.option').count()) await page.locator('.option').first().click();
+    else await page.locator('.q-body input.input').fill('测试作答');
     await page.getByRole('button', { name: '交卷' }).click();
     await page.getByRole('button', { name: '确认交卷' }).click();
     await page.waitForSelector('text=知识点掌握情况', { timeout: 15000 });
     ok('交卷后生成考试报告', (await page.getByText('考试报告').count()) > 0);
     ok('报告显示总分与正确率', (await page.getByText('正确率').count()) > 0);
     ok('报告显示错题分析', (await page.getByText('错题分析').count()) > 0);
+  });
+
+  await step('练习不会看解析与考试填空题', async () => {
+    // 练习页：未选择答案不能提交；「不会，看解析」应直接展开解析并按错题记录，而不是静默提交空答案
+    await page.evaluate(() => {
+      localStorage.setItem('zjt:practiceSession', JSON.stringify({
+        id: 'PR-E2E-GIVEUP', title: 'E2E 练习', mode: 'chapter', ids: ['VLAW-000001'],
+        cursor: 0, results: {}, startedAt: new Date().toISOString(),
+      }));
+    });
+    await page.goto(BASE + '#/practice', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.q-stem');
+    await page.getByRole('button', { name: '提交答案' }).click();
+    await page.waitForTimeout(250);
+    ok('练习未作答不能提交', (await page.locator('.result-box').count()) === 0);
+    await page.getByRole('button', { name: '不会，看解析' }).click();
+    await page.waitForSelector('.result-box');
+    const box = await page.locator('.result-box').textContent();
+    ok('「不会，看解析」直接展开解析并判错', box.includes('回答错误') && box.includes('详细解析'));
+
+    // 考试中填空题：必须出现输入框并可作答
+    await page.evaluate(() => {
+      localStorage.setItem('zjt:examSession', JSON.stringify({
+        id: 'EXAM-E2E-BLANK', title: 'E2E 填空专项', kind: 'special', category: '职业教育法律法规',
+        ids: ['P-35-Q0025'], startedAt: new Date().toISOString(), limitMs: 600000,
+        answers: {}, cursor: 0, finished: false,
+      }));
+    });
+    await page.goto(BASE + '#/exam/run', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.q-stem');
+    ok('考试中填空题显示输入框', (await page.locator('.q-body input.input').count()) === 1);
+    await page.locator('.q-body input.input').fill('职业学校');
+    await page.getByRole('button', { name: '交卷', exact: true }).click();
+    await page.getByRole('button', { name: '确认交卷' }).click();
+    await page.waitForSelector('text=知识点掌握情况', { timeout: 15000 });
+    ok('填空题考试可正常交卷并出报告', (await page.getByText('考试报告').count()) > 0);
   });
 
   await step('政策详情与原文阅读', async () => {

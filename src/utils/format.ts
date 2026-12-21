@@ -5,6 +5,13 @@ export function todayKey(d = new Date()): string {
   return `${y}-${m}-${day}`;
 }
 
+/** 把 ISO 时间戳转成本地日期键（YYYY-MM-DD），避免 UTC 切片在东八区凌晨算错日期 */
+export function localDateKey(iso?: string): string {
+  if (!iso) return '';
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? iso.slice(0, 10) : todayKey(d);
+}
+
 export function dateLabel(iso?: string): string {
   if (!iso) return '—';
   return iso.slice(0, 10);
