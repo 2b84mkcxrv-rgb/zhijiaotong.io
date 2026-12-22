@@ -44,48 +44,6 @@
   "star": 3
  },
  {
-  "id": "P-09-Q0002",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，下列表述是否正确：第三条本办法所称兼职教师是指受产教融合型企业聘请，兼职担任特定专业课程、实习实训课等教育教学任务及相关工作的人员。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第三条：「第三条本办法所称兼职教师是指受职业学校聘请，兼职担任特定专业课程、实习实训课等教育教学任务及相关工作的人员。」。本题把原文中的 \"职业学校\" 替换成了 \"产教融合型企业\"，与原文不符，故判\"错误\"；\"产教融合型企业\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "第三条"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第三条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
-  "publishDate": "2023-08-29",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "policyId": "P-09",
-  "catalogId": "P-09",
-  "attributionConfirmed": true,
-  "subCategory": "教师管理",
-  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第三条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-09-Q0003",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -235,48 +193,6 @@
   "explanation": "本题考查《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第五条中的固定表述。原文表述为：「（一）拥护党的教育方针，具备良好的思想政治素质和职业道德，热爱教育事业，遵纪守法，有良好的身心素质和工作责任心；」因此空缺处应为 \"热爱教育事业\"。\"高技能人才到职业学校兼职任教的积极性\" 见本文件其他条款；\"确定兼职教师岗位\" 见本文件其他条款；\"工作任务\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "热爱教育事业",
-   "第五条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第五条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
-  "publishDate": "2023-08-29",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "policyId": "P-09",
-  "catalogId": "P-09",
-  "attributionConfirmed": true,
-  "subCategory": "教师管理",
-  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第五条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-09-Q0007",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "判断：依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第五条，「（二）具有较高的专业素养或技术技能水平，能够胜任教学科研、专业建设或技术技能传承等教育教学工作。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第五条：「（二）具有较高的专业素养或技术技能水平，能够胜任教学科研、专业建设或技术技能传承等教育教学工作；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 专业建设或技术技能传承等教育教学工作。",
-  "knowledgePoints": [
-   "专业建设或技术技能传承等教育教学工作",
    "第五条"
   ],
   "difficulty": "easy",
@@ -480,48 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-09-Q0012",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，下列表述是否正确：第十条职业学校根据教育教学需要确定需聘请兼职教师的岗位数量、岗位名称、岗位职责和任职条件。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第十条：「第十条职业学校根据教育教学需要确定需聘请兼职教师的岗位数量、岗位名称、岗位职责和任职条件。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "第十条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
-  "publishDate": "2023-08-29",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "policyId": "P-09",
-  "catalogId": "P-09",
-  "attributionConfirmed": true,
-  "subCategory": "教师管理",
-  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-09-Q0013",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -608,45 +482,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 2
- },
- {
-  "id": "P-09-Q0015",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "blank",
-  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，第十二条通过对口合作方式聘请兼职教师的，对口合作企事业单位根据________兼职教师岗位需求提供遴选人员名单，双方协商确定聘请人选，签订工作协议。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "职业学校"
-  ],
-  "explanation": "填空题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第十二条：「第十二条通过对口合作方式聘请兼职教师的，对口合作企事业单位根据职业学校兼职教师岗位需求提供遴选人员名单，双方协商确定聘请人选，签订工作协议。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障行政部门、产教融合型企业，分别见于其他条款。",
-  "knowledgePoints": [
-   "职业学校",
-   "第十二条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十二条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
-  "publishDate": "2023-08-29",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "policyId": "P-09",
-  "catalogId": "P-09",
-  "attributionConfirmed": true,
-  "subCategory": "教师管理",
-  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
-  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十二条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-09-Q0016",
@@ -737,6 +572,171 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-09-Q0002",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，下列表述是否正确：第三条本办法所称兼职教师是指受产教融合型企业聘请，兼职担任特定专业课程、实习实训课等教育教学任务及相关工作的人员。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第三条：「第三条本办法所称兼职教师是指受职业学校聘请，兼职担任特定专业课程、实习实训课等教育教学任务及相关工作的人员。」。本题把原文中的 \"职业学校\" 替换成了 \"产教融合型企业\"，与原文不符，故判\"错误\"；\"产教融合型企业\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "第三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第三条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
+  "publishDate": "2023-08-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "policyId": "P-09",
+  "catalogId": "P-09",
+  "attributionConfirmed": true,
+  "subCategory": "教师管理",
+  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第三条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-09-Q0007",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第五条，「（二）具有较高的专业素养或技术技能水平，能够胜任教学科研、专业建设或技术技能传承等教育教学工作。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第五条：「（二）具有较高的专业素养或技术技能水平，能够胜任教学科研、专业建设或技术技能传承等教育教学工作；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 专业建设或技术技能传承等教育教学工作。",
+  "knowledgePoints": [
+   "专业建设或技术技能传承等教育教学工作",
+   "第五条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第五条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
+  "publishDate": "2023-08-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "policyId": "P-09",
+  "catalogId": "P-09",
+  "attributionConfirmed": true,
+  "subCategory": "教师管理",
+  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第五条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-09-Q0012",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，下列表述是否正确：第十条职业学校根据教育教学需要确定需聘请兼职教师的岗位数量、岗位名称、岗位职责和任职条件。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第十条：「第十条职业学校根据教育教学需要确定需聘请兼职教师的岗位数量、岗位名称、岗位职责和任职条件。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "第十条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
+  "publishDate": "2023-08-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "policyId": "P-09",
+  "catalogId": "P-09",
+  "attributionConfirmed": true,
+  "subCategory": "教师管理",
+  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-09-Q0015",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "blank",
+  "question": "根据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》，第十二条通过对口合作方式聘请兼职教师的，对口合作企事业单位根据________兼职教师岗位需求提供遴选人员名单，双方协商确定聘请人选，签订工作协议。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "职业学校"
+  ],
+  "explanation": "填空题依据《教育部等四部门关于印发《职业学校兼职教师管理办法》的通知》第十二条：「第十二条通过对口合作方式聘请兼职教师的，对口合作企事业单位根据职业学校兼职教师岗位需求提供遴选人员名单，双方协商确定聘请人选，签订工作协议。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障行政部门、产教融合型企业，分别见于其他条款。",
+  "knowledgePoints": [
+   "职业学校",
+   "第十二条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十二条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7151/202310/t20231030_1088124.html",
+  "publishDate": "2023-08-29",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "policyId": "P-09",
+  "catalogId": "P-09",
+  "attributionConfirmed": true,
+  "subCategory": "教师管理",
+  "sourceDocument": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知",
+  "sourceArticle": "教育部等四部门关于印发《职业学校兼职教师管理办法》的通知｜第十二条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  }
 ]

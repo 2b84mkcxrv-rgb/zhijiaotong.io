@@ -1,95 +1,5 @@
 [
  {
-  "id": "VPOL-000040",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "职业教育现场工程师专项培养计划由哪五个部门联合实施？",
-  "options": {
-   "A": "教育部",
-   "B": "工业和信息化部、国务院国资委",
-   "C": "中国工程院、全国工商联",
-   "D": "财政部、人力资源社会保障部"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C"
-  ],
-  "explanation": "教职成厅〔2022〕2号由教育部办公厅、工业和信息化部办公厅、国务院国资委办公厅、中国工程院办公厅、全国工商联办公厅联合印发。",
-  "knowledgePoints": [
-   "现场工程师",
-   "发文部门"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
-  "publishDate": "2022-09-15",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
-  "policyId": "P-03",
-  "catalogId": "P-03",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
-  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "VPOL-000041",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "职业教育现场工程师专项培养计划提出到2025年的目标包括：",
-  "options": {
-   "A": "累计不少于500所职业院校参加项目实施",
-   "B": "累计不少于1000家企业参加项目实施",
-   "C": "累计培养不少于20万名现场工程师",
-   "D": "累计培养不少于200万名现场工程师"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C"
-  ],
-  "explanation": "文件\"工作目标\"明确：到2025年，累计不少于500所职业院校、1000家企业参加项目实施，累计培养不少于20万名现场工程师。",
-  "knowledgePoints": [
-   "现场工程师",
-   "工作目标"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
-  "publishDate": "2022-09-15",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
-  "policyId": "P-03",
-  "catalogId": "P-03",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
-  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "VPOL-000042",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -151,52 +61,6 @@
   "knowledgePoints": [
    "现场工程师",
    "能力素质"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
-  "publishDate": "2022-09-15",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
-  "policyId": "P-03",
-  "catalogId": "P-03",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
-  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "VPOL-000044",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "职业教育现场工程师专项培养计划的重点任务包括：",
-  "options": {
-   "A": "校企联合实施学徒培养",
-   "B": "推进招生考试评价改革",
-   "C": "打造双师结构教学团队",
-   "D": "助力提升员工数字技能"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C",
-   "D"
-  ],
-  "explanation": "文件\"重点任务\"共四项，与上述选项一致。",
-  "knowledgePoints": [
-   "现场工程师",
-   "重点任务"
   ],
   "difficulty": "medium",
   "importance": "high",
@@ -309,48 +173,6 @@
   "star": 4
  },
  {
-  "id": "P-03-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于实施职业教育现场工程师专项培养计划的通知》，下列表述是否正确：工程训练中心等的建设投入并给予相应的用地、智能化职业场景下人才紧缺技术岗位，遴选发布生产企业岗位需求，对接匹配职业教育资源，以中国特色学徒制为主要培养形式，在实践中探索形成现场工程师培养标准，建设一批现场工程师学院，培养一大批具备工匠精神，精操作、懂工艺、会管理、善协作、能创新的现场工程师。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于实施职业教育现场工程师专项培养计划的通知》原文：「面向重点领域数字化、智能化职业场景下人才紧缺技术岗位，遴选发布生产企业岗位需求，对接匹配职业教育资源，以中国特色学徒制为主要培养形式，在实践中探索形成现场工程师培养标准，建设一批现场工程师学院，培养一大批具备工匠精神，精操作、懂工艺、会管理、善协作、能创新的现场工程师。」。本题把原文中的 \"面向重点领域数字化\" 替换成了 \"工程训练中心等的建设投入并给予相应的用地\"，与原文不符，故判\"错误\"；\"工程训练中心等的建设投入并给予相应的用地\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 面向重点领域数字化。",
-  "knowledgePoints": [
-   "面向重点领域数字化",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于实施职业教育现场工程师专项培养计划的通知｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
-  "publishDate": "2022-09-15",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
-  "policyId": "P-03",
-  "catalogId": "P-03",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
-  "sourceArticle": "关于实施职业教育现场工程师专项培养计划的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-03-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -456,6 +278,184 @@
   "explanation": "本题考查《关于实施职业教育现场工程师专项培养计划的通知》原文中的固定表述。原文表述为：「学校、企业和学生签订学徒培养协议，明确三方的权利和责任，明确学徒参照企业职工或见习职工享受相关待遇，落实企业职工教育经费用于学徒培养和员工职业教育。」因此空缺处应为 \"落实企业职工教育经费用于学徒培养\"。\"紧密对接先进制造业\" 见本文件其他条款；\"1000家企业参加项目实施\" 见本文件其他条款；\"智能化职业场景下人才紧缺技术岗位\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "落实企业职工教育经费用于学徒培养",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于实施职业教育现场工程师专项培养计划的通知｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
+  "publishDate": "2022-09-15",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
+  "policyId": "P-03",
+  "catalogId": "P-03",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
+  "sourceArticle": "关于实施职业教育现场工程师专项培养计划的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "VPOL-000040",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "职业教育现场工程师专项培养计划由哪五个部门联合实施？",
+  "options": {
+   "A": "教育部",
+   "B": "工业和信息化部、国务院国资委",
+   "C": "中国工程院、全国工商联",
+   "D": "财政部、人力资源社会保障部"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "教职成厅〔2022〕2号由教育部办公厅、工业和信息化部办公厅、国务院国资委办公厅、中国工程院办公厅、全国工商联办公厅联合印发。",
+  "knowledgePoints": [
+   "现场工程师",
+   "发文部门"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
+  "publishDate": "2022-09-15",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
+  "policyId": "P-03",
+  "catalogId": "P-03",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
+  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "VPOL-000041",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "职业教育现场工程师专项培养计划提出到2025年的目标包括：",
+  "options": {
+   "A": "累计不少于500所职业院校参加项目实施",
+   "B": "累计不少于1000家企业参加项目实施",
+   "C": "累计培养不少于20万名现场工程师",
+   "D": "累计培养不少于200万名现场工程师"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "文件\"工作目标\"明确：到2025年，累计不少于500所职业院校、1000家企业参加项目实施，累计培养不少于20万名现场工程师。",
+  "knowledgePoints": [
+   "现场工程师",
+   "工作目标"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
+  "publishDate": "2022-09-15",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
+  "policyId": "P-03",
+  "catalogId": "P-03",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
+  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "VPOL-000044",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "职业教育现场工程师专项培养计划的重点任务包括：",
+  "options": {
+   "A": "校企联合实施学徒培养",
+   "B": "推进招生考试评价改革",
+   "C": "打造双师结构教学团队",
+   "D": "助力提升员工数字技能"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "文件\"重点任务\"共四项，与上述选项一致。",
+  "knowledgePoints": [
+   "现场工程师",
+   "重点任务"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202211/t20221104_932353.html",
+  "publishDate": "2022-09-15",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyName": "关于实施职业教育现场工程师专项培养计划的通知",
+  "policyId": "P-03",
+  "catalogId": "P-03",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于实施职业教育现场工程师专项培养计划的通知",
+  "sourceArticle": "教育部办公厅等五部门关于实施职业教育现场工程师专项培养计划的通知（教职成厅〔2022〕2号）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-03-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于实施职业教育现场工程师专项培养计划的通知》，下列表述是否正确：工程训练中心等的建设投入并给予相应的用地、智能化职业场景下人才紧缺技术岗位，遴选发布生产企业岗位需求，对接匹配职业教育资源，以中国特色学徒制为主要培养形式，在实践中探索形成现场工程师培养标准，建设一批现场工程师学院，培养一大批具备工匠精神，精操作、懂工艺、会管理、善协作、能创新的现场工程师。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于实施职业教育现场工程师专项培养计划的通知》原文：「面向重点领域数字化、智能化职业场景下人才紧缺技术岗位，遴选发布生产企业岗位需求，对接匹配职业教育资源，以中国特色学徒制为主要培养形式，在实践中探索形成现场工程师培养标准，建设一批现场工程师学院，培养一大批具备工匠精神，精操作、懂工艺、会管理、善协作、能创新的现场工程师。」。本题把原文中的 \"面向重点领域数字化\" 替换成了 \"工程训练中心等的建设投入并给予相应的用地\"，与原文不符，故判\"错误\"；\"工程训练中心等的建设投入并给予相应的用地\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 面向重点领域数字化。",
+  "knowledgePoints": [
+   "面向重点领域数字化",
    "原文"
   ],
   "difficulty": "easy",

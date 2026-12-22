@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-18-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》，下列表述是否正确：第三条本办法主要适用于国家级职业教育双师型教师培训基地和国家级教育部校长培训基地等国培基地的建设管理，其他层级教师和校长培训基地可参照执行。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第三条：「第三条本办法主要适用于国家级职业教育双师型教师培训基地和国家级职业学校校长培训基地等国培基地的建设管理，其他层级教师和校长培训基地可参照执行。」。本题把原文中的 \"职业学校\" 替换成了 \"教育部\"，与原文不符，故判\"错误\"；\"教育部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "第三条"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第三条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第三条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-18-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -127,51 +85,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-18-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第五条「在符合条件的情况下，要优先选用国培基地承担职业院校教师素质提高计划以及____、____。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "校长培训项目",
-   "B": "责任意识贯穿项目",
-   "C": "职业教育教师",
-   "D": "年度考核评估结果均分"
-  },
-  "answer": [
-   "A",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第五条：「在符合条件的情况下，要优先选用国培基地承担职业院校教师素质提高计划以及职业教育教师、校长培训项目。」，原文中出现且属于该条款的表述包括 职业教育教师、校长培训项目。\"责任意识贯穿项目\" 出自本文件其他条款；\"年度考核评估结果均分\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "职业教育教师",
-   "第五条"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第五条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第五条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -261,93 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
- },
- {
-  "id": "P-18-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《国家级职业教育教师和校长培训基地管理办法（试行）》第七条，「国家级职业学校校长培训基地一般从国家级职业教育双师型教师培训基地中产生。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第七条：「国家级职业学校校长培训基地一般从国家级职业教育双师型教师培训基地中产生。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "第七条"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第七条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第七条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "P-18-Q0008",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第九条「第九条国培基地牵头单位与____建设方案，健全组织架构，明确制度规范和____。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "成员单位共同制定基地",
-   "B": "工作报告主要包括基地",
-   "C": "运行协作机制",
-   "D": "成果转化等工作"
-  },
-  "answer": [
-   "A",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第九条：「第九条国培基地牵头单位与成员单位共同制定基地建设方案，健全组织架构，明确制度规范和运行协作机制。」，原文中出现且属于该条款的表述包括 成员单位共同制定基地、运行协作机制。\"成果转化等工作\" 出自本文件其他条款；\"工作报告主要包括基地\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "健全组织架构",
-   "第九条"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第九条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第九条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-18-Q0009",
@@ -482,48 +308,6 @@
   "star": 4
  },
  {
-  "id": "P-18-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》，下列表述是否正确：国培基地承担职业院校教师素质提高计划以及教育部和省级教育行政部门统一发布的培训项目，可以国培基地名义实施，其他以国培基地名义组织开展各类活动的，应提前20个工作日报教育部（教师工作司）备案。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十条：「国培基地承担职业院校教师素质提高计划以及教育部和省级教育行政部门统一发布的培训项目，可以国培基地名义实施，其他以国培基地名义组织开展各类活动的，应提前20个工作日报教育部（教师工作司）备案。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 20个。",
-  "knowledgePoints": [
-   "20个",
-   "第十条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-18-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -565,51 +349,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-18-Q0014",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第十二条「第十二条国培基地应具备项目实施必需的场地、____，为参训学员提供良好的培训环境和____，确保培训质量效果。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "服务保障",
-   "B": "工作报告主要包括基地",
-   "C": "设施设备等条件保障",
-   "D": "校长培训项目"
-  },
-  "answer": [
-   "A",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十二条：「第十二条国培基地应具备项目实施必需的场地、设施设备等条件保障，为参训学员提供良好的培训环境和服务保障，确保培训质量效果。」，原文中出现且属于该条款的表述包括 设施设备等条件保障、服务保障。\"校长培训项目\" 出自本文件其他条款；\"工作报告主要包括基地\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "设施设备等条件保障",
-   "第十二条"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十二条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十二条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -692,48 +431,6 @@
   "subCategory": "教师队伍建设",
   "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
   "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十三条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-18-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十四条，「工作报告主要包括基地建设情况、带动各级各类培训基地规范建设和年度工作重点等。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十四条：「工作报告主要包括基地建设情况、项目执行情况和年度工作重点等。」。本题把原文中的 \"项目执行情况\" 替换成了 \"带动各级各类培训基地规范建设\"，与原文不符，故判\"错误\"；\"带动各级各类培训基地规范建设\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 项目执行情况。",
-  "knowledgePoints": [
-   "项目执行情况",
-   "第十四条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十四条",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
-  "publishDate": "2023-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "policyId": "P-18",
-  "catalogId": "P-18",
-  "attributionConfirmed": true,
-  "subCategory": "教师队伍建设",
-  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
-  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十四条",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 3,
@@ -873,5 +570,308 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
+ },
+ {
+  "id": "P-18-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第五条「在符合条件的情况下，要优先选用国培基地承担职业院校教师素质提高计划以及____、____。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "校长培训项目",
+   "B": "责任意识贯穿项目",
+   "C": "职业教育教师",
+   "D": "年度考核评估结果均分"
+  },
+  "answer": [
+   "A",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第五条：「在符合条件的情况下，要优先选用国培基地承担职业院校教师素质提高计划以及职业教育教师、校长培训项目。」，原文中出现且属于该条款的表述包括 职业教育教师、校长培训项目。\"责任意识贯穿项目\" 出自本文件其他条款；\"年度考核评估结果均分\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "职业教育教师",
+   "第五条"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第五条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第五条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-18-Q0008",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第九条「第九条国培基地牵头单位与____建设方案，健全组织架构，明确制度规范和____。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "成员单位共同制定基地",
+   "B": "工作报告主要包括基地",
+   "C": "运行协作机制",
+   "D": "成果转化等工作"
+  },
+  "answer": [
+   "A",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第九条：「第九条国培基地牵头单位与成员单位共同制定基地建设方案，健全组织架构，明确制度规范和运行协作机制。」，原文中出现且属于该条款的表述包括 成员单位共同制定基地、运行协作机制。\"成果转化等工作\" 出自本文件其他条款；\"工作报告主要包括基地\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "健全组织架构",
+   "第九条"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第九条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第九条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-18-Q0014",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》第十二条「第十二条国培基地应具备项目实施必需的场地、____，为参训学员提供良好的培训环境和____，确保培训质量效果。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "服务保障",
+   "B": "工作报告主要包括基地",
+   "C": "设施设备等条件保障",
+   "D": "校长培训项目"
+  },
+  "answer": [
+   "A",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十二条：「第十二条国培基地应具备项目实施必需的场地、设施设备等条件保障，为参训学员提供良好的培训环境和服务保障，确保培训质量效果。」，原文中出现且属于该条款的表述包括 设施设备等条件保障、服务保障。\"校长培训项目\" 出自本文件其他条款；\"工作报告主要包括基地\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "设施设备等条件保障",
+   "第十二条"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十二条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十二条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-18-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》，下列表述是否正确：第三条本办法主要适用于国家级职业教育双师型教师培训基地和国家级教育部校长培训基地等国培基地的建设管理，其他层级教师和校长培训基地可参照执行。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第三条：「第三条本办法主要适用于国家级职业教育双师型教师培训基地和国家级职业学校校长培训基地等国培基地的建设管理，其他层级教师和校长培训基地可参照执行。」。本题把原文中的 \"职业学校\" 替换成了 \"教育部\"，与原文不符，故判\"错误\"；\"教育部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "第三条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第三条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第三条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-18-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《国家级职业教育教师和校长培训基地管理办法（试行）》第七条，「国家级职业学校校长培训基地一般从国家级职业教育双师型教师培训基地中产生。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第七条：「国家级职业学校校长培训基地一般从国家级职业教育双师型教师培训基地中产生。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "第七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第七条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第七条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-18-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《国家级职业教育教师和校长培训基地管理办法（试行）》，下列表述是否正确：国培基地承担职业院校教师素质提高计划以及教育部和省级教育行政部门统一发布的培训项目，可以国培基地名义实施，其他以国培基地名义组织开展各类活动的，应提前20个工作日报教育部（教师工作司）备案。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十条：「国培基地承担职业院校教师素质提高计划以及教育部和省级教育行政部门统一发布的培训项目，可以国培基地名义实施，其他以国培基地名义组织开展各类活动的，应提前20个工作日报教育部（教师工作司）备案。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 20个。",
+  "knowledgePoints": [
+   "20个",
+   "第十条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-18-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十四条，「工作报告主要包括基地建设情况、带动各级各类培训基地规范建设和年度工作重点等。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《国家级职业教育教师和校长培训基地管理办法（试行）》第十四条：「工作报告主要包括基地建设情况、项目执行情况和年度工作重点等。」。本题把原文中的 \"项目执行情况\" 替换成了 \"带动各级各类培训基地规范建设\"，与原文不符，故判\"错误\"；\"带动各级各类培训基地规范建设\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 项目执行情况。",
+  "knowledgePoints": [
+   "项目执行情况",
+   "第十四条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十四条",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/202312/t20231229_1096642.html",
+  "publishDate": "2023-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "policyId": "P-18",
+  "catalogId": "P-18",
+  "attributionConfirmed": true,
+  "subCategory": "教师队伍建设",
+  "sourceDocument": "国家级职业教育教师和校长培训基地管理办法（试行）",
+  "sourceArticle": "国家级职业教育教师和校长培训基地管理办法（试行）｜第十四条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
  }
 ]

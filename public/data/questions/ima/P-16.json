@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-16-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：但是，与新时代国家职业教育改革的新要求相比，职业教育教师队伍还存在着数量不足、来源单一、校企双向流动不畅、结构性矛盾突出、管理体制机制不灵活、健全德技并修、工学结合的育人机制，尤其是同时具备理论教学和实践教学能力的“双师型”教师和教学团队短缺，已成为制约职业教育改革发展的瓶颈。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文：「但是，与新时代国家职业教育改革的新要求相比，职业教育教师队伍还存在着数量不足、来源单一、校企双向流动不畅、结构性矛盾突出、管理体制机制不灵活、专业化水平偏低的问题，尤其是同时具备理论教学和实践教学能力的“双师型”教师和教学团队短缺，已成为制约职业教育改革发展的瓶颈。」。本题把原文中的 \"专业化水平偏低的问题\" 替换成了 \"健全德技并修、工学结合的育人机制\"，与原文不符，故判\"错误\"；\"健全德技并修、工学结合的育人机制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 专业化水平偏低的问题。",
-  "knowledgePoints": [
-   "专业化水平偏低的问题",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-16-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -128,51 +86,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-16-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文「经过5—10年时间，构建政府统筹管理、____和院校深度融合的教师队伍建设机制，健全中等和____，打通校企人员双向流动渠道，“双师型”教师和教学团队数量充足，…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "高等职业教育教师培养培训体系",
-   "B": "行业企业",
-   "C": "研制高等职业学校",
-   "D": "职业院校"
-  },
-  "answer": [
-   "A",
-   "B"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文：「经过5—10年时间，构建政府统筹管理、行业企业和院校深度融合的教师队伍建设机制，健全中等和高等职业教育教师培养培训体系，打通校企人员双向流动渠道，“双师型”教师和教学团队数量充足，双师结构明显改善。」，原文中出现且属于该条款的表述包括 行业企业、高等职业教育教师培养培训体系。\"研制高等职业学校\" 出自本文件其他条款；\"职业院校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "10年",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-16-Q0005",
@@ -260,93 +173,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-16-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一，「修订《中等职业学校教师专业标准（试行）》和《中等职业学校校长专业标准》，研制高等职业学校、应用型本科高校的教师专业标准。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一：「修订《中等职业学校教师专业标准（试行）》和《中等职业学校校长专业标准》，研制高等职业学校、应用型本科高校的教师专业标准。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 高等职业学校。",
-  "knowledgePoints": [
-   "高等职业学校",
-   "一"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-16-Q0008",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一「通过健全标准体系，____、资格准入、招聘聘用、职称评聘、____、薪酬分配等环节，推动教师聘用管理过程科学化。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "技术技能",
-   "B": "规范教师培养培训",
-   "C": "考核评价",
-   "D": "应用型本科高校"
-  },
-  "answer": [
-   "B",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一：「通过健全标准体系，规范教师培养培训、资格准入、招聘聘用、职称评聘、考核评价、薪酬分配等环节，推动教师聘用管理过程科学化。」，原文中出现且属于该条款的表述包括 规范教师培养培训、考核评价。\"应用型本科高校\" 出自本文件其他条款；\"技术技能\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "通过健全标准体系",
-   "一"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -482,48 +308,6 @@
   "star": 3
  },
  {
-  "id": "P-16-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：自2019年起，除持有相关领域职业技能等级证书的毕业生外，职业院校、应用型本科高校相关专业教师原则上从具有3年以上企业工作经历并具有高职以上学历的人员中公开招聘。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》二：「自2019年起，除持有相关领域职业技能等级证书的毕业生外，职业院校、应用型本科高校相关专业教师原则上从具有3年以上企业工作经历并具有高职以上学历的人员中公开招聘；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2019年。",
-  "knowledgePoints": [
-   "2019年",
-   "二"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜二",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "P-16-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -612,45 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-16-Q0015",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，建设________校企合作的“双师型”教师培养培训基地和100个国家级企业实践基地，明确资质条件、建设任务、支持重点、成果评价。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "100家"
-  ],
-  "explanation": "填空题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「建设100家校企合作的“双师型”教师培养培训基地和100个国家级企业实践基地，明确资质条件、建设任务、支持重点、成果评价。」。横线处应填写 \"100家\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 1个、10年，分别见于其他条款。",
-  "knowledgePoints": [
-   "100家",
-   "三"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "P-16-Q0016",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -692,93 +437,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-16-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三，「健全事业单位与地方政府、职业院校、行业企业联合培养教师机制，发挥行业企业在培养“双师型”教师中的重要作用。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「健全普通高等学校与地方政府、职业院校、行业企业联合培养教师机制，发挥行业企业在培养“双师型”教师中的重要作用。」。本题把原文中的 \"普通高等学校\" 替换成了 \"事业单位\"，与原文不符，故判\"错误\"；\"事业单位\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 普通高等学校。",
-  "knowledgePoints": [
-   "普通高等学校",
-   "三"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "P-16-Q0018",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三「鼓励高校以职业院校毕业生和企业技术人员为重点培养职业教育教师，____、____、企业技术人员学历教育等多种培养形式。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "地方政府",
-   "B": "师范院校接收职业院校毕业生培养",
-   "C": "完善师范生公费教育",
-   "D": "校企共建职业技术师范专业能力实训中心"
-  },
-  "answer": [
-   "B",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「鼓励高校以职业院校毕业生和企业技术人员为重点培养职业教育教师，完善师范生公费教育、师范院校接收职业院校毕业生培养、企业技术人员学历教育等多种培养形式。」，原文中出现且属于该条款的表述包括 完善师范生公费教育、师范院校接收职业院校毕业生培养。\"校企共建职业技术师范专业能力实训中心\" 出自本文件其他条款；\"地方政府\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "完善师范生公费教育",
-   "三"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -914,48 +572,6 @@
   "star": 3
  },
  {
-  "id": "P-16-Q0022",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：优化教师岗位分类，落实教师从教专业大类（类）和具体专业归属，明确教师发展定位。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》四：「优化教师岗位分类，落实教师从教专业大类（类）和具体专业归属，明确教师发展定位。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 优化教师岗位分类。",
-  "knowledgePoints": [
-   "优化教师岗位分类",
-   "四"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜四",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
-  "publishDate": "2019-10-18",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "policyId": "P-16",
-  "catalogId": "P-16",
-  "attributionConfirmed": true,
-  "subCategory": "双师型教师",
-  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
-  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜四",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-16-Q0023",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -998,5 +614,389 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-16-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文「经过5—10年时间，构建政府统筹管理、____和院校深度融合的教师队伍建设机制，健全中等和____，打通校企人员双向流动渠道，“双师型”教师和教学团队数量充足，…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "高等职业教育教师培养培训体系",
+   "B": "行业企业",
+   "C": "研制高等职业学校",
+   "D": "职业院校"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文：「经过5—10年时间，构建政府统筹管理、行业企业和院校深度融合的教师队伍建设机制，健全中等和高等职业教育教师培养培训体系，打通校企人员双向流动渠道，“双师型”教师和教学团队数量充足，双师结构明显改善。」，原文中出现且属于该条款的表述包括 行业企业、高等职业教育教师培养培训体系。\"研制高等职业学校\" 出自本文件其他条款；\"职业院校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "10年",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-16-Q0008",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一「通过健全标准体系，____、资格准入、招聘聘用、职称评聘、____、薪酬分配等环节，推动教师聘用管理过程科学化。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "技术技能",
+   "B": "规范教师培养培训",
+   "C": "考核评价",
+   "D": "应用型本科高校"
+  },
+  "answer": [
+   "B",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一：「通过健全标准体系，规范教师培养培训、资格准入、招聘聘用、职称评聘、考核评价、薪酬分配等环节，推动教师聘用管理过程科学化。」，原文中出现且属于该条款的表述包括 规范教师培养培训、考核评价。\"应用型本科高校\" 出自本文件其他条款；\"技术技能\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "通过健全标准体系",
+   "一"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-16-Q0018",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三「鼓励高校以职业院校毕业生和企业技术人员为重点培养职业教育教师，____、____、企业技术人员学历教育等多种培养形式。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "地方政府",
+   "B": "师范院校接收职业院校毕业生培养",
+   "C": "完善师范生公费教育",
+   "D": "校企共建职业技术师范专业能力实训中心"
+  },
+  "answer": [
+   "B",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「鼓励高校以职业院校毕业生和企业技术人员为重点培养职业教育教师，完善师范生公费教育、师范院校接收职业院校毕业生培养、企业技术人员学历教育等多种培养形式。」，原文中出现且属于该条款的表述包括 完善师范生公费教育、师范院校接收职业院校毕业生培养。\"校企共建职业技术师范专业能力实训中心\" 出自本文件其他条款；\"地方政府\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "完善师范生公费教育",
+   "三"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-16-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：但是，与新时代国家职业教育改革的新要求相比，职业教育教师队伍还存在着数量不足、来源单一、校企双向流动不畅、结构性矛盾突出、管理体制机制不灵活、健全德技并修、工学结合的育人机制，尤其是同时具备理论教学和实践教学能力的“双师型”教师和教学团队短缺，已成为制约职业教育改革发展的瓶颈。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》原文：「但是，与新时代国家职业教育改革的新要求相比，职业教育教师队伍还存在着数量不足、来源单一、校企双向流动不畅、结构性矛盾突出、管理体制机制不灵活、专业化水平偏低的问题，尤其是同时具备理论教学和实践教学能力的“双师型”教师和教学团队短缺，已成为制约职业教育改革发展的瓶颈。」。本题把原文中的 \"专业化水平偏低的问题\" 替换成了 \"健全德技并修、工学结合的育人机制\"，与原文不符，故判\"错误\"；\"健全德技并修、工学结合的育人机制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 专业化水平偏低的问题。",
+  "knowledgePoints": [
+   "专业化水平偏低的问题",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-16-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一，「修订《中等职业学校教师专业标准（试行）》和《中等职业学校校长专业标准》，研制高等职业学校、应用型本科高校的教师专业标准。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》一：「修订《中等职业学校教师专业标准（试行）》和《中等职业学校校长专业标准》，研制高等职业学校、应用型本科高校的教师专业标准。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 高等职业学校。",
+  "knowledgePoints": [
+   "高等职业学校",
+   "一"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-16-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：自2019年起，除持有相关领域职业技能等级证书的毕业生外，职业院校、应用型本科高校相关专业教师原则上从具有3年以上企业工作经历并具有高职以上学历的人员中公开招聘。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》二：「自2019年起，除持有相关领域职业技能等级证书的毕业生外，职业院校、应用型本科高校相关专业教师原则上从具有3年以上企业工作经历并具有高职以上学历的人员中公开招聘；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2019年。",
+  "knowledgePoints": [
+   "2019年",
+   "二"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜二",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-16-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三，「健全事业单位与地方政府、职业院校、行业企业联合培养教师机制，发挥行业企业在培养“双师型”教师中的重要作用。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「健全普通高等学校与地方政府、职业院校、行业企业联合培养教师机制，发挥行业企业在培养“双师型”教师中的重要作用。」。本题把原文中的 \"普通高等学校\" 替换成了 \"事业单位\"，与原文不符，故判\"错误\"；\"事业单位\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 普通高等学校。",
+  "knowledgePoints": [
+   "普通高等学校",
+   "三"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-16-Q0022",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，下列表述是否正确：优化教师岗位分类，落实教师从教专业大类（类）和具体专业归属，明确教师发展定位。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》四：「优化教师岗位分类，落实教师从教专业大类（类）和具体专业归属，明确教师发展定位。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 优化教师岗位分类。",
+  "knowledgePoints": [
+   "优化教师岗位分类",
+   "四"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜四",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜四",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-16-Q0015",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》，建设________校企合作的“双师型”教师培养培训基地和100个国家级企业实践基地，明确资质条件、建设任务、支持重点、成果评价。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "100家"
+  ],
+  "explanation": "填空题依据《关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知》三：「建设100家校企合作的“双师型”教师培养培训基地和100个国家级企业实践基地，明确资质条件、建设任务、支持重点、成果评价。」。横线处应填写 \"100家\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 1个、10年，分别见于其他条款。",
+  "knowledgePoints": [
+   "100家",
+   "三"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A10/s7034/201910/t20191016_403867.html",
+  "publishDate": "2019-10-18",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "policyId": "P-16",
+  "catalogId": "P-16",
+  "attributionConfirmed": true,
+  "subCategory": "双师型教师",
+  "sourceDocument": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知",
+  "sourceArticle": "关于印发《深化新时代职业教育\"双师型\"教师队伍建设改革实施方案》的通知｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
  }
 ]

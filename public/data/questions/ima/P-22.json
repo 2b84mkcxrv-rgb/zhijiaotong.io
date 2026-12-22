@@ -44,48 +44,6 @@
   "star": 3
  },
  {
-  "id": "P-22-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：以习近平新时代中国特色社会主义思想为指导，深入贯彻党的十九大和十九届二中、三中、四中、五中全会精神，坚持党的领导，坚持正确办学方向，坚持立德树人，优化类型定位，深入推进育人方式、办学模式、管理体制、保障机制改革，切实增强职业教育适应性，加快构建现代职业教育体系，服务地方中小微企业技术升级，弘扬工匠精神，培养更多高素质技术技能人才、能工巧匠、大国工匠，为全面建设社会主义现代化国家提供有力人才和技能支撑。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「以习近平新时代中国特色社会主义思想为指导，深入贯彻党的十九大和十九届二中、三中、四中、五中全会精神，坚持党的领导，坚持正确办学方向，坚持立德树人，优化类型定位，深入推进育人方式、办学模式、管理体制、保障机制改革，切实增强职业教育适应性，加快构建现代职业教育体系，建设技能型社会，弘扬工匠精神，培养更多高素质技术技能人才、能工巧匠、大国工匠，为全面建设社会主义现代化国家提供有力人才和技能支撑。」。本题把原文中的 \"建设技能型社会\" 替换成了 \"服务地方中小微企业技术升级\"，与原文不符，故判\"错误\"；\"服务地方中小微企业技术升级\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 建设技能型社会。",
-  "knowledgePoints": [
-   "建设技能型社会",
-   "一"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "P-22-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -128,51 +86,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
- },
- {
-  "id": "P-22-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》一「坚持面向市场、____，推动学校布局、专业设置、____与市场需求相对接；」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "结构要求配齐专业教师",
-   "B": "创新创业",
-   "C": "人才培养",
-   "D": "促进就业"
-  },
-  "answer": [
-   "C",
-   "D"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》一：「坚持面向市场、促进就业，推动学校布局、专业设置、人才培养与市场需求相对接；」，原文中出现且属于该条款的表述包括 促进就业、人才培养。\"创新创业\" 出自本文件其他条款；\"结构要求配齐专业教师\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "推动学校布局",
-   "一"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-22-Q0005",
@@ -261,48 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
- },
- {
-  "id": "P-22-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》一，「办学格局更加优化，办学条件大幅改善，职业本科教育招生规模不低于高等职业教育招生规模的10%，职业教育吸引力和培养质量显著提高。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「办学格局更加优化，办学条件大幅改善，职业本科教育招生规模不低于高等职业教育招生规模的10%，职业教育吸引力和培养质量显著提高。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 办学格局更加优化。",
-  "knowledgePoints": [
-   "办学格局更加优化",
-   "一"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-22-Q0008",
@@ -481,48 +352,6 @@
   "star": 3
  },
  {
-  "id": "P-22-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：推进高等职业教育提质培优，实施好“双高计划”，集中力量建设一批高水平高等职业学校和专业。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「推进高等职业教育提质培优，实施好“双高计划”，集中力量建设一批高水平高等职业学校和专业。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 高等职业学校。",
-  "knowledgePoints": [
-   "高等职业学校",
-   "一"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-22-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -564,53 +393,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-22-Q0014",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》一「____，推动各层次职业教育专业设置、____、____、培养方案衔接，支持在培养周期长、技能要求高的专业领域实施长学制培养。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "建筑工程",
-   "B": "实习实训",
-   "C": "一体化设计职业教育人才培养体系",
-   "D": "培养目标",
-   "E": "课程体系"
-  },
-  "answer": [
-   "C",
-   "D",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》一：「一体化设计职业教育人才培养体系，推动各层次职业教育专业设置、培养目标、课程体系、培养方案衔接，支持在培养周期长、技能要求高的专业领域实施长学制培养。」，原文中出现且属于该条款的表述包括 一体化设计职业教育人才培养体系、培养目标、课程体系。\"建筑工程\" 出自本文件其他条款；\"实习实训\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "支持在培养周期长",
-   "一"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -675,48 +457,6 @@
   "explanation": "本题考查《关于推动现代职业教育高质量发展的意见》一中的固定表述。原文表述为：「加强各学段普通教育与职业教育渗透融通，在普通中小学实施职业启蒙教育，培养掌握技能的兴趣爱好和职业生涯规划的意识能力。」因此空缺处应为 \"加强各学段普通教育与职业教育渗透融通\"。\"完善职业教育教师资格认定制度\" 见本文件其他条款；\"合作共建新专业\" 见本文件其他条款；\"实现各类学习成果的认证\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "加强各学段普通教育与职业教育渗透融通",
-   "一"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜一",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-22-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》一，「推动中等职业学校与普通高中、人力资源社会保障部与应用型大学课程互选、学分互认。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「推动中等职业学校与普通高中、高等职业学校与应用型大学课程互选、学分互认。」。本题把原文中的 \"高等职业学校\" 替换成了 \"人力资源社会保障部\"，与原文不符，故判\"错误\"；\"人力资源社会保障部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 高等职业学校。",
-  "knowledgePoints": [
-   "高等职业学校",
    "一"
   ],
   "difficulty": "easy",
@@ -920,48 +660,6 @@
   "star": 3
  },
  {
-  "id": "P-22-Q0022",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：支持办好面向农村的职业教育，强化校地合作、育训结合，加快培养乡村振兴人才，鼓励更多农民、返乡农民工接受职业教育。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》三：「支持办好面向农村的职业教育，强化校地合作、育训结合，加快培养乡村振兴人才，鼓励更多农民、返乡农民工接受职业教育。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 强化校地合作。",
-  "knowledgePoints": [
-   "强化校地合作",
-   "三"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜三",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-22-Q0023",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1050,45 +748,6 @@
   "star": 3
  },
  {
-  "id": "P-22-Q0025",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》，鼓励________与社会资本合作共建职业教育基础设施、实训基地，共建共享公共实训基地。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "职业学校"
-  ],
-  "explanation": "填空题依据《关于推动现代职业教育高质量发展的意见》三：「鼓励职业学校与社会资本合作共建职业教育基础设施、实训基地，共建共享公共实训基地。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 产教融合型企业、职业教育国家学分银行，分别见于其他条款。",
-  "knowledgePoints": [
-   "职业学校",
-   "三"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于推动现代职业教育高质量发展的意见｜三",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-22-Q0026",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1130,93 +789,6 @@
   "examFrequencyLabel": "五星必考重点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-22-Q0027",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》三，「以城市为节点、行业为支点、企业为重点，建设一批产教融合试点城市，打造一批引领产教融合的标杆行业，培育一批行业领先的产教融合型企业。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》三：「以城市为节点、行业为支点、企业为重点，建设一批产教融合试点城市，打造一批引领产教融合的标杆行业，培育一批行业领先的产教融合型企业。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 产教融合型企业。",
-  "knowledgePoints": [
-   "产教融合型企业",
-   "三"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于推动现代职业教育高质量发展的意见｜三",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-22-Q0028",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于推动现代职业教育高质量发展的意见》三「积极培育市场导向、供需匹配、____、____组织。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "办好一批示范性中外合作办学机构",
-   "B": "创新链的专业体系",
-   "C": "服务精准",
-   "D": "运作规范的产教融合服务"
-  },
-  "answer": [
-   "C",
-   "D"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》三：「积极培育市场导向、供需匹配、服务精准、运作规范的产教融合服务组织。」，原文中出现且属于该条款的表述包括 服务精准、运作规范的产教融合服务。\"创新链的专业体系\" 出自本文件其他条款；\"办好一批示范性中外合作办学机构\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "服务精准",
-   "三"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "关于推动现代职业教育高质量发展的意见｜三",
-  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
-  "publishDate": "2021-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "关于推动现代职业教育高质量发展的意见",
-  "policyId": "P-22",
-  "catalogId": "P-22",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育高质量发展",
-  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
-  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
  },
  {
@@ -1352,6 +924,395 @@
   "star": 5
  },
  {
+  "id": "P-22-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》一「坚持面向市场、____，推动学校布局、专业设置、____与市场需求相对接；」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "结构要求配齐专业教师",
+   "B": "创新创业",
+   "C": "人才培养",
+   "D": "促进就业"
+  },
+  "answer": [
+   "C",
+   "D"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》一：「坚持面向市场、促进就业，推动学校布局、专业设置、人才培养与市场需求相对接；」，原文中出现且属于该条款的表述包括 促进就业、人才培养。\"创新创业\" 出自本文件其他条款；\"结构要求配齐专业教师\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "推动学校布局",
+   "一"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0014",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》一「____，推动各层次职业教育专业设置、____、____、培养方案衔接，支持在培养周期长、技能要求高的专业领域实施长学制培养。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "建筑工程",
+   "B": "实习实训",
+   "C": "一体化设计职业教育人才培养体系",
+   "D": "培养目标",
+   "E": "课程体系"
+  },
+  "answer": [
+   "C",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》一：「一体化设计职业教育人才培养体系，推动各层次职业教育专业设置、培养目标、课程体系、培养方案衔接，支持在培养周期长、技能要求高的专业领域实施长学制培养。」，原文中出现且属于该条款的表述包括 一体化设计职业教育人才培养体系、培养目标、课程体系。\"建筑工程\" 出自本文件其他条款；\"实习实训\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "支持在培养周期长",
+   "一"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0028",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》三「积极培育市场导向、供需匹配、____、____组织。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "办好一批示范性中外合作办学机构",
+   "B": "创新链的专业体系",
+   "C": "服务精准",
+   "D": "运作规范的产教融合服务"
+  },
+  "answer": [
+   "C",
+   "D"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于推动现代职业教育高质量发展的意见》三：「积极培育市场导向、供需匹配、服务精准、运作规范的产教融合服务组织。」，原文中出现且属于该条款的表述包括 服务精准、运作规范的产教融合服务。\"创新链的专业体系\" 出自本文件其他条款；\"办好一批示范性中外合作办学机构\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "服务精准",
+   "三"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "关于推动现代职业教育高质量发展的意见｜三",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-22-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：以习近平新时代中国特色社会主义思想为指导，深入贯彻党的十九大和十九届二中、三中、四中、五中全会精神，坚持党的领导，坚持正确办学方向，坚持立德树人，优化类型定位，深入推进育人方式、办学模式、管理体制、保障机制改革，切实增强职业教育适应性，加快构建现代职业教育体系，服务地方中小微企业技术升级，弘扬工匠精神，培养更多高素质技术技能人才、能工巧匠、大国工匠，为全面建设社会主义现代化国家提供有力人才和技能支撑。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「以习近平新时代中国特色社会主义思想为指导，深入贯彻党的十九大和十九届二中、三中、四中、五中全会精神，坚持党的领导，坚持正确办学方向，坚持立德树人，优化类型定位，深入推进育人方式、办学模式、管理体制、保障机制改革，切实增强职业教育适应性，加快构建现代职业教育体系，建设技能型社会，弘扬工匠精神，培养更多高素质技术技能人才、能工巧匠、大国工匠，为全面建设社会主义现代化国家提供有力人才和技能支撑。」。本题把原文中的 \"建设技能型社会\" 替换成了 \"服务地方中小微企业技术升级\"，与原文不符，故判\"错误\"；\"服务地方中小微企业技术升级\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 建设技能型社会。",
+  "knowledgePoints": [
+   "建设技能型社会",
+   "一"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-22-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》一，「办学格局更加优化，办学条件大幅改善，职业本科教育招生规模不低于高等职业教育招生规模的10%，职业教育吸引力和培养质量显著提高。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「办学格局更加优化，办学条件大幅改善，职业本科教育招生规模不低于高等职业教育招生规模的10%，职业教育吸引力和培养质量显著提高。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 办学格局更加优化。",
+  "knowledgePoints": [
+   "办学格局更加优化",
+   "一"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：推进高等职业教育提质培优，实施好“双高计划”，集中力量建设一批高水平高等职业学校和专业。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「推进高等职业教育提质培优，实施好“双高计划”，集中力量建设一批高水平高等职业学校和专业。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 高等职业学校。",
+  "knowledgePoints": [
+   "高等职业学校",
+   "一"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》一，「推动中等职业学校与普通高中、人力资源社会保障部与应用型大学课程互选、学分互认。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》一：「推动中等职业学校与普通高中、高等职业学校与应用型大学课程互选、学分互认。」。本题把原文中的 \"高等职业学校\" 替换成了 \"人力资源社会保障部\"，与原文不符，故判\"错误\"；\"人力资源社会保障部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 高等职业学校。",
+  "knowledgePoints": [
+   "高等职业学校",
+   "一"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜一",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜一",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0022",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》，下列表述是否正确：支持办好面向农村的职业教育，强化校地合作、育训结合，加快培养乡村振兴人才，鼓励更多农民、返乡农民工接受职业教育。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》三：「支持办好面向农村的职业教育，强化校地合作、育训结合，加快培养乡村振兴人才，鼓励更多农民、返乡农民工接受职业教育。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 强化校地合作。",
+  "knowledgePoints": [
+   "强化校地合作",
+   "三"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜三",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0027",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于推动现代职业教育高质量发展的意见》三，「以城市为节点、行业为支点、企业为重点，建设一批产教融合试点城市，打造一批引领产教融合的标杆行业，培育一批行业领先的产教融合型企业。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于推动现代职业教育高质量发展的意见》三：「以城市为节点、行业为支点、企业为重点，建设一批产教融合试点城市，打造一批引领产教融合的标杆行业，培育一批行业领先的产教融合型企业。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 产教融合型企业。",
+  "knowledgePoints": [
+   "产教融合型企业",
+   "三"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于推动现代职业教育高质量发展的意见｜三",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；所属文件为职业教育核心法律/政策，条款本身属必考重点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
   "id": "P-22-Q0032",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1385,6 +1346,45 @@
   "subCategory": "职业教育高质量发展",
   "sourceDocument": "关于推动现代职业教育高质量发展的意见",
   "sourceArticle": "关于推动现代职业教育高质量发展的意见｜四",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-22-Q0025",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《关于推动现代职业教育高质量发展的意见》，鼓励________与社会资本合作共建职业教育基础设施、实训基地，共建共享公共实训基地。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "职业学校"
+  ],
+  "explanation": "填空题依据《关于推动现代职业教育高质量发展的意见》三：「鼓励职业学校与社会资本合作共建职业教育基础设施、实训基地，共建共享公共实训基地。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 产教融合型企业、职业教育国家学分银行，分别见于其他条款。",
+  "knowledgePoints": [
+   "职业学校",
+   "三"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于推动现代职业教育高质量发展的意见｜三",
+  "sourceUrl": "https://www.gov.cn/zhengce/2021-10/12/content_5642120.htm",
+  "publishDate": "2021-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "关于推动现代职业教育高质量发展的意见",
+  "policyId": "P-22",
+  "catalogId": "P-22",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育高质量发展",
+  "sourceDocument": "关于推动现代职业教育高质量发展的意见",
+  "sourceArticle": "关于推动现代职业教育高质量发展的意见｜三",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 3,

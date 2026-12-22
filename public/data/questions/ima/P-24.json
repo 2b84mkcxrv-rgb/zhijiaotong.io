@@ -44,48 +44,6 @@
   "star": 3
  },
  {
-  "id": "P-24-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：党的十八大以来，职业教育教学改革不断深化，具有中国特色的国家教学标准体系框架不断完善，职业院校积极对接国家教学标准，优化专业人才培养方案，推进教师、教材、教法改革，办学水平和培养质量不断提高。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文：「党的十八大以来，职业教育教学改革不断深化，具有中国特色的国家教学标准体系框架不断完善，职业院校积极对接国家教学标准，优化专业人才培养方案，创新人才培养模式，办学水平和培养质量不断提高。」。本题把原文中的 \"创新人才培养模式\" 替换成了 \"推进教师、教材、教法改革\"，与原文不符，故判\"错误\"；\"推进教师、教材、教法改革\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 创新人才培养模式。",
-  "knowledgePoints": [
-   "创新人才培养模式",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-24-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -191,48 +149,6 @@
   "explanation": "本题考查《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文中的固定表述。原文表述为：「遵循职业教育、技术技能人才成长和学生身心发展规律，处理好公共基础课程与专业课程、理论教学与实践教学、学历证书与各类职业培训证书之间的关系，整体设计教学活动。」因此空缺处应为 \"技术技能人才成长\"。\"推进信息技术与教学有机融合\" 见本文件其他条款；\"注重学生职业能力\" 见本文件其他条款；\"严格落实培养目标\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "技术技能人才成长",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-24-Q0006",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文，「紧跟产业发展趋势和行业人才需求，建立健全行业企业、第三方评价机构等多方参与的专业人才培养方案动态调整机制，强化教师参与教学和课程改革的效果评价与激励，做好人才培养质量评价与反馈。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文：「紧跟产业发展趋势和行业人才需求，建立健全行业企业、第三方评价机构等多方参与的专业人才培养方案动态调整机制，强化教师参与教学和课程改革的效果评价与激励，做好人才培养质量评价与反馈。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 紧跟产业发展趋势。",
-  "knowledgePoints": [
-   "紧跟产业发展趋势",
    "原文"
   ],
   "difficulty": "easy",
@@ -392,48 +308,6 @@
   "star": 3
  },
  {
-  "id": "P-24-Q0010",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：坚持把立德树人作为根本任务，不断加强学校思想政治工作，持续深化“三全育人”综合改革，把立德树人融入思想道德教育、文化知识教育、技术技能培养、社会实践教育各环节，推动思想政治工作体系贯穿教学体系、教材体系、管理体系，切实提升思想政治工作质量。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「坚持把立德树人作为根本任务，不断加强学校思想政治工作，持续深化“三全育人”综合改革，把立德树人融入思想道德教育、文化知识教育、技术技能培养、社会实践教育各环节，推动思想政治工作体系贯穿教学体系、教材体系、管理体系，切实提升思想政治工作质量。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 文化知识教育。",
-  "knowledgePoints": [
-   "文化知识教育",
-   "二"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-24-Q0011",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -522,45 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-24-Q0013",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，________应当将思想政治、语文、历史、数学、外语（英语等）、信息技术、体育与健康、艺术等列为公共基础必修课程，并将物理、化学、中华优秀传统文化、职业素养等课程列为必修课或限定选修课。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "中等职业学校"
-  ],
-  "explanation": "填空题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「中等职业学校应当将思想政治、语文、历史、数学、外语（英语等）、信息技术、体育与健康、艺术等列为公共基础必修课程，并将物理、化学、中华优秀传统文化、职业素养等课程列为必修课或限定选修课。」。横线处应填写 \"中等职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 国务院、企业，分别见于其他条款。",
-  "knowledgePoints": [
-   "中等职业学校",
-   "二"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-24-Q0014",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -603,48 +438,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-24-Q0015",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二，「全面推动习近平新时代中国特色社会主义思想进课程，中等职业学校统一实施中等职业学校思想政治课程标准，国务院按规定统一使用马克思主义理论研究和建设工程思政课、专业课教材。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「全面推动习近平新时代中国特色社会主义思想进课程，中等职业学校统一实施中等职业学校思想政治课程标准，高等职业学校按规定统一使用马克思主义理论研究和建设工程思政课、专业课教材。」。本题把原文中的 \"高等职业学校\" 替换成了 \"国务院\"，与原文不符，故判\"错误\"；\"国务院\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 高等职业学校。",
-  "knowledgePoints": [
-   "高等职业学校",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-24-Q0016",
@@ -796,48 +589,6 @@
   "explanation": "本题考查《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二中的固定表述。原文表述为：「根据有关文件规定开设关于国家安全教育、节能减排、绿色环保、金融知识、社会责任、人口资源、海洋科学、管理等人文素养、科学素养方面的选修课程、拓展课程或专题讲座（活动），并将有关知识融入到专业教学和社会实践中。」因此空缺处应为 \"管理等人文素养\"。\"制订发布职业教育国家教学标准\" 见本文件其他条款；\"学生（毕业生）代表组成的专业建设委员会\" 见本文件其他条款；\"课程设置分为公共基础课程\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "管理等人文素养",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
-  "publishDate": "2019-06-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2019,
-  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "policyId": "P-24",
-  "catalogId": "P-24",
-  "attributionConfirmed": true,
-  "subCategory": "专业人才培养方案",
-  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
-  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-24-Q0020",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：学校还应当组织开展劳动实践、创新创业实践、志愿服务及其他社会公益活动。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「学校还应当组织开展劳动实践、创新创业实践、志愿服务及其他社会公益活动。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 创新创业实践。",
-  "knowledgePoints": [
-   "创新创业实践",
    "二"
   ],
   "difficulty": "easy",
@@ -1095,5 +846,254 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-24-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：党的十八大以来，职业教育教学改革不断深化，具有中国特色的国家教学标准体系框架不断完善，职业院校积极对接国家教学标准，优化专业人才培养方案，推进教师、教材、教法改革，办学水平和培养质量不断提高。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文：「党的十八大以来，职业教育教学改革不断深化，具有中国特色的国家教学标准体系框架不断完善，职业院校积极对接国家教学标准，优化专业人才培养方案，创新人才培养模式，办学水平和培养质量不断提高。」。本题把原文中的 \"创新人才培养模式\" 替换成了 \"推进教师、教材、教法改革\"，与原文不符，故判\"错误\"；\"推进教师、教材、教法改革\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 创新人才培养模式。",
+  "knowledgePoints": [
+   "创新人才培养模式",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-24-Q0006",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文，「紧跟产业发展趋势和行业人才需求，建立健全行业企业、第三方评价机构等多方参与的专业人才培养方案动态调整机制，强化教师参与教学和课程改革的效果评价与激励，做好人才培养质量评价与反馈。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》原文：「紧跟产业发展趋势和行业人才需求，建立健全行业企业、第三方评价机构等多方参与的专业人才培养方案动态调整机制，强化教师参与教学和课程改革的效果评价与激励，做好人才培养质量评价与反馈。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 紧跟产业发展趋势。",
+  "knowledgePoints": [
+   "紧跟产业发展趋势",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-24-Q0010",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：坚持把立德树人作为根本任务，不断加强学校思想政治工作，持续深化“三全育人”综合改革，把立德树人融入思想道德教育、文化知识教育、技术技能培养、社会实践教育各环节，推动思想政治工作体系贯穿教学体系、教材体系、管理体系，切实提升思想政治工作质量。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「坚持把立德树人作为根本任务，不断加强学校思想政治工作，持续深化“三全育人”综合改革，把立德树人融入思想道德教育、文化知识教育、技术技能培养、社会实践教育各环节，推动思想政治工作体系贯穿教学体系、教材体系、管理体系，切实提升思想政治工作质量。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 文化知识教育。",
+  "knowledgePoints": [
+   "文化知识教育",
+   "二"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-24-Q0015",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二，「全面推动习近平新时代中国特色社会主义思想进课程，中等职业学校统一实施中等职业学校思想政治课程标准，国务院按规定统一使用马克思主义理论研究和建设工程思政课、专业课教材。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「全面推动习近平新时代中国特色社会主义思想进课程，中等职业学校统一实施中等职业学校思想政治课程标准，高等职业学校按规定统一使用马克思主义理论研究和建设工程思政课、专业课教材。」。本题把原文中的 \"高等职业学校\" 替换成了 \"国务院\"，与原文不符，故判\"错误\"；\"国务院\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 高等职业学校。",
+  "knowledgePoints": [
+   "高等职业学校",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-24-Q0020",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，下列表述是否正确：学校还应当组织开展劳动实践、创新创业实践、志愿服务及其他社会公益活动。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「学校还应当组织开展劳动实践、创新创业实践、志愿服务及其他社会公益活动。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 创新创业实践。",
+  "knowledgePoints": [
+   "创新创业实践",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-24-Q0013",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》，________应当将思想政治、语文、历史、数学、外语（英语等）、信息技术、体育与健康、艺术等列为公共基础必修课程，并将物理、化学、中华优秀传统文化、职业素养等课程列为必修课或限定选修课。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "中等职业学校"
+  ],
+  "explanation": "填空题依据《教育部关于职业院校专业人才培养方案制订与实施工作的指导意见》二：「中等职业学校应当将思想政治、语文、历史、数学、外语（英语等）、信息技术、体育与健康、艺术等列为公共基础必修课程，并将物理、化学、中华优秀传统文化、职业素养等课程列为必修课或限定选修课。」。横线处应填写 \"中等职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 国务院、企业，分别见于其他条款。",
+  "knowledgePoints": [
+   "中等职业学校",
+   "二"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/moe_953/201906/t20190618_386287.html",
+  "publishDate": "2019-06-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2019,
+  "policyName": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "policyId": "P-24",
+  "catalogId": "P-24",
+  "attributionConfirmed": true,
+  "subCategory": "专业人才培养方案",
+  "sourceDocument": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见",
+  "sourceArticle": "教育部关于职业院校专业人才培养方案制订与实施工作的指导意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

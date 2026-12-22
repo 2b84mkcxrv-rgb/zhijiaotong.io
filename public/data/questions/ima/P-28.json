@@ -44,48 +44,6 @@
   "star": 5
  },
  {
-  "id": "P-28-Q0002",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：一年来，职业教育战线以综合改革试点项目为抓手，紧紧围绕“服务好、支撑好”，高位推进第二期“双高建设计划”，组织实施“高技能人才集群培养计划”，在体系建设、内涵发展和质量提升等方面均取得新突破、实现新跨越，职业教育适应性、吸引力和国际影响力显著提升。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》原文：「一年来，职业教育战线以综合改革试点项目为抓手，紧紧围绕“三个布局体系”，高位推进第二期“双高建设计划”，组织实施“高技能人才集群培养计划”，在体系建设、内涵发展和质量提升等方面均取得新突破、实现新跨越，职业教育适应性、吸引力和国际影响力显著提升。」。本题把原文中的 \"三个布局体系\" 替换成了 \"服务好、支撑好\"，与原文不符，故判\"错误\"；\"服务好、支撑好\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 三个布局体系。",
-  "knowledgePoints": [
-   "三个布局体系",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "2025职业教育改革与发展报告｜原文",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-28-Q0003",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -260,48 +218,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
- },
- {
-  "id": "P-28-Q0007",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《2025职业教育改革与发展报告》（二）第二期“双高建设计划”取得突破…，「对接了278个国家级园区，服务“万亿级”“千亿级”“百亿级”区域产业占比分别达26.8%、43.9%、22.9%，服务一二三产业占比分别为6.1%、72.5%、21.4%，切实做到紧扣产业、深度融合，以改革树立标杆、以示范辐射带动的作用更加彰显。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》（二）第二期“双高建设计划”取得突破…：「对接了278个国家级园区，服务“万亿级”“千亿级”“百亿级”区域产业占比分别达26.8%、43.9%、22.9%，服务一二三产业占比分别为6.1%、72.5%、21.4%，切实做到紧扣产业、深度融合，以改革树立标杆、以示范辐射带动的作用更加彰显。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 278个。",
-  "knowledgePoints": [
-   "278个",
-   "（二）第二期“双高建设计划”取得突破…"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2025职业教育改革与发展报告｜（二）第二期“双高建设计划”取得突破…",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（二）第二期“双高建设计划”取得突破…",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-28-Q0008",
@@ -480,48 +396,6 @@
   "star": 4
  },
  {
-  "id": "P-28-Q0012",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：职业本科招生人数连年攀升，2025年达到2022年的7倍。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快：「职业本科招生人数连年攀升，2025年达到2022年的7倍。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 达到2022年。",
-  "knowledgePoints": [
-   "达到2022年",
-   "（四）职业本科教育响应需求发展加快"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-28-Q0013",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -563,51 +437,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-28-Q0014",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快「更重要的是，通过职业本科教育加速发展，快速响应了产业转型升级所带来的高技能人才需求，____通过扩大高端技能人才培养规模，极大增强了其满足产业发展需求的能力，_…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "企业高技能人才互聘兼职机制",
-   "B": "职业教育",
-   "C": "1100余所职业院校",
-   "D": "提升了其服务支撑经济社会"
-  },
-  "answer": [
-   "B",
-   "D"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快：「更重要的是，通过职业本科教育加速发展，快速响应了产业转型升级所带来的高技能人才需求，职业教育通过扩大高端技能人才培养规模，极大增强了其满足产业发展需求的能力，提升了其服务支撑经济社会发展的水平。」，原文中出现且属于该条款的表述包括 职业教育、提升了其服务支撑经济社会。\"企业高技能人才互聘兼职机制\" 出自本文件其他条款；\"1100余所职业院校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "极大增强了其满足产业发展需求的能力",
-   "（四）职业本科教育响应需求发展加快"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -697,95 +526,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-28-Q0017",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力，「截至目前，该平台已累计汇聚了2035年余条包括视频、动画、PPT等在内的多模态数字资源，成为全球最大的职业教育数字资源库。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力：「截至目前，该平台已累计汇聚了830万余条包括视频、动画、PPT等在内的多模态数字资源，成为全球最大的职业教育数字资源库。」。本题把原文中的 \"830万\" 替换成了 \"2035年\"，与原文不符，故判\"错误\"；\"2035年\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 830万。",
-  "knowledgePoints": [
-   "830万",
-   "（五）数字化发展激发职业教育新活力"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "P-28-Q0018",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力「____方面，智慧教育平台创新性地推出了“职教问答”AI客服应用上线运行，____建设、课程开发、教材编写、教师发展、实习实训等教育教学全要素纵深推进数字化变革…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "职业院校专业",
-   "B": "高等学校",
-   "C": "1100余所职业院校",
-   "D": "三年行动计划中的职业教育改革试点项目",
-   "E": "智能化"
-  },
-  "answer": [
-   "A",
-   "C",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力：「智能化方面，智慧教育平台创新性地推出了“职教问答”AI客服应用上线运行，职业院校专业建设、课程开发、教材编写、教师发展、实习实训等教育教学全要素纵深推进数字化变革，《新能源汽车试验技术》《大飞机数智化装配》等首批七本数字教材已正式出版并入选国家规划教材，覆盖28个专业，惠及1100余所职业院校、150余万名学生。」，原文中出现且属于该条款的表述包括 智能化、职业院校专业、1100余所职业院校。\"高等学校\" 出自本文件其他条款；\"三年行动计划中的职业教育改革试点项目\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "28个",
-   "（五）数字化发展激发职业教育新活力"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-28-Q0019",
@@ -918,48 +658,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-28-Q0022",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：2025年8月，中国19所高水平职业院校与柬埔寨端华大学共建的“海外工程技术学院”正式成立。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》（六）职业教育国际交流与合作迈入新阶…：「2025年8月，中国19所高水平职业院校与柬埔寨端华大学共建的“海外工程技术学院”正式成立；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2025年。",
-  "knowledgePoints": [
-   "2025年",
-   "（六）职业教育国际交流与合作迈入新阶…"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2025职业教育改革与发展报告｜（六）职业教育国际交流与合作迈入新阶…",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（六）职业教育国际交流与合作迈入新阶…",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-28-Q0023",
@@ -1138,48 +836,6 @@
   "star": 3
  },
  {
-  "id": "P-28-Q0027",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《2025职业教育改革与发展报告》（一）中高本有效衔接的职业教育体系有…，「中职、高职、本科各阶段课程内容存在重复、断层或脱节现象，缺乏基于能力递进的模块化、阶梯式课程设计。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《2025职业教育改革与发展报告》（一）中高本有效衔接的职业教育体系有…：「中职、高职、本科各阶段课程内容存在重复、断层或脱节现象，缺乏基于能力递进的模块化、阶梯式课程设计。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 缺乏基于能力递进的模块化。",
-  "knowledgePoints": [
-   "缺乏基于能力递进的模块化",
-   "（一）中高本有效衔接的职业教育体系有…"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "2025职业教育改革与发展报告｜（一）中高本有效衔接的职业教育体系有…",
-  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
-  "publishDate": "2025-12-30",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025职业教育改革与发展报告",
-  "policyId": "P-28",
-  "catalogId": "P-28",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "2025职业教育改革与发展报告",
-  "sourceArticle": "2025职业教育改革与发展报告｜（一）中高本有效衔接的职业教育体系有…",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-28-Q0028",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -1303,6 +959,350 @@
   "subCategory": "职业教育改革",
   "sourceDocument": "2025职业教育改革与发展报告",
   "sourceArticle": "2025职业教育改革与发展报告｜（二）产教融合协同育人制度设计仍需真…",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-28-Q0014",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快「更重要的是，通过职业本科教育加速发展，快速响应了产业转型升级所带来的高技能人才需求，____通过扩大高端技能人才培养规模，极大增强了其满足产业发展需求的能力，_…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "企业高技能人才互聘兼职机制",
+   "B": "职业教育",
+   "C": "1100余所职业院校",
+   "D": "提升了其服务支撑经济社会"
+  },
+  "answer": [
+   "B",
+   "D"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快：「更重要的是，通过职业本科教育加速发展，快速响应了产业转型升级所带来的高技能人才需求，职业教育通过扩大高端技能人才培养规模，极大增强了其满足产业发展需求的能力，提升了其服务支撑经济社会发展的水平。」，原文中出现且属于该条款的表述包括 职业教育、提升了其服务支撑经济社会。\"企业高技能人才互聘兼职机制\" 出自本文件其他条款；\"1100余所职业院校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "极大增强了其满足产业发展需求的能力",
+   "（四）职业本科教育响应需求发展加快"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-28-Q0018",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力「____方面，智慧教育平台创新性地推出了“职教问答”AI客服应用上线运行，____建设、课程开发、教材编写、教师发展、实习实训等教育教学全要素纵深推进数字化变革…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "职业院校专业",
+   "B": "高等学校",
+   "C": "1100余所职业院校",
+   "D": "三年行动计划中的职业教育改革试点项目",
+   "E": "智能化"
+  },
+  "answer": [
+   "A",
+   "C",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力：「智能化方面，智慧教育平台创新性地推出了“职教问答”AI客服应用上线运行，职业院校专业建设、课程开发、教材编写、教师发展、实习实训等教育教学全要素纵深推进数字化变革，《新能源汽车试验技术》《大飞机数智化装配》等首批七本数字教材已正式出版并入选国家规划教材，覆盖28个专业，惠及1100余所职业院校、150余万名学生。」，原文中出现且属于该条款的表述包括 智能化、职业院校专业、1100余所职业院校。\"高等学校\" 出自本文件其他条款；\"三年行动计划中的职业教育改革试点项目\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "28个",
+   "（五）数字化发展激发职业教育新活力"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-28-Q0002",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：一年来，职业教育战线以综合改革试点项目为抓手，紧紧围绕“服务好、支撑好”，高位推进第二期“双高建设计划”，组织实施“高技能人才集群培养计划”，在体系建设、内涵发展和质量提升等方面均取得新突破、实现新跨越，职业教育适应性、吸引力和国际影响力显著提升。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》原文：「一年来，职业教育战线以综合改革试点项目为抓手，紧紧围绕“三个布局体系”，高位推进第二期“双高建设计划”，组织实施“高技能人才集群培养计划”，在体系建设、内涵发展和质量提升等方面均取得新突破、实现新跨越，职业教育适应性、吸引力和国际影响力显著提升。」。本题把原文中的 \"三个布局体系\" 替换成了 \"服务好、支撑好\"，与原文不符，故判\"错误\"；\"服务好、支撑好\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 三个布局体系。",
+  "knowledgePoints": [
+   "三个布局体系",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "2025职业教育改革与发展报告｜原文",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-28-Q0007",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《2025职业教育改革与发展报告》（二）第二期“双高建设计划”取得突破…，「对接了278个国家级园区，服务“万亿级”“千亿级”“百亿级”区域产业占比分别达26.8%、43.9%、22.9%，服务一二三产业占比分别为6.1%、72.5%、21.4%，切实做到紧扣产业、深度融合，以改革树立标杆、以示范辐射带动的作用更加彰显。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》（二）第二期“双高建设计划”取得突破…：「对接了278个国家级园区，服务“万亿级”“千亿级”“百亿级”区域产业占比分别达26.8%、43.9%、22.9%，服务一二三产业占比分别为6.1%、72.5%、21.4%，切实做到紧扣产业、深度融合，以改革树立标杆、以示范辐射带动的作用更加彰显。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 278个。",
+  "knowledgePoints": [
+   "278个",
+   "（二）第二期“双高建设计划”取得突破…"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2025职业教育改革与发展报告｜（二）第二期“双高建设计划”取得突破…",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（二）第二期“双高建设计划”取得突破…",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-28-Q0012",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：职业本科招生人数连年攀升，2025年达到2022年的7倍。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》（四）职业本科教育响应需求发展加快：「职业本科招生人数连年攀升，2025年达到2022年的7倍。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 达到2022年。",
+  "knowledgePoints": [
+   "达到2022年",
+   "（四）职业本科教育响应需求发展加快"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（四）职业本科教育响应需求发展加快",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-28-Q0017",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力，「截至目前，该平台已累计汇聚了2035年余条包括视频、动画、PPT等在内的多模态数字资源，成为全球最大的职业教育数字资源库。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》（五）数字化发展激发职业教育新活力：「截至目前，该平台已累计汇聚了830万余条包括视频、动画、PPT等在内的多模态数字资源，成为全球最大的职业教育数字资源库。」。本题把原文中的 \"830万\" 替换成了 \"2035年\"，与原文不符，故判\"错误\"；\"2035年\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 830万。",
+  "knowledgePoints": [
+   "830万",
+   "（五）数字化发展激发职业教育新活力"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（五）数字化发展激发职业教育新活力",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-28-Q0022",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《2025职业教育改革与发展报告》，下列表述是否正确：2025年8月，中国19所高水平职业院校与柬埔寨端华大学共建的“海外工程技术学院”正式成立。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》（六）职业教育国际交流与合作迈入新阶…：「2025年8月，中国19所高水平职业院校与柬埔寨端华大学共建的“海外工程技术学院”正式成立；」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2025年。",
+  "knowledgePoints": [
+   "2025年",
+   "（六）职业教育国际交流与合作迈入新阶…"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2025职业教育改革与发展报告｜（六）职业教育国际交流与合作迈入新阶…",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（六）职业教育国际交流与合作迈入新阶…",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-28-Q0027",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《2025职业教育改革与发展报告》（一）中高本有效衔接的职业教育体系有…，「中职、高职、本科各阶段课程内容存在重复、断层或脱节现象，缺乏基于能力递进的模块化、阶梯式课程设计。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《2025职业教育改革与发展报告》（一）中高本有效衔接的职业教育体系有…：「中职、高职、本科各阶段课程内容存在重复、断层或脱节现象，缺乏基于能力递进的模块化、阶梯式课程设计。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 缺乏基于能力递进的模块化。",
+  "knowledgePoints": [
+   "缺乏基于能力递进的模块化",
+   "（一）中高本有效衔接的职业教育体系有…"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "2025职业教育改革与发展报告｜（一）中高本有效衔接的职业教育体系有…",
+  "sourceUrl": "https://www.chinazy.org/info/1006/21072.htm",
+  "publishDate": "2025-12-30",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025职业教育改革与发展报告",
+  "policyId": "P-28",
+  "catalogId": "P-28",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "2025职业教育改革与发展报告",
+  "sourceArticle": "2025职业教育改革与发展报告｜（一）中高本有效衔接的职业教育体系有…",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 3,

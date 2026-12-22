@@ -71,6 +71,14 @@ SOURCES = [
 from data_registry import QUESTIONS, CONTENT, add, content, TODAY  # noqa: E402
 
 
+# 同一题库内题目顺序：全部单选 → 全部多选 → 全部判断 → 填空（组内保持登记顺序）
+QUESTION_TYPE_ORDER = {'single': 0, 'multiple': 1, 'judge': 2, 'blank': 3}
+
+
+def sort_by_type(rows):
+    return sorted(rows, key=lambda q: QUESTION_TYPE_ORDER.get(q.get('type'), 9))
+
+
 def write_json(rel, rows):
     path = os.path.join(DATA, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -139,6 +147,8 @@ def main():
     for s in SOURCES:
         sid, kind, cat, name, path, desc = s
         rows = QUESTIONS[path_to_key[path]] if path in path_to_key else CONTENT.get(path, [])
+        if path in path_to_key:
+            rows = sort_by_type(rows)
         write_json(path, rows)
 
     manifest = {

@@ -84,51 +84,6 @@
   "star": 4
  },
  {
-  "id": "PEOP-000003",
-  "category": "职业教育重要人物",
-  "subject": "教育人物",
-  "type": "multiple",
-  "question": "黄炎培职业教育思想强调的教学原则包括：",
-  "options": {
-   "A": "手脑并用",
-   "B": "做学合一",
-   "C": "理论与实际并行",
-   "D": "知识与技能并重"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C",
-   "D"
-  ],
-  "explanation": "黄炎培主张\"手脑并用\"\"做学合一\"\"理论与实际并行\"\"知识与技能并重\"，反对脱离实际的书本教育。",
-  "knowledgePoints": [
-   "黄炎培",
-   "教学原则"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育史与职业教育史通行资料",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "中国职业教育代表人物",
-  "sourceDocument": "教育史与职业教育史通行资料",
-  "sourceArticle": "教育史与职业教育史通行资料",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "PEOP-000004",
   "category": "职业教育重要人物",
   "subject": "教育人物",
@@ -189,50 +144,6 @@
   "knowledgePoints": [
    "陶行知",
    "教育实践"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育史与职业教育史通行资料",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "中国职业教育代表人物",
-  "sourceDocument": "教育史与职业教育史通行资料",
-  "sourceArticle": "教育史与职业教育史通行资料",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PEOP-000006",
-  "category": "职业教育重要人物",
-  "subject": "教育人物",
-  "type": "multiple",
-  "question": "蔡元培提出的\"五育并举\"包括：",
-  "options": {
-   "A": "军国民教育、实利主义教育",
-   "B": "公民道德教育",
-   "C": "世界观教育、美感教育",
-   "D": "劳动改造教育"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C"
-  ],
-  "explanation": "1912年蔡元培在《对于新教育之意见》中提出五育并举，并主张\"以美育代宗教\"；实利主义教育即智育，与职业教育密切相关。",
-  "knowledgePoints": [
-   "蔡元培",
-   "五育并举"
   ],
   "difficulty": "medium",
   "importance": "high",
@@ -341,51 +252,6 @@
   "star": 4
  },
  {
-  "id": "PEOP-000009",
-  "category": "职业教育重要人物",
-  "subject": "教育人物",
-  "type": "multiple",
-  "question": "晏阳初平民教育理论中的\"四大教育\"针对的问题包括：",
-  "options": {
-   "A": "愚（文艺教育）",
-   "B": "穷（生计教育）",
-   "C": "弱（卫生教育）",
-   "D": "私（公民教育）"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C",
-   "D"
-  ],
-  "explanation": "晏阳初提出以文艺教育攻愚、生计教育攻穷、卫生教育攻弱、公民教育攻私，并采用学校式、社会式、家庭式\"三大方式\"，主持定县实验。",
-  "knowledgePoints": [
-   "晏阳初",
-   "平民教育"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育史与职业教育史通行资料",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "中国职业教育代表人物",
-  "sourceDocument": "教育史与职业教育史通行资料",
-  "sourceArticle": "教育史与职业教育史通行资料",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "PEOP-000010",
   "category": "职业教育重要人物",
   "subject": "教育人物",
@@ -446,51 +312,6 @@
   "knowledgePoints": [
    "孟子",
    "教育词源"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育史与职业教育史通行资料",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "中国职业教育代表人物",
-  "sourceDocument": "教育史与职业教育史通行资料",
-  "sourceArticle": "教育史与职业教育史通行资料",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PEOP-000012",
-  "category": "职业教育重要人物",
-  "subject": "教育人物",
-  "type": "multiple",
-  "question": "《学记》中体现的教育教学思想包括：",
-  "options": {
-   "A": "教学相长",
-   "B": "长善救失",
-   "C": "不陵节而施（循序渐进）",
-   "D": "道而弗牵，强而弗抑，开而弗达（启发）"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C",
-   "D"
-  ],
-  "explanation": "《学记》是世界上最早专门论述教育教学问题的论著，包含上述原则。",
-  "knowledgePoints": [
-   "学记",
-   "教育思想"
   ],
   "difficulty": "medium",
   "importance": "high",
@@ -995,6 +816,185 @@
   "knowledgePoints": [
    "马卡连柯",
    "集体教育"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育史与职业教育史通行资料",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "中国职业教育代表人物",
+  "sourceDocument": "教育史与职业教育史通行资料",
+  "sourceArticle": "教育史与职业教育史通行资料",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PEOP-000003",
+  "category": "职业教育重要人物",
+  "subject": "教育人物",
+  "type": "multiple",
+  "question": "黄炎培职业教育思想强调的教学原则包括：",
+  "options": {
+   "A": "手脑并用",
+   "B": "做学合一",
+   "C": "理论与实际并行",
+   "D": "知识与技能并重"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "黄炎培主张\"手脑并用\"\"做学合一\"\"理论与实际并行\"\"知识与技能并重\"，反对脱离实际的书本教育。",
+  "knowledgePoints": [
+   "黄炎培",
+   "教学原则"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育史与职业教育史通行资料",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "中国职业教育代表人物",
+  "sourceDocument": "教育史与职业教育史通行资料",
+  "sourceArticle": "教育史与职业教育史通行资料",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PEOP-000006",
+  "category": "职业教育重要人物",
+  "subject": "教育人物",
+  "type": "multiple",
+  "question": "蔡元培提出的\"五育并举\"包括：",
+  "options": {
+   "A": "军国民教育、实利主义教育",
+   "B": "公民道德教育",
+   "C": "世界观教育、美感教育",
+   "D": "劳动改造教育"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "1912年蔡元培在《对于新教育之意见》中提出五育并举，并主张\"以美育代宗教\"；实利主义教育即智育，与职业教育密切相关。",
+  "knowledgePoints": [
+   "蔡元培",
+   "五育并举"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育史与职业教育史通行资料",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "中国职业教育代表人物",
+  "sourceDocument": "教育史与职业教育史通行资料",
+  "sourceArticle": "教育史与职业教育史通行资料",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PEOP-000009",
+  "category": "职业教育重要人物",
+  "subject": "教育人物",
+  "type": "multiple",
+  "question": "晏阳初平民教育理论中的\"四大教育\"针对的问题包括：",
+  "options": {
+   "A": "愚（文艺教育）",
+   "B": "穷（生计教育）",
+   "C": "弱（卫生教育）",
+   "D": "私（公民教育）"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "晏阳初提出以文艺教育攻愚、生计教育攻穷、卫生教育攻弱、公民教育攻私，并采用学校式、社会式、家庭式\"三大方式\"，主持定县实验。",
+  "knowledgePoints": [
+   "晏阳初",
+   "平民教育"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育史与职业教育史通行资料",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "中国职业教育代表人物",
+  "sourceDocument": "教育史与职业教育史通行资料",
+  "sourceArticle": "教育史与职业教育史通行资料",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PEOP-000012",
+  "category": "职业教育重要人物",
+  "subject": "教育人物",
+  "type": "multiple",
+  "question": "《学记》中体现的教育教学思想包括：",
+  "options": {
+   "A": "教学相长",
+   "B": "长善救失",
+   "C": "不陵节而施（循序渐进）",
+   "D": "道而弗牵，强而弗抑，开而弗达（启发）"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "explanation": "《学记》是世界上最早专门论述教育教学问题的论著，包含上述原则。",
+  "knowledgePoints": [
+   "学记",
+   "教育思想"
   ],
   "difficulty": "medium",
   "importance": "high",

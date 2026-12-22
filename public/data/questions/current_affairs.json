@@ -42,50 +42,6 @@
   "star": 4
  },
  {
-  "id": "CAFF-000002",
-  "category": "时事政治",
-  "subject": "时事政治",
-  "type": "multiple",
-  "question": "党的二十大明确提出到2035年建成的目标包括：",
-  "options": {
-   "A": "教育强国",
-   "B": "科技强国",
-   "C": "人才强国",
-   "D": "文化弱国"
-  },
-  "answer": [
-   "A",
-   "B",
-   "C"
-  ],
-  "explanation": "党的二十大提出到2035年建成教育强国、科技强国、人才强国等目标，并明确建成教育强国的时间表。",
-  "knowledgePoints": [
-   "2035目标",
-   "党的二十大"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "党的二十大报告（新华社公开发布）",
-  "sourceUrl": "https://www.gov.cn/",
-  "publishDate": "2022-10-16",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "国家重要政策",
-  "sourceDocument": "党的二十大报告（新华社公开发布）",
-  "sourceArticle": "党的二十大报告（新华社公开发布）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "CAFF-000003",
   "category": "时事政治",
   "subject": "时事政治",
@@ -212,6 +168,134 @@
   "star": 4
  },
  {
+  "id": "CAFF-000007",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "《教育强国建设规划纲要（2024—2035年）》的印发机关与公开发布时间是：",
+  "options": {
+   "A": "中共中央、国务院；2025年1月",
+   "B": "教育部；2023年7月",
+   "C": "国务院办公厅；2022年12月",
+   "D": "全国人大常委会；2022年4月"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2025年1月19日新华社报道：近日中共中央、国务院印发《教育强国建设规划纲要（2024—2035年）》。",
+  "knowledgePoints": [
+   "教育强国纲要",
+   "时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育强国建设规划纲要（2024—2035年）",
+  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
+  "publishDate": "2025-01-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "国家重要政策",
+  "sourceDocument": "教育强国建设规划纲要（2024—2035年）",
+  "sourceArticle": "教育强国建设规划纲要（2024—2035年）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "CAFF-000013",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "single",
+  "question": "2026年全国教育工作会议提出要高质量编制：",
+  "options": {
+   "A": "\"十五五\"教育规划",
+   "B": "\"十四五\"教育规划",
+   "C": "职业教育法修订草案",
+   "D": "国家中长期科技规划"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "会议强调提高统筹水平，高质量编制\"十五五\"教育规划，汇聚强大合力。",
+  "knowledgePoints": [
+   "十五五教育规划",
+   "2026会议"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
+  "publishDate": "2026-01-08",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "国家重要政策",
+  "sourceDocument": "2026年全国教育工作会议（教育部公开报道）",
+  "sourceArticle": "2026年全国教育工作会议（教育部公开报道）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "CAFF-000002",
+  "category": "时事政治",
+  "subject": "时事政治",
+  "type": "multiple",
+  "question": "党的二十大明确提出到2035年建成的目标包括：",
+  "options": {
+   "A": "教育强国",
+   "B": "科技强国",
+   "C": "人才强国",
+   "D": "文化弱国"
+  },
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "explanation": "党的二十大提出到2035年建成教育强国、科技强国、人才强国等目标，并明确建成教育强国的时间表。",
+  "knowledgePoints": [
+   "2035目标",
+   "党的二十大"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "党的二十大报告（新华社公开发布）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2022-10-16",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "国家重要政策",
+  "sourceDocument": "党的二十大报告（新华社公开发布）",
+  "sourceArticle": "党的二十大报告（新华社公开发布）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
   "id": "CAFF-000006",
   "category": "时事政治",
   "subject": "时事政治",
@@ -248,48 +332,6 @@
   "subCategory": "国家重要政策",
   "sourceDocument": "党的二十大报告（新华社公开发布）",
   "sourceArticle": "党的二十大报告（新华社公开发布）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "CAFF-000007",
-  "category": "时事政治",
-  "subject": "时事政治",
-  "type": "single",
-  "question": "《教育强国建设规划纲要（2024—2035年）》的印发机关与公开发布时间是：",
-  "options": {
-   "A": "中共中央、国务院；2025年1月",
-   "B": "教育部；2023年7月",
-   "C": "国务院办公厅；2022年12月",
-   "D": "全国人大常委会；2022年4月"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "2025年1月19日新华社报道：近日中共中央、国务院印发《教育强国建设规划纲要（2024—2035年）》。",
-  "knowledgePoints": [
-   "教育强国纲要",
-   "时政"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育强国建设规划纲要（2024—2035年）",
-  "sourceUrl": "https://www.gov.cn/zhengce/202501/content_6999918.htm",
-  "publishDate": "2025-01-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "国家重要政策",
-  "sourceDocument": "教育强国建设规划纲要（2024—2035年）",
-  "sourceArticle": "教育强国建设规划纲要（2024—2035年）",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 4,
@@ -493,48 +535,6 @@
   "knowledgePoints": [
    "2026教育工作会议",
    "职业教育"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2026年全国教育工作会议（教育部公开报道）",
-  "sourceUrl": "https://www.moe.gov.cn/jyb_zzjg/huodong/202601/t20260108_1426054.html",
-  "publishDate": "2026-01-08",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "国家重要政策",
-  "sourceDocument": "2026年全国教育工作会议（教育部公开报道）",
-  "sourceArticle": "2026年全国教育工作会议（教育部公开报道）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "CAFF-000013",
-  "category": "时事政治",
-  "subject": "时事政治",
-  "type": "single",
-  "question": "2026年全国教育工作会议提出要高质量编制：",
-  "options": {
-   "A": "\"十五五\"教育规划",
-   "B": "\"十四五\"教育规划",
-   "C": "职业教育法修订草案",
-   "D": "国家中长期科技规划"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "会议强调提高统筹水平，高质量编制\"十五五\"教育规划，汇聚强大合力。",
-  "knowledgePoints": [
-   "十五五教育规划",
-   "2026会议"
   ],
   "difficulty": "medium",
   "importance": "high",

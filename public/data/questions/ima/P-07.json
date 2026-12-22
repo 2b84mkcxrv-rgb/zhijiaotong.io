@@ -44,48 +44,6 @@
   "star": 5
  },
  {
-  "id": "P-07-Q0002",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "根据《本科层次职业学校设置标准（试行）》，下列表述是否正确：贯彻落实《现代学徒制》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第一条：「贯彻落实《中华人民共和国高等教育法》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。」。本题把原文中的 \"中华人民共和国高等教育法\" 替换成了 \"现代学徒制\"，与原文不符，故判\"错误\"；\"现代学徒制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 中华人民共和国高等教育法。",
-  "knowledgePoints": [
-   "中华人民共和国高等教育法",
-   "第一条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "本科层次职业学校设置标准（试行）｜第一条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第一条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-07-Q0003",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -128,53 +86,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-07-Q0004",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "multiple",
-  "question": "根据《本科层次职业学校设置标准（试行）》第二条「____必须符合国家高等____任职条件要求，具有较高政治素质和____，熟悉职业教育原理和规律，____或行业。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "管理能力",
-   "B": "了解学校主要专业领域相关的产业",
-   "C": "教学实训场所",
-   "D": "社会保障部主导的人才工程",
-   "E": "学校领导"
-  },
-  "answer": [
-   "A",
-   "B",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《本科层次职业学校设置标准（试行）》第二条：「学校领导必须符合国家高等学校领导任职条件要求，具有较高政治素质和管理能力，熟悉职业教育原理和规律，了解学校主要专业领域相关的产业或行业。」，原文中出现且属于该条款的表述包括 学校领导、管理能力、了解学校主要专业领域相关的产业。\"社会保障部主导的人才工程\" 出自本文件其他条款；\"教学实训场所\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "管理能力",
-   "第二条"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "本科层次职业学校设置标准（试行）｜第二条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第二条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-07-Q0005",
@@ -263,48 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-07-Q0007",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "判断：依据《本科层次职业学校设置标准（试行）》第五条，「专任专业课教师中，具有三年以上企业工作经历，或近五年累计不低于6个月到企业或生产服务一线实践经历的“双师型”教师比例不低于50%。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第五条：「专任专业课教师中，具有三年以上企业工作经历，或近五年累计不低于6个月到企业或生产服务一线实践经历的“双师型”教师比例不低于50%。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 不低于50%。",
-  "knowledgePoints": [
-   "不低于50%",
-   "第五条"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "本科层次职业学校设置标准（试行）｜第五条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第五条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-07-Q0008",
@@ -483,48 +352,6 @@
   "star": 4
  },
  {
-  "id": "P-07-Q0012",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "根据《本科层次职业学校设置标准（试行）》，下列表述是否正确：（三）落实学历教育与培训并举的法定职责，近5年年均非学历培训人次数不低于全日制在校生数的2倍。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第七条：「（三）落实学历教育与培训并举的法定职责，近5年年均非学历培训人次数不低于全日制在校生数的2倍。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 近5年。",
-  "knowledgePoints": [
-   "近5年",
-   "第七条"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "本科层次职业学校设置标准（试行）｜第七条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第七条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-07-Q0013",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -567,53 +394,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-07-Q0014",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "multiple",
-  "question": "根据《本科层次职业学校设置标准（试行）》第八条「学校必须拥有职业教育办学所必需的产教融合实践平台、____和____，能够支撑各专业的基础技能训练、____和顶岗实习需要。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "原则上每个专业群含3—5个专业",
-   "B": "技术技能实训",
-   "C": "顶岗实习基地",
-   "D": "坚定职业教育定位",
-   "E": "教学实训场所"
-  },
-  "answer": [
-   "B",
-   "C",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《本科层次职业学校设置标准（试行）》第八条：「学校必须拥有职业教育办学所必需的产教融合实践平台、教学实训场所和顶岗实习基地，能够支撑各专业的基础技能训练、技术技能实训和顶岗实习需要。」，原文中出现且属于该条款的表述包括 教学实训场所、顶岗实习基地、技术技能实训。\"坚定职业教育定位\" 出自本文件其他条款；\"原则上每个专业群含3—5个专业\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "教学实训场所",
-   "第八条"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "本科层次职业学校设置标准（试行）｜第八条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第八条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-07-Q0015",
@@ -702,48 +482,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-07-Q0017",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "judge",
-  "question": "判断：依据《本科层次职业学校设置标准（试行）》第十条，「第十条少数民族地区、西部地区、服务国家战略和建有专业随产业发展动态调整机制，在设置时，其办学规模及其相应办学条件可以适当放宽要求。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第十条：「第十条少数民族地区、西部地区、服务国家战略和特殊类别的学校，在设置时，其办学规模及其相应办学条件可以适当放宽要求。」。本题把原文中的 \"特殊类别的学校\" 替换成了 \"建有专业随产业发展动态调整机制\"，与原文不符，故判\"错误\"；\"建有专业随产业发展动态调整机制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 特殊类别的学校。",
-  "knowledgePoints": [
-   "特殊类别的学校",
-   "第十条"
-  ],
-  "difficulty": "easy",
-  "importance": "low",
-  "source": "本科层次职业学校设置标准（试行）｜第十条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第十条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 2,
-  "examFrequencyLabel": "二星一般考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 2
  },
  {
   "id": "P-07-Q0018",
@@ -922,6 +660,100 @@
   "star": 3
  },
  {
+  "id": "P-07-Q0004",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "根据《本科层次职业学校设置标准（试行）》第二条「____必须符合国家高等____任职条件要求，具有较高政治素质和____，熟悉职业教育原理和规律，____或行业。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "管理能力",
+   "B": "了解学校主要专业领域相关的产业",
+   "C": "教学实训场所",
+   "D": "社会保障部主导的人才工程",
+   "E": "学校领导"
+  },
+  "answer": [
+   "A",
+   "B",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《本科层次职业学校设置标准（试行）》第二条：「学校领导必须符合国家高等学校领导任职条件要求，具有较高政治素质和管理能力，熟悉职业教育原理和规律，了解学校主要专业领域相关的产业或行业。」，原文中出现且属于该条款的表述包括 学校领导、管理能力、了解学校主要专业领域相关的产业。\"社会保障部主导的人才工程\" 出自本文件其他条款；\"教学实训场所\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "管理能力",
+   "第二条"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "本科层次职业学校设置标准（试行）｜第二条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第二条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-07-Q0014",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "multiple",
+  "question": "根据《本科层次职业学校设置标准（试行）》第八条「学校必须拥有职业教育办学所必需的产教融合实践平台、____和____，能够支撑各专业的基础技能训练、____和顶岗实习需要。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "原则上每个专业群含3—5个专业",
+   "B": "技术技能实训",
+   "C": "顶岗实习基地",
+   "D": "坚定职业教育定位",
+   "E": "教学实训场所"
+  },
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《本科层次职业学校设置标准（试行）》第八条：「学校必须拥有职业教育办学所必需的产教融合实践平台、教学实训场所和顶岗实习基地，能够支撑各专业的基础技能训练、技术技能实训和顶岗实习需要。」，原文中出现且属于该条款的表述包括 教学实训场所、顶岗实习基地、技术技能实训。\"坚定职业教育定位\" 出自本文件其他条款；\"原则上每个专业群含3—5个专业\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "教学实训场所",
+   "第八条"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "本科层次职业学校设置标准（试行）｜第八条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第八条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
   "id": "P-07-Q0022",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -967,45 +799,6 @@
   "star": 5
  },
  {
-  "id": "P-07-Q0023",
-  "category": "职业教育法律法规",
-  "subject": "职业教育法律法规",
-  "type": "blank",
-  "question": "根据《本科层次职业学校设置标准（试行）》，贯彻落实《中华人民共和国高等教育法》《________》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "中华人民共和国职业教育法"
-  ],
-  "explanation": "填空题依据《本科层次职业学校设置标准（试行）》第一条：「贯彻落实《中华人民共和国高等教育法》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。」。横线处应填写 \"中华人民共和国职业教育法\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 校外相对稳定的顶岗实习基地、坚定职业教育定位，分别见于其他条款。",
-  "knowledgePoints": [
-   "中华人民共和国职业教育法",
-   "第一条"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "本科层次职业学校设置标准（试行）｜第一条",
-  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
-  "publishDate": "2021-01-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2021,
-  "policyName": "本科层次职业学校设置标准（试行）",
-  "policyId": "P-07",
-  "catalogId": "P-07",
-  "attributionConfirmed": true,
-  "subCategory": "职业学校管理",
-  "sourceDocument": "本科层次职业学校设置标准（试行）",
-  "sourceArticle": "本科层次职业学校设置标准（试行）｜第一条",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-07-Q0024",
   "category": "职业教育法律法规",
   "subject": "职业教育法律法规",
@@ -1048,6 +841,213 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-07-Q0002",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "根据《本科层次职业学校设置标准（试行）》，下列表述是否正确：贯彻落实《现代学徒制》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第一条：「贯彻落实《中华人民共和国高等教育法》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。」。本题把原文中的 \"中华人民共和国高等教育法\" 替换成了 \"现代学徒制\"，与原文不符，故判\"错误\"；\"现代学徒制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 中华人民共和国高等教育法。",
+  "knowledgePoints": [
+   "中华人民共和国高等教育法",
+   "第一条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "本科层次职业学校设置标准（试行）｜第一条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第一条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-07-Q0007",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据《本科层次职业学校设置标准（试行）》第五条，「专任专业课教师中，具有三年以上企业工作经历，或近五年累计不低于6个月到企业或生产服务一线实践经历的“双师型”教师比例不低于50%。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第五条：「专任专业课教师中，具有三年以上企业工作经历，或近五年累计不低于6个月到企业或生产服务一线实践经历的“双师型”教师比例不低于50%。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 不低于50%。",
+  "knowledgePoints": [
+   "不低于50%",
+   "第五条"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "本科层次职业学校设置标准（试行）｜第五条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第五条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-07-Q0012",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "根据《本科层次职业学校设置标准（试行）》，下列表述是否正确：（三）落实学历教育与培训并举的法定职责，近5年年均非学历培训人次数不低于全日制在校生数的2倍。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第七条：「（三）落实学历教育与培训并举的法定职责，近5年年均非学历培训人次数不低于全日制在校生数的2倍。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 近5年。",
+  "knowledgePoints": [
+   "近5年",
+   "第七条"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "本科层次职业学校设置标准（试行）｜第七条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第七条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-07-Q0017",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "judge",
+  "question": "判断：依据《本科层次职业学校设置标准（试行）》第十条，「第十条少数民族地区、西部地区、服务国家战略和建有专业随产业发展动态调整机制，在设置时，其办学规模及其相应办学条件可以适当放宽要求。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《本科层次职业学校设置标准（试行）》第十条：「第十条少数民族地区、西部地区、服务国家战略和特殊类别的学校，在设置时，其办学规模及其相应办学条件可以适当放宽要求。」。本题把原文中的 \"特殊类别的学校\" 替换成了 \"建有专业随产业发展动态调整机制\"，与原文不符，故判\"错误\"；\"建有专业随产业发展动态调整机制\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 特殊类别的学校。",
+  "knowledgePoints": [
+   "特殊类别的学校",
+   "第十条"
+  ],
+  "difficulty": "easy",
+  "importance": "low",
+  "source": "本科层次职业学校设置标准（试行）｜第十条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第十条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 2,
+  "examFrequencyLabel": "二星一般考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 2
+ },
+ {
+  "id": "P-07-Q0023",
+  "category": "职业教育法律法规",
+  "subject": "职业教育法律法规",
+  "type": "blank",
+  "question": "根据《本科层次职业学校设置标准（试行）》，贯彻落实《中华人民共和国高等教育法》《________》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "中华人民共和国职业教育法"
+  ],
+  "explanation": "填空题依据《本科层次职业学校设置标准（试行）》第一条：「贯彻落实《中华人民共和国高等教育法》《中华人民共和国职业教育法》及有关法律法规，坚持面向市场、服务发展、促进就业的办学方向，坚定职业教育定位、属性和特色，培养国家和区域经济社会发展需要的高层次技术技能人才。」。横线处应填写 \"中华人民共和国职业教育法\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 校外相对稳定的顶岗实习基地、坚定职业教育定位，分别见于其他条款。",
+  "knowledgePoints": [
+   "中华人民共和国职业教育法",
+   "第一条"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "本科层次职业学校设置标准（试行）｜第一条",
+  "sourceUrl": "http://www.hyjsxy.com/jjjc/info/news-13065.html",
+  "publishDate": "2021-01-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2021,
+  "policyName": "本科层次职业学校设置标准（试行）",
+  "policyId": "P-07",
+  "catalogId": "P-07",
+  "attributionConfirmed": true,
+  "subCategory": "职业学校管理",
+  "sourceDocument": "本科层次职业学校设置标准（试行）",
+  "sourceArticle": "本科层次职业学校设置标准（试行）｜第一条",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  }
 ]

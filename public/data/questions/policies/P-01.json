@@ -44,48 +44,6 @@
   "star": 3
  },
  {
-  "id": "P-01-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，下列表述是否正确：学校党组织会议或校长办公会定期听取专门工作汇报，心理健康教师，解决存在的突出问题。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「学校党组织会议或校长办公会定期听取专门工作汇报，研究部署工作任务，解决存在的突出问题。」。本题把原文中的 \"研究部署工作任务\" 替换成了 \"心理健康教师\"，与原文不符，故判\"错误\"；\"心理健康教师\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 研究部署工作任务。",
-  "knowledgePoints": [
-   "研究部署工作任务",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
-  "publishDate": "2023-07-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "policyId": "P-01",
-  "catalogId": "P-01",
-  "attributionConfirmed": true,
-  "subCategory": "学生实习",
-  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-01-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -260,48 +218,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-01-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文，「重视活动育人，完善“校校组织、班班活动、人人参与”的工作机制，创新开展职业院校“文明风采”等育人活动，紧抓开学季、实习季、毕业季、“全国大中学生心理健康日”“世界精神卫生日”等重要时点，多形式、多渠道开展心理健康教育。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「重视活动育人，完善“校校组织、班班活动、人人参与”的工作机制，创新开展职业院校“文明风采”等育人活动，紧抓开学季、实习季、毕业季、“全国大中学生心理健康日”“世界精神卫生日”等重要时点，多形式、多渠道开展心理健康教育。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 全国大中学生心理健康日。",
-  "knowledgePoints": [
-   "全国大中学生心理健康日",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
-  "publishDate": "2023-07-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "policyId": "P-01",
-  "catalogId": "P-01",
-  "attributionConfirmed": true,
-  "subCategory": "学生实习",
-  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-01-Q0008",
@@ -480,48 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-01-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，下列表述是否正确：各地要指导职业院校完善“学校—院系—班级—宿舍/个人”四级预警网络，鼓励在班级探索设置心理委员，辅导员、班主任定期走访学生宿舍，院系定期研判学生心理状况。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「各地要指导职业院校完善“学校—院系—班级—宿舍/个人”四级预警网络，鼓励在班级探索设置心理委员，辅导员、班主任定期走访学生宿舍，院系定期研判学生心理状况。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 学校—院系—班级—宿舍/个人。",
-  "knowledgePoints": [
-   "学校—院系—班级—宿舍/个人",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
-  "publishDate": "2023-07-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2023,
-  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "policyId": "P-01",
-  "catalogId": "P-01",
-  "attributionConfirmed": true,
-  "subCategory": "学生实习",
-  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
-  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-01-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -611,6 +485,132 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-01-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，下列表述是否正确：学校党组织会议或校长办公会定期听取专门工作汇报，心理健康教师，解决存在的突出问题。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「学校党组织会议或校长办公会定期听取专门工作汇报，研究部署工作任务，解决存在的突出问题。」。本题把原文中的 \"研究部署工作任务\" 替换成了 \"心理健康教师\"，与原文不符，故判\"错误\"；\"心理健康教师\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 研究部署工作任务。",
+  "knowledgePoints": [
+   "研究部署工作任务",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
+  "publishDate": "2023-07-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "policyId": "P-01",
+  "catalogId": "P-01",
+  "attributionConfirmed": true,
+  "subCategory": "学生实习",
+  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-01-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文，「重视活动育人，完善“校校组织、班班活动、人人参与”的工作机制，创新开展职业院校“文明风采”等育人活动，紧抓开学季、实习季、毕业季、“全国大中学生心理健康日”“世界精神卫生日”等重要时点，多形式、多渠道开展心理健康教育。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「重视活动育人，完善“校校组织、班班活动、人人参与”的工作机制，创新开展职业院校“文明风采”等育人活动，紧抓开学季、实习季、毕业季、“全国大中学生心理健康日”“世界精神卫生日”等重要时点，多形式、多渠道开展心理健康教育。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 全国大中学生心理健康日。",
+  "knowledgePoints": [
+   "全国大中学生心理健康日",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
+  "publishDate": "2023-07-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "policyId": "P-01",
+  "catalogId": "P-01",
+  "attributionConfirmed": true,
+  "subCategory": "学生实习",
+  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-01-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于进一步加强和改进职业院校学生心理健康工作的通知》，下列表述是否正确：各地要指导职业院校完善“学校—院系—班级—宿舍/个人”四级预警网络，鼓励在班级探索设置心理委员，辅导员、班主任定期走访学生宿舍，院系定期研判学生心理状况。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于进一步加强和改进职业院校学生心理健康工作的通知》原文：「各地要指导职业院校完善“学校—院系—班级—宿舍/个人”四级预警网络，鼓励在班级探索设置心理委员，辅导员、班主任定期走访学生宿舍，院系定期研判学生心理状况。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 学校—院系—班级—宿舍/个人。",
+  "knowledgePoints": [
+   "学校—院系—班级—宿舍/个人",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "sourceUrl": "https://xlzx.cqnu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1546&wbnewsid=7947&archive=0",
+  "publishDate": "2023-07-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2023,
+  "policyName": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "policyId": "P-01",
+  "catalogId": "P-01",
+  "attributionConfirmed": true,
+  "subCategory": "学生实习",
+  "sourceDocument": "关于进一步加强和改进职业院校学生心理健康工作的通知",
+  "sourceArticle": "关于进一步加强和改进职业院校学生心理健康工作的通知｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  }
 ]

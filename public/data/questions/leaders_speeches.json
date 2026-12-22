@@ -42,6 +42,90 @@
   "star": 4
  },
  {
+  "id": "SPCH-000005",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "single",
+  "question": "2024年9月全国教育大会上提出的建成教育强国目标年份，以及要正确处理的\"重大关系\"数量是：",
+  "options": {
+   "A": "2035年；五个重大关系",
+   "B": "2035年；三个重大关系",
+   "C": "2025年；五个重大关系",
+   "D": "2050年；四个重大关系"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "2024年9月9日至10日全国教育大会在北京召开，习近平总书记出席并讲话，明确到2035年建成教育强国，并阐述需正确处理的五个重大关系。",
+  "knowledgePoints": [
+   "2024全国教育大会",
+   "教育强国"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2024年全国教育大会（新华社公开报道）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2024-09-10",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "立德树人",
+  "sourceDocument": "2024年全国教育大会（新华社公开报道）",
+  "sourceArticle": "2024年全国教育大会（新华社公开报道）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "SPCH-000012",
+  "category": "领导人关于教育的重要讲话",
+  "subject": "重要论述",
+  "type": "single",
+  "question": "习近平总书记关于教育的重要论述中反复强调的根本任务是：",
+  "options": {
+   "A": "立德树人",
+   "B": "提高升学率",
+   "C": "扩大办学规模",
+   "D": "发展教育产业"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "立德树人是教育的根本任务，多次出现在全国教育大会、全国职业教育大会及考察高校时的重要讲话中。",
+  "knowledgePoints": [
+   "立德树人",
+   "根本任务"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "新华社公开报道（全国教育大会等）",
+  "sourceUrl": "https://www.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "立德树人",
+  "sourceDocument": "新华社公开报道（全国教育大会等）",
+  "sourceArticle": "新华社公开报道（全国教育大会等）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
   "id": "SPCH-000002",
   "category": "领导人关于教育的重要讲话",
   "subject": "重要论述",
@@ -167,48 +251,6 @@
   "subCategory": "立德树人",
   "sourceDocument": "2021年习近平总书记对职业教育工作的重要指示（新华社报道）",
   "sourceArticle": "2021年习近平总书记对职业教育工作的重要指示（新华社报道）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "SPCH-000005",
-  "category": "领导人关于教育的重要讲话",
-  "subject": "重要论述",
-  "type": "single",
-  "question": "2024年9月全国教育大会上提出的建成教育强国目标年份，以及要正确处理的\"重大关系\"数量是：",
-  "options": {
-   "A": "2035年；五个重大关系",
-   "B": "2035年；三个重大关系",
-   "C": "2025年；五个重大关系",
-   "D": "2050年；四个重大关系"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "2024年9月9日至10日全国教育大会在北京召开，习近平总书记出席并讲话，明确到2035年建成教育强国，并阐述需正确处理的五个重大关系。",
-  "knowledgePoints": [
-   "2024全国教育大会",
-   "教育强国"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2024年全国教育大会（新华社公开报道）",
-  "sourceUrl": "https://www.gov.cn/",
-  "publishDate": "2024-09-10",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "立德树人",
-  "sourceDocument": "2024年全国教育大会（新华社公开报道）",
-  "sourceArticle": "2024年全国教育大会（新华社公开报道）",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 4,
@@ -477,48 +519,6 @@
   "subCategory": "立德树人",
   "sourceDocument": "2022年首届世界职业技术教育发展大会贺信（新华社报道）",
   "sourceArticle": "2022年首届世界职业技术教育发展大会贺信（新华社报道）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "SPCH-000012",
-  "category": "领导人关于教育的重要讲话",
-  "subject": "重要论述",
-  "type": "single",
-  "question": "习近平总书记关于教育的重要论述中反复强调的根本任务是：",
-  "options": {
-   "A": "立德树人",
-   "B": "提高升学率",
-   "C": "扩大办学规模",
-   "D": "发展教育产业"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "立德树人是教育的根本任务，多次出现在全国教育大会、全国职业教育大会及考察高校时的重要讲话中。",
-  "knowledgePoints": [
-   "立德树人",
-   "根本任务"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "新华社公开报道（全国教育大会等）",
-  "sourceUrl": "https://www.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "立德树人",
-  "sourceDocument": "新华社公开报道（全国教育大会等）",
-  "sourceArticle": "新华社公开报道（全国教育大会等）",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 4,

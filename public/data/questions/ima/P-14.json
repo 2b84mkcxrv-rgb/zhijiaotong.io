@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-14-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》，下列表述是否正确：按照政府引导、企业为主、培训院校（包括技工院校、职业院校、财政部和企业培训中心等，下同）参加的原则，通过企校双制、工学一体等方式，组织开展高质量学徒培训，支持企业职工提高岗位技能。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「按照政府引导、企业为主、培训院校（包括技工院校、职业院校、职业培训机构和企业培训中心等，下同）参加的原则，通过企校双制、工学一体等方式，组织开展高质量学徒培训，支持企业职工提高岗位技能。」。本题把原文中的 \"职业培训机构\" 替换成了 \"财政部\"，与原文不符，故判\"错误\"；\"财政部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业培训机构。",
-  "knowledgePoints": [
-   "职业培训机构",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
-  "publishDate": "2022-12-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "policyId": "P-14",
-  "catalogId": "P-14",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-14-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -130,90 +88,6 @@
   "star": 3
  },
  {
-  "id": "P-14-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文「各级人力资源社会保障部门要与财政、国资、工会、____，加强政策法规宣传解读，引导企业按照年度用工计划总量或技能岗位员工总量的一定比例设立学徒岗位，____，有…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "工商联等部门协同合作",
-   "B": "企业培训方案",
-   "C": "确定学徒培训数量",
-   "D": "专业技能三部分"
-  },
-  "answer": [
-   "A",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「各级人力资源社会保障部门要与财政、国资、工会、工商联等部门协同合作，加强政策法规宣传解读，引导企业按照年度用工计划总量或技能岗位员工总量的一定比例设立学徒岗位，确定学徒培训数量，有计划地组织开展学徒培训。」，原文中出现且属于该条款的表述包括 工商联等部门协同合作、确定学徒培训数量。\"企业培训方案\" 出自本文件其他条款；\"专业技能三部分\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "人力资源社会保障部",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
-  "publishDate": "2022-12-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "policyId": "P-14",
-  "catalogId": "P-14",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-14-Q0005",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》，支持引导有技能人才培养能力的企业特别是________，建有高技能人才培训基地、技能大师工作室、技能根基工程培训基地、公共实训基地的企业和培训院校率先带头开展企业新型学徒制培训。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "产教融合型企业"
-  ],
-  "explanation": "填空题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「支持引导有技能人才培养能力的企业特别是产教融合型企业，建有高技能人才培训基地、技能大师工作室、技能根基工程培训基地、公共实训基地的企业和培训院校率先带头开展企业新型学徒制培训。」。横线处应填写 \"产教融合型企业\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障部、财政部，分别见于其他条款。",
-  "knowledgePoints": [
-   "产教融合型企业",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
-  "publishDate": "2022-12-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "policyId": "P-14",
-  "catalogId": "P-14",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-14-Q0006",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -231,48 +105,6 @@
   "explanation": "本题考查《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文中的固定表述。原文表述为：「支持大型企业集团、产业链龙头企业、连锁企业等依托具备培训条件的企业培训中心开展学徒培训。」因此空缺处应为 \"支持大型企业集团\"。\"技能大师工作室\" 见本文件其他条款；\"培训期限结合学徒培训目标\" 见本文件其他条款；\"支持企业设置带徒津贴\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "支持大型企业集团",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
-  "publishDate": "2022-12-26",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "policyId": "P-14",
-  "catalogId": "P-14",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
-  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-14-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文，「中小微企业、新兴行业企业可探索由所属行会商会牵头组织，建立跨企业培训中心或采取企业联合组班方式开展学徒培训。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「中小微企业、新兴行业企业可探索由所属行会商会牵头组织，建立跨企业培训中心或采取企业联合组班方式开展学徒培训。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中小微企业。",
-  "knowledgePoints": [
-   "中小微企业",
    "原文"
   ],
   "difficulty": "easy",
@@ -476,6 +308,135 @@
   "star": 3
  },
  {
+  "id": "P-14-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文「各级人力资源社会保障部门要与财政、国资、工会、____，加强政策法规宣传解读，引导企业按照年度用工计划总量或技能岗位员工总量的一定比例设立学徒岗位，____，有…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "工商联等部门协同合作",
+   "B": "企业培训方案",
+   "C": "确定学徒培训数量",
+   "D": "专业技能三部分"
+  },
+  "answer": [
+   "A",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「各级人力资源社会保障部门要与财政、国资、工会、工商联等部门协同合作，加强政策法规宣传解读，引导企业按照年度用工计划总量或技能岗位员工总量的一定比例设立学徒岗位，确定学徒培训数量，有计划地组织开展学徒培训。」，原文中出现且属于该条款的表述包括 工商联等部门协同合作、确定学徒培训数量。\"企业培训方案\" 出自本文件其他条款；\"专业技能三部分\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "人力资源社会保障部",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
+  "publishDate": "2022-12-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "policyId": "P-14",
+  "catalogId": "P-14",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-14-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》，下列表述是否正确：按照政府引导、企业为主、培训院校（包括技工院校、职业院校、财政部和企业培训中心等，下同）参加的原则，通过企校双制、工学一体等方式，组织开展高质量学徒培训，支持企业职工提高岗位技能。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「按照政府引导、企业为主、培训院校（包括技工院校、职业院校、职业培训机构和企业培训中心等，下同）参加的原则，通过企校双制、工学一体等方式，组织开展高质量学徒培训，支持企业职工提高岗位技能。」。本题把原文中的 \"职业培训机构\" 替换成了 \"财政部\"，与原文不符，故判\"错误\"；\"财政部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业培训机构。",
+  "knowledgePoints": [
+   "职业培训机构",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
+  "publishDate": "2022-12-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "policyId": "P-14",
+  "catalogId": "P-14",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-14-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文，「中小微企业、新兴行业企业可探索由所属行会商会牵头组织，建立跨企业培训中心或采取企业联合组班方式开展学徒培训。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「中小微企业、新兴行业企业可探索由所属行会商会牵头组织，建立跨企业培训中心或采取企业联合组班方式开展学徒培训。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中小微企业。",
+  "knowledgePoints": [
+   "中小微企业",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
+  "publishDate": "2022-12-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "policyId": "P-14",
+  "catalogId": "P-14",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
   "id": "P-14-Q0012",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -516,5 +477,44 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-14-Q0005",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》，支持引导有技能人才培养能力的企业特别是________，建有高技能人才培训基地、技能大师工作室、技能根基工程培训基地、公共实训基地的企业和培训院校率先带头开展企业新型学徒制培训。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "产教融合型企业"
+  ],
+  "explanation": "填空题依据《关于印发加强和改进新时代中国特色企业新型学徒制工作方案》原文：「支持引导有技能人才培养能力的企业特别是产教融合型企业，建有高技能人才培训基地、技能大师工作室、技能根基工程培训基地、公共实训基地的企业和培训院校率先带头开展企业新型学徒制培训。」。横线处应填写 \"产教融合型企业\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障部、财政部，分别见于其他条款。",
+  "knowledgePoints": [
+   "产教融合型企业",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "sourceUrl": "https://chinajob.mohrss.gov.cn/h5/c/2023-01-30/367124.shtml",
+  "publishDate": "2022-12-26",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "policyId": "P-14",
+  "catalogId": "P-14",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案",
+  "sourceArticle": "关于印发加强和改进新时代中国特色企业新型学徒制工作方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

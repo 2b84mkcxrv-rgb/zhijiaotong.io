@@ -106,6 +106,21 @@ for (const s of manifest.sources || []) {
       }
     }
   });
+  // 同一题库内题目必须按「全部单选 → 全部多选 → 全部判断」分组排列
+  if (s.kind === 'questions') {
+    const order = { single: 0, multiple: 1, judge: 2, blank: 3 };
+    let lastOrder = -1;
+    let lastType = '';
+    for (const r of rows) {
+      const cur = order[r.type] ?? 9;
+      if (cur < lastOrder) {
+        errors.push(`${s.path} 题目顺序未按单选/多选/判断分组: ${r.id}(${r.type}) 排在 ${lastType} 之后`);
+        break;
+      }
+      lastOrder = cur;
+      lastType = r.type;
+    }
+  }
 }
 
 // 政策关联题目二次校验（题目可能分布在多个文件，故统一在末尾检查）

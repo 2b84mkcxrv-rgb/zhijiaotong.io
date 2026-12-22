@@ -210,6 +210,344 @@
   "star": 4
  },
  {
+  "id": "PSYC-000008",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "奥苏贝尔提出\"先行组织者\"，其作用是：",
+  "options": {
+   "A": "在学习新材料前呈现引导性材料，帮助建立新旧知识联系",
+   "B": "替代学生独立思考",
+   "C": "增加考试难度",
+   "D": "仅用于课堂纪律管理"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "先行组织者是先于学习任务呈现的、抽象概括水平更高的引导性材料，促进有意义接受学习。",
+  "knowledgePoints": [
+   "奥苏贝尔",
+   "先行组织者"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000014",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "自我效能感概念由谁提出，其最主要的来源是：",
+  "options": {
+   "A": "班杜拉；个体自身行为的成败经验",
+   "B": "马斯洛；他人的言语劝说",
+   "C": "韦纳；任务难度",
+   "D": "斯金纳；强化次数"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "班杜拉提出自我效能感，影响因素中\"个人自身行为的成败经验\"影响最大。",
+  "knowledgePoints": [
+   "自我效能感",
+   "学习动机"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000016",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "贾德通过\"水下击靶\"实验提出的迁移理论是：",
+  "options": {
+   "A": "经验类化说（概括化理论）",
+   "B": "形式训练说",
+   "C": "共同要素说",
+   "D": "认知结构迁移理论"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "贾德认为迁移的关键在于对原理、规则的概括；桑代克提出共同要素说，奥苏贝尔提出认知结构迁移理论。",
+  "knowledgePoints": [
+   "贾德",
+   "迁移理论"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000017",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "艾宾浩斯遗忘曲线揭示的遗忘规律是：",
+  "options": {
+   "A": "先快后慢",
+   "B": "先慢后快",
+   "C": "匀速遗忘",
+   "D": "永不遗忘"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "艾宾浩斯以无意义音节为材料发现遗忘在学习之后立即开始，且最初进展快、以后逐渐缓慢，故应及时复习。",
+  "knowledgePoints": [
+   "艾宾浩斯",
+   "遗忘规律"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000026",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "经典性条件反射（经典条件作用）的提出者是（ ）。",
+  "options": {
+   "A": "巴甫洛夫",
+   "B": "斯金纳",
+   "C": "桑代克",
+   "D": "苛勒"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "巴甫洛夫通过狗的唾液分泌实验提出经典性条件反射，强调中性刺激与无条件刺激的多次结合形成条件刺激；斯金纳提出操作性条件反射；桑代克以迷箱实验提出联结—试误说；苛勒以黑猩猩叠箱实验提出完形—顿悟说。",
+  "knowledgePoints": [
+   "经典性条件反射",
+   "巴甫洛夫"
+  ],
+  "difficulty": "easy",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000027",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "操作性条件反射（操作条件作用）的提出者是（ ）。",
+  "options": {
+   "A": "斯金纳",
+   "B": "巴甫洛夫",
+   "C": "桑代克",
+   "D": "布鲁纳"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "斯金纳通过斯金纳箱实验提出操作性条件反射，认为行为的结果（强化或惩罚）决定该行为再次发生的概率，并提出正强化、负强化、消退、惩罚等概念；巴甫洛夫研究经典性条件反射，桑代克提出试误说，布鲁纳主张认知—发现学习。",
+  "knowledgePoints": [
+   "操作性条件反射",
+   "斯金纳"
+  ],
+  "difficulty": "easy",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "PSYC-000028",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "奥苏贝尔从哪两个维度对学习进行了分类？",
+  "options": {
+   "A": "学习进行的方式（接受学习与发现学习）和学习材料与认知结构的关系（有意义学习与机械学习）",
+   "B": "认知领域、情感领域和动作技能领域",
+   "C": "正迁移、负迁移和零迁移",
+   "D": "陈述性知识、程序性知识和策略性知识"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "奥苏贝尔按学习进行的方式把学习分为接受学习与发现学习，按学习材料与学习者认知结构的关系分为有意义学习与机械学习，两个维度交叉组合出多种学习类型，并据此主张有意义的接受学习是学校学习的主要形式。",
+  "knowledgePoints": [
+   "奥苏贝尔",
+   "学习分类",
+   "有意义学习"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "PSYC-000032",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "single",
+  "question": "学生按时完成实训任务后，教师当场给予表扬并奖励积分。依据斯金纳的操作性条件作用理论，这属于（ ）。",
+  "options": {
+   "A": "正强化",
+   "B": "负强化",
+   "C": "惩罚",
+   "D": "消退"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "正强化指在行为发生后给予愉快刺激（如表扬、积分、奖品），从而提高该行为发生的频率；负强化是撤销厌恶刺激以提高行为频率；惩罚是给予厌恶刺激或撤销愉快刺激以降低行为频率；消退是不再给以强化使行为逐渐减弱。表扬并奖励积分属于典型的正强化。",
+  "knowledgePoints": [
+   "正强化",
+   "操作性条件作用",
+   "斯金纳"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
   "id": "PSYC-000006",
   "category": "教育学理论",
   "subject": "教育心理学",
@@ -274,48 +612,6 @@
   "knowledgePoints": [
    "布鲁纳",
    "认知主义"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000008",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "奥苏贝尔提出\"先行组织者\"，其作用是：",
-  "options": {
-   "A": "在学习新材料前呈现引导性材料，帮助建立新旧知识联系",
-   "B": "替代学生独立思考",
-   "C": "增加考试难度",
-   "D": "仅用于课堂纪律管理"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "先行组织者是先于学习任务呈现的、抽象概括水平更高的引导性材料，促进有意义接受学习。",
-  "knowledgePoints": [
-   "奥苏贝尔",
-   "先行组织者"
   ],
   "difficulty": "medium",
   "importance": "high",
@@ -560,48 +856,6 @@
   "star": 4
  },
  {
-  "id": "PSYC-000014",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "自我效能感概念由谁提出，其最主要的来源是：",
-  "options": {
-   "A": "班杜拉；个体自身行为的成败经验",
-   "B": "马斯洛；他人的言语劝说",
-   "C": "韦纳；任务难度",
-   "D": "斯金纳；强化次数"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "班杜拉提出自我效能感，影响因素中\"个人自身行为的成败经验\"影响最大。",
-  "knowledgePoints": [
-   "自我效能感",
-   "学习动机"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "PSYC-000015",
   "category": "教育学理论",
   "subject": "教育心理学",
@@ -622,90 +876,6 @@
   "knowledgePoints": [
    "学习迁移",
    "分类"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000016",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "贾德通过\"水下击靶\"实验提出的迁移理论是：",
-  "options": {
-   "A": "经验类化说（概括化理论）",
-   "B": "形式训练说",
-   "C": "共同要素说",
-   "D": "认知结构迁移理论"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "贾德认为迁移的关键在于对原理、规则的概括；桑代克提出共同要素说，奥苏贝尔提出认知结构迁移理论。",
-  "knowledgePoints": [
-   "贾德",
-   "迁移理论"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000017",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "艾宾浩斯遗忘曲线揭示的遗忘规律是：",
-  "options": {
-   "A": "先快后慢",
-   "B": "先慢后快",
-   "C": "匀速遗忘",
-   "D": "永不遗忘"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "艾宾浩斯以无意义音节为材料发现遗忘在学习之后立即开始，且最初进展快、以后逐渐缓慢，故应及时复习。",
-  "knowledgePoints": [
-   "艾宾浩斯",
-   "遗忘规律"
   ],
   "difficulty": "medium",
   "importance": "high",
@@ -1040,173 +1210,6 @@
   "star": 4
  },
  {
-  "id": "PSYC-000025",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "judge",
-  "question": "判断：程序性知识主要回答\"是什么\"的问题，陈述性知识主要回答\"怎么做\"的问题。",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "恰好相反：陈述性知识回答\"是什么、为什么\"，程序性知识回答\"怎么做\"（含智慧技能与动作技能）。",
-  "knowledgePoints": [
-   "知识分类",
-   "知识学习"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000026",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "经典性条件反射（经典条件作用）的提出者是（ ）。",
-  "options": {
-   "A": "巴甫洛夫",
-   "B": "斯金纳",
-   "C": "桑代克",
-   "D": "苛勒"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "巴甫洛夫通过狗的唾液分泌实验提出经典性条件反射，强调中性刺激与无条件刺激的多次结合形成条件刺激；斯金纳提出操作性条件反射；桑代克以迷箱实验提出联结—试误说；苛勒以黑猩猩叠箱实验提出完形—顿悟说。",
-  "knowledgePoints": [
-   "经典性条件反射",
-   "巴甫洛夫"
-  ],
-  "difficulty": "easy",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000027",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "操作性条件反射（操作条件作用）的提出者是（ ）。",
-  "options": {
-   "A": "斯金纳",
-   "B": "巴甫洛夫",
-   "C": "桑代克",
-   "D": "布鲁纳"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "斯金纳通过斯金纳箱实验提出操作性条件反射，认为行为的结果（强化或惩罚）决定该行为再次发生的概率，并提出正强化、负强化、消退、惩罚等概念；巴甫洛夫研究经典性条件反射，桑代克提出试误说，布鲁纳主张认知—发现学习。",
-  "knowledgePoints": [
-   "操作性条件反射",
-   "斯金纳"
-  ],
-  "difficulty": "easy",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "PSYC-000028",
-  "category": "教育学理论",
-  "subject": "教育心理学",
-  "type": "single",
-  "question": "奥苏贝尔从哪两个维度对学习进行了分类？",
-  "options": {
-   "A": "学习进行的方式（接受学习与发现学习）和学习材料与认知结构的关系（有意义学习与机械学习）",
-   "B": "认知领域、情感领域和动作技能领域",
-   "C": "正迁移、负迁移和零迁移",
-   "D": "陈述性知识、程序性知识和策略性知识"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "奥苏贝尔按学习进行的方式把学习分为接受学习与发现学习，按学习材料与学习者认知结构的关系分为有意义学习与机械学习，两个维度交叉组合出多种学习类型，并据此主张有意义的接受学习是学校学习的主要形式。",
-  "knowledgePoints": [
-   "奥苏贝尔",
-   "学习分类",
-   "有意义学习"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "教育心理学（通行教材知识）",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2026-12-22",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "教育基本理论",
-  "sourceDocument": "教育心理学（通行教材知识）",
-  "sourceArticle": "教育心理学（通行教材知识）",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "PSYC-000029",
   "category": "教育学理论",
   "subject": "教育心理学",
@@ -1342,5 +1345,45 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "PSYC-000025",
+  "category": "教育学理论",
+  "subject": "教育心理学",
+  "type": "judge",
+  "question": "判断：程序性知识主要回答\"是什么\"的问题，陈述性知识主要回答\"怎么做\"的问题。",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "恰好相反：陈述性知识回答\"是什么、为什么\"，程序性知识回答\"怎么做\"（含智慧技能与动作技能）。",
+  "knowledgePoints": [
+   "知识分类",
+   "知识学习"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "教育心理学（通行教材知识）",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2026-12-22",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "教育基本理论",
+  "sourceDocument": "教育心理学（通行教材知识）",
+  "sourceArticle": "教育心理学（通行教材知识）",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

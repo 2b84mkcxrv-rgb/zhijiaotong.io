@@ -44,48 +44,6 @@
   "star": 5
  },
  {
-  "id": "P-32-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《2025年世界职业院校技能大赛实施方案》，下列表述是否正确：主题内涵突出“精湛技能、青春风采、美好生活”三大元素，展示扩大我国职业教育国际影响力师生朝气蓬勃、精益求精、勇于创新的精神风貌，传达友谊、合作、共赢的世界强音，体现“促进学生成长成才、引领职业教育发展、助力国际交流合作”的大赛定位。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《2025年世界职业院校技能大赛实施方案》原文：「主题内涵突出“精湛技能、青春风采、美好生活”三大元素，展示职业学校师生朝气蓬勃、精益求精、勇于创新的精神风貌，传达友谊、合作、共赢的世界强音，体现“促进学生成长成才、引领职业教育发展、助力国际交流合作”的大赛定位。」。本题把原文中的 \"职业学校\" 替换成了 \"扩大我国职业教育国际影响力\"，与原文不符，故判\"错误\"；\"扩大我国职业教育国际影响力\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "2025年世界职业院校技能大赛实施方案｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
-  "publishDate": "2025-06-09",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025年世界职业院校技能大赛实施方案",
-  "policyId": "P-32",
-  "catalogId": "P-32",
-  "attributionConfirmed": true,
-  "subCategory": "世界职业院校技能大赛",
-  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
-  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-32-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -128,53 +86,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-32-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《2025年世界职业院校技能大赛实施方案》原文「适应塑造多元办学、产教融合新形态，坚持产业行业需求引领，紧密对接国家战略、重点行业和产业转型升级需要设置赛道，充分发挥大赛对职业学校专业建设和教学改革的牵引作用…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "助力经济社会高质量",
-   "B": "秘书处设在教育部职业教育",
-   "C": "制定应急预案",
-   "D": "产业需求的适配度",
-   "E": "增强职业教育服务区域产业"
-  },
-  "answer": [
-   "A",
-   "D",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《2025年世界职业院校技能大赛实施方案》原文：「适应塑造多元办学、产教融合新形态，坚持产业行业需求引领，紧密对接国家战略、重点行业和产业转型升级需要设置赛道，充分发挥大赛对职业学校专业建设和教学改革的牵引作用，提升人才培养与产业需求的适配度，增强职业教育服务区域产业发展、助力经济社会高质量发展的能力。」，原文中出现且属于该条款的表述包括 产业需求的适配度、增强职业教育服务区域产业、助力经济社会高质量。\"制定应急预案\" 出自本文件其他条款；\"秘书处设在教育部职业教育\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "职业学校",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "2025年世界职业院校技能大赛实施方案｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
-  "publishDate": "2025-06-09",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025年世界职业院校技能大赛实施方案",
-  "policyId": "P-32",
-  "catalogId": "P-32",
-  "attributionConfirmed": true,
-  "subCategory": "世界职业院校技能大赛",
-  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
-  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-32-Q0005",
@@ -263,48 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-32-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《2025年世界职业院校技能大赛实施方案》原文，「参照国民经济行业分类和职业教育专业设置，充分考虑国家产业发展方向、重点行业、民生福祉密切相关产业和生产实践需要，共设置42个赛道，具体见《2025年世界职业院校技能大赛赛道简介》（附件1）。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《2025年世界职业院校技能大赛实施方案》原文：「参照国民经济行业分类和职业教育专业设置，充分考虑国家产业发展方向、重点行业、民生福祉密切相关产业和生产实践需要，共设置42个赛道，具体见《2025年世界职业院校技能大赛赛道简介》（附件1）。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2025年。",
-  "knowledgePoints": [
-   "2025年",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "2025年世界职业院校技能大赛实施方案｜原文",
-  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
-  "publishDate": "2025-06-09",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2025,
-  "policyName": "2025年世界职业院校技能大赛实施方案",
-  "policyId": "P-32",
-  "catalogId": "P-32",
-  "attributionConfirmed": true,
-  "subCategory": "世界职业院校技能大赛",
-  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
-  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-32-Q0008",
@@ -481,6 +350,137 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-32-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《2025年世界职业院校技能大赛实施方案》原文「适应塑造多元办学、产教融合新形态，坚持产业行业需求引领，紧密对接国家战略、重点行业和产业转型升级需要设置赛道，充分发挥大赛对职业学校专业建设和教学改革的牵引作用…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "助力经济社会高质量",
+   "B": "秘书处设在教育部职业教育",
+   "C": "制定应急预案",
+   "D": "产业需求的适配度",
+   "E": "增强职业教育服务区域产业"
+  },
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《2025年世界职业院校技能大赛实施方案》原文：「适应塑造多元办学、产教融合新形态，坚持产业行业需求引领，紧密对接国家战略、重点行业和产业转型升级需要设置赛道，充分发挥大赛对职业学校专业建设和教学改革的牵引作用，提升人才培养与产业需求的适配度，增强职业教育服务区域产业发展、助力经济社会高质量发展的能力。」，原文中出现且属于该条款的表述包括 产业需求的适配度、增强职业教育服务区域产业、助力经济社会高质量。\"制定应急预案\" 出自本文件其他条款；\"秘书处设在教育部职业教育\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "职业学校",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "2025年世界职业院校技能大赛实施方案｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
+  "publishDate": "2025-06-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025年世界职业院校技能大赛实施方案",
+  "policyId": "P-32",
+  "catalogId": "P-32",
+  "attributionConfirmed": true,
+  "subCategory": "世界职业院校技能大赛",
+  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
+  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-32-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《2025年世界职业院校技能大赛实施方案》，下列表述是否正确：主题内涵突出“精湛技能、青春风采、美好生活”三大元素，展示扩大我国职业教育国际影响力师生朝气蓬勃、精益求精、勇于创新的精神风貌，传达友谊、合作、共赢的世界强音，体现“促进学生成长成才、引领职业教育发展、助力国际交流合作”的大赛定位。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《2025年世界职业院校技能大赛实施方案》原文：「主题内涵突出“精湛技能、青春风采、美好生活”三大元素，展示职业学校师生朝气蓬勃、精益求精、勇于创新的精神风貌，传达友谊、合作、共赢的世界强音，体现“促进学生成长成才、引领职业教育发展、助力国际交流合作”的大赛定位。」。本题把原文中的 \"职业学校\" 替换成了 \"扩大我国职业教育国际影响力\"，与原文不符，故判\"错误\"；\"扩大我国职业教育国际影响力\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "2025年世界职业院校技能大赛实施方案｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
+  "publishDate": "2025-06-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025年世界职业院校技能大赛实施方案",
+  "policyId": "P-32",
+  "catalogId": "P-32",
+  "attributionConfirmed": true,
+  "subCategory": "世界职业院校技能大赛",
+  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
+  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-32-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《2025年世界职业院校技能大赛实施方案》原文，「参照国民经济行业分类和职业教育专业设置，充分考虑国家产业发展方向、重点行业、民生福祉密切相关产业和生产实践需要，共设置42个赛道，具体见《2025年世界职业院校技能大赛赛道简介》（附件1）。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《2025年世界职业院校技能大赛实施方案》原文：「参照国民经济行业分类和职业教育专业设置，充分考虑国家产业发展方向、重点行业、民生福祉密切相关产业和生产实践需要，共设置42个赛道，具体见《2025年世界职业院校技能大赛赛道简介》（附件1）。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2025年。",
+  "knowledgePoints": [
+   "2025年",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "2025年世界职业院校技能大赛实施方案｜原文",
+  "sourceUrl": "https://www.moe.gov.cn/srcsite/A07/s7055/202506/t20250617_1194543.html",
+  "publishDate": "2025-06-09",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2025,
+  "policyName": "2025年世界职业院校技能大赛实施方案",
+  "policyId": "P-32",
+  "catalogId": "P-32",
+  "attributionConfirmed": true,
+  "subCategory": "世界职业院校技能大赛",
+  "sourceDocument": "2025年世界职业院校技能大赛实施方案",
+  "sourceArticle": "2025年世界职业院校技能大赛实施方案｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  },
  {
   "id": "P-32-Q0012",

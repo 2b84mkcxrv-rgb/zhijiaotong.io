@@ -42,6 +42,48 @@
   "star": 5
  },
  {
+  "id": "ENEW-000006",
+  "category": "教育相关时政",
+  "subject": "教育时政",
+  "type": "single",
+  "question": "据《中国教育报》报道，现代制造业、战略性新兴产业和现代服务业新增一线从业人员中，来自职业院校的比例：",
+  "options": {
+   "A": "70%以上",
+   "B": "约30%",
+   "C": "不足10%",
+   "D": "100%"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "报道指出上述领域70%以上的新增一线从业人员来自职业院校，职业院校成为培养大国工匠、能工巧匠、高技能人才的主阵地。",
+  "knowledgePoints": [
+   "职教贡献",
+   "教育时政"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceUrl": "https://www.moe.gov.cn/",
+  "publishDate": "2024-11-21",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-22",
+  "policyId": "",
+  "catalogId": "",
+  "attributionConfirmed": false,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "《中国教育报》近年职业教育改革发展成就综述",
+  "sourceArticle": "《中国教育报》近年职业教育改革发展成就综述",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
   "id": "ENEW-000002",
   "category": "教育相关时政",
   "subject": "教育时政",
@@ -194,48 +236,6 @@
   "explanation": "《中国教育报》综述指出我国建成世界规模最大的职业教育体系，形成中职、高职专科、职业本科完整学校职业教育层次。",
   "knowledgePoints": [
    "职教体系规模",
-   "教育时政"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "《中国教育报》近年职业教育改革发展成就综述",
-  "sourceUrl": "https://www.moe.gov.cn/",
-  "publishDate": "2024-11-21",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-22",
-  "policyId": "",
-  "catalogId": "",
-  "attributionConfirmed": false,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "《中国教育报》近年职业教育改革发展成就综述",
-  "sourceArticle": "《中国教育报》近年职业教育改革发展成就综述",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "ENEW-000006",
-  "category": "教育相关时政",
-  "subject": "教育时政",
-  "type": "single",
-  "question": "据《中国教育报》报道，现代制造业、战略性新兴产业和现代服务业新增一线从业人员中，来自职业院校的比例：",
-  "options": {
-   "A": "70%以上",
-   "B": "约30%",
-   "C": "不足10%",
-   "D": "100%"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "报道指出上述领域70%以上的新增一线从业人员来自职业院校，职业院校成为培养大国工匠、能工巧匠、高技能人才的主阵地。",
-  "knowledgePoints": [
-   "职教贡献",
    "教育时政"
   ],
   "difficulty": "medium",

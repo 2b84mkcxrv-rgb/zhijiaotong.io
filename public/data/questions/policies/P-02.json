@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-02-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：为贯彻落实党中央、职业学校决策部署，加强新时代高技能人才队伍建设，现提出如下意见。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》原文：「为贯彻落实党中央、国务院决策部署，加强新时代高技能人才队伍建设，现提出如下意见。」。本题把原文中的 \"国务院\" 替换成了 \"职业学校\"，与原文不符，故判\"错误\"；\"职业学校\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 国务院。",
-  "knowledgePoints": [
-   "国务院",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-02-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -174,45 +132,6 @@
   "star": 4
  },
  {
-  "id": "P-02-Q0005",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，构建以行业企业为主体、________（含技工院校，下同）为基础、政府推动与社会支持相结合的高技能人才培养体系。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "职业学校"
-  ],
-  "explanation": "填空题依据《关于加强新时代高技能人才队伍建设的意见》二：「构建以行业企业为主体、职业学校（含技工院校，下同）为基础、政府推动与社会支持相结合的高技能人才培养体系。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 产教融合型企业、行业组织，分别见于其他条款。",
-  "knowledgePoints": [
-   "职业学校",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-02-Q0006",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -255,48 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-02-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于加强新时代高技能人才队伍建设的意见》二，「鼓励各类企业结合实际把高技能人才培养纳入企业发展总体规划和年度计划，依托企业培训中心、产教融合实训基地、高技能人才培训基地、公共实训基地、技能大师工作室、劳模和工匠人才创新工作室、网络学习平台等，大力培养高技能人才。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「鼓励各类企业结合实际把高技能人才培养纳入企业发展总体规划和年度计划，依托企业培训中心、产教融合实训基地、高技能人才培训基地、公共实训基地、技能大师工作室、劳模和工匠人才创新工作室、网络学习平台等，大力培养高技能人才。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 依托企业培训中心。",
-  "knowledgePoints": [
-   "依托企业培训中心",
-   "二"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-02-Q0008",
@@ -475,48 +352,6 @@
   "star": 4
  },
  {
-  "id": "P-02-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：完善项目制培养模式，针对不同类别不同群体高技能人才实施差异化培养项目。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「完善项目制培养模式，针对不同类别不同群体高技能人才实施差异化培养项目。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 完善项目制培养模式。",
-  "knowledgePoints": [
-   "完善项目制培养模式",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-02-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -666,48 +501,6 @@
   "explanation": "本题考查《关于加强新时代高技能人才队伍建设的意见》二中的固定表述。原文表述为：「支持制造业企业围绕转型升级和产业基础再造工程项目，实施制造业技能根基工程。」因此空缺处应为 \"产业基础再造工程项目\"。\"建立健全技能人才职业技能等级制度\" 见本文件其他条款；\"完善项目制培养模式\" 见本文件其他条款；\"保障评价认定结果的科学性\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "产业基础再造工程项目",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-02-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于加强新时代高技能人才队伍建设的意见》二，「围绕建设网络强国、数字中国，实施提升全民数字素养与技能行动，师资建设，打造一批数字素养与技能提升培训基地，举办全民数字素养与技能提升活动，实施数字教育培训资源开放共享行动。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「围绕建设网络强国、数字中国，实施提升全民数字素养与技能行动，建立一批数字技能人才培养试验区，打造一批数字素养与技能提升培训基地，举办全民数字素养与技能提升活动，实施数字教育培训资源开放共享行动。」。本题把原文中的 \"建立一批数字技能人才培养试验区\" 替换成了 \"师资建设\"，与原文不符，故判\"错误\"；\"师资建设\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 建立一批数字技能人才培养试验区。",
-  "knowledgePoints": [
-   "建立一批数字技能人才培养试验区",
    "二"
   ],
   "difficulty": "easy",
@@ -911,48 +704,6 @@
   "star": 3
  },
  {
-  "id": "P-02-Q0022",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：公办职业学校所取得的收入可按一定比例作为绩效工资来源，用于支付本校教师和其他培训教师的劳动报酬。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「公办职业学校所取得的收入可按一定比例作为绩效工资来源，用于支付本校教师和其他培训教师的劳动报酬。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
-   "二"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
-  "publishDate": "2022-10-07",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2022,
-  "policyName": "关于加强新时代高技能人才队伍建设的意见",
-  "policyId": "P-02",
-  "catalogId": "P-02",
-  "attributionConfirmed": true,
-  "subCategory": "技能人才培养",
-  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
-  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-02-Q0023",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1042,6 +793,255 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-02-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：为贯彻落实党中央、职业学校决策部署，加强新时代高技能人才队伍建设，现提出如下意见。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》原文：「为贯彻落实党中央、国务院决策部署，加强新时代高技能人才队伍建设，现提出如下意见。」。本题把原文中的 \"国务院\" 替换成了 \"职业学校\"，与原文不符，故判\"错误\"；\"职业学校\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 国务院。",
+  "knowledgePoints": [
+   "国务院",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-02-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于加强新时代高技能人才队伍建设的意见》二，「鼓励各类企业结合实际把高技能人才培养纳入企业发展总体规划和年度计划，依托企业培训中心、产教融合实训基地、高技能人才培训基地、公共实训基地、技能大师工作室、劳模和工匠人才创新工作室、网络学习平台等，大力培养高技能人才。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「鼓励各类企业结合实际把高技能人才培养纳入企业发展总体规划和年度计划，依托企业培训中心、产教融合实训基地、高技能人才培训基地、公共实训基地、技能大师工作室、劳模和工匠人才创新工作室、网络学习平台等，大力培养高技能人才。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 依托企业培训中心。",
+  "knowledgePoints": [
+   "依托企业培训中心",
+   "二"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-02-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：完善项目制培养模式，针对不同类别不同群体高技能人才实施差异化培养项目。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「完善项目制培养模式，针对不同类别不同群体高技能人才实施差异化培养项目。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 完善项目制培养模式。",
+  "knowledgePoints": [
+   "完善项目制培养模式",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-02-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于加强新时代高技能人才队伍建设的意见》二，「围绕建设网络强国、数字中国，实施提升全民数字素养与技能行动，师资建设，打造一批数字素养与技能提升培训基地，举办全民数字素养与技能提升活动，实施数字教育培训资源开放共享行动。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「围绕建设网络强国、数字中国，实施提升全民数字素养与技能行动，建立一批数字技能人才培养试验区，打造一批数字素养与技能提升培训基地，举办全民数字素养与技能提升活动，实施数字教育培训资源开放共享行动。」。本题把原文中的 \"建立一批数字技能人才培养试验区\" 替换成了 \"师资建设\"，与原文不符，故判\"错误\"；\"师资建设\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 建立一批数字技能人才培养试验区。",
+  "knowledgePoints": [
+   "建立一批数字技能人才培养试验区",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-02-Q0022",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，下列表述是否正确：公办职业学校所取得的收入可按一定比例作为绩效工资来源，用于支付本校教师和其他培训教师的劳动报酬。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于加强新时代高技能人才队伍建设的意见》二：「公办职业学校所取得的收入可按一定比例作为绩效工资来源，用于支付本校教师和其他培训教师的劳动报酬。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-02-Q0005",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《关于加强新时代高技能人才队伍建设的意见》，构建以行业企业为主体、________（含技工院校，下同）为基础、政府推动与社会支持相结合的高技能人才培养体系。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "职业学校"
+  ],
+  "explanation": "填空题依据《关于加强新时代高技能人才队伍建设的意见》二：「构建以行业企业为主体、职业学校（含技工院校，下同）为基础、政府推动与社会支持相结合的高技能人才培养体系。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 产教融合型企业、行业组织，分别见于其他条款。",
+  "knowledgePoints": [
+   "职业学校",
+   "二"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "sourceUrl": "https://www.gov.cn/zhengce/2022-10/07/content_5716030.htm",
+  "publishDate": "2022-10-07",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2022,
+  "policyName": "关于加强新时代高技能人才队伍建设的意见",
+  "policyId": "P-02",
+  "catalogId": "P-02",
+  "attributionConfirmed": true,
+  "subCategory": "技能人才培养",
+  "sourceDocument": "关于加强新时代高技能人才队伍建设的意见",
+  "sourceArticle": "关于加强新时代高技能人才队伍建设的意见｜二",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  }
 ]

@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-05-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《大国工匠人才培育工程实施办法（试行）》，下列表述是否正确：深入贯彻落实制造强国战略、人才强国战略、创新驱动发展战略，有重点地遴选培育一批工匠人才、推动高质量发展，为支撑中国制造、中国创造培养造就一大批大国工匠、高技能人才。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》原文：「深入贯彻落实制造强国战略、人才强国战略、创新驱动发展战略，围绕推进中国式现代化、推动高质量发展，为支撑中国制造、中国创造培养造就一大批大国工匠、高技能人才。」。本题把原文中的 \"围绕推进中国式现代化\" 替换成了 \"有重点地遴选培育一批工匠人才\"，与原文不符，故判\"错误\"；\"有重点地遴选培育一批工匠人才\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 围绕推进中国式现代化。",
-  "knowledgePoints": [
-   "围绕推进中国式现代化",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "大国工匠人才培育工程实施办法（试行）｜原文",
-  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
-  "publishDate": "2024-01-03",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "大国工匠人才培育工程实施办法（试行）",
-  "policyId": "P-05",
-  "catalogId": "P-05",
-  "attributionConfirmed": true,
-  "subCategory": "大国工匠",
-  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
-  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-05-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -235,48 +193,6 @@
   "explanation": "本题考查《大国工匠人才培育工程实施办法（试行）》第二章中的固定表述。原文表述为：「1.技能精湛：在本岗位核心业务上达到行业领先水平，获得高级技师以上技能等级，或在本行业全国性职业技能比赛中获得名次。」因此空缺处应为 \"获得高级技师以上技能等级\"。\"时间进度\" 见本文件其他条款；\"组织专家组成专家评审委员会\" 见本文件其他条款；\"生产优化等方案\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "获得高级技师以上技能等级",
-   "第二章"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "大国工匠人才培育工程实施办法（试行）｜第二章",
-  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
-  "publishDate": "2024-01-03",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "大国工匠人才培育工程实施办法（试行）",
-  "policyId": "P-05",
-  "catalogId": "P-05",
-  "attributionConfirmed": true,
-  "subCategory": "大国工匠",
-  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
-  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-05-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《大国工匠人才培育工程实施办法（试行）》第二章，「3.持续学习：具有终身学习的意识和持续提升的韧劲，掌握本职工作之外的知识技能，或有相关学习经历。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》第二章：「3.持续学习：具有终身学习的意识和持续提升的韧劲，掌握本职工作之外的知识技能，或有相关学习经历。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 掌握本职工作之外的知识技能。",
-  "knowledgePoints": [
-   "掌握本职工作之外的知识技能",
    "第二章"
   ],
   "difficulty": "easy",
@@ -480,48 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-05-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《大国工匠人才培育工程实施办法（试行）》，下列表述是否正确：由推荐单位组织各企事业单位申报，申报人选应得到3位非本单位同行高级专家推荐，并围绕上述“工匠五力”，提供体现本人突出能力的支撑材料。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》第三章：「由推荐单位组织各企事业单位申报，申报人选应得到3位非本单位同行高级专家推荐，并围绕上述“工匠五力”，提供体现本人突出能力的支撑材料。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 事业单位。",
-  "knowledgePoints": [
-   "事业单位",
-   "第三章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "大国工匠人才培育工程实施办法（试行）｜第三章",
-  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
-  "publishDate": "2024-01-03",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "大国工匠人才培育工程实施办法（试行）",
-  "policyId": "P-05",
-  "catalogId": "P-05",
-  "attributionConfirmed": true,
-  "subCategory": "大国工匠",
-  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
-  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜第三章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-05-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -612,5 +486,131 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-05-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《大国工匠人才培育工程实施办法（试行）》，下列表述是否正确：深入贯彻落实制造强国战略、人才强国战略、创新驱动发展战略，有重点地遴选培育一批工匠人才、推动高质量发展，为支撑中国制造、中国创造培养造就一大批大国工匠、高技能人才。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》原文：「深入贯彻落实制造强国战略、人才强国战略、创新驱动发展战略，围绕推进中国式现代化、推动高质量发展，为支撑中国制造、中国创造培养造就一大批大国工匠、高技能人才。」。本题把原文中的 \"围绕推进中国式现代化\" 替换成了 \"有重点地遴选培育一批工匠人才\"，与原文不符，故判\"错误\"；\"有重点地遴选培育一批工匠人才\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 围绕推进中国式现代化。",
+  "knowledgePoints": [
+   "围绕推进中国式现代化",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "大国工匠人才培育工程实施办法（试行）｜原文",
+  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
+  "publishDate": "2024-01-03",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "大国工匠人才培育工程实施办法（试行）",
+  "policyId": "P-05",
+  "catalogId": "P-05",
+  "attributionConfirmed": true,
+  "subCategory": "大国工匠",
+  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
+  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-05-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《大国工匠人才培育工程实施办法（试行）》第二章，「3.持续学习：具有终身学习的意识和持续提升的韧劲，掌握本职工作之外的知识技能，或有相关学习经历。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》第二章：「3.持续学习：具有终身学习的意识和持续提升的韧劲，掌握本职工作之外的知识技能，或有相关学习经历。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 掌握本职工作之外的知识技能。",
+  "knowledgePoints": [
+   "掌握本职工作之外的知识技能",
+   "第二章"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "大国工匠人才培育工程实施办法（试行）｜第二章",
+  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
+  "publishDate": "2024-01-03",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "大国工匠人才培育工程实施办法（试行）",
+  "policyId": "P-05",
+  "catalogId": "P-05",
+  "attributionConfirmed": true,
+  "subCategory": "大国工匠",
+  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
+  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-05-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《大国工匠人才培育工程实施办法（试行）》，下列表述是否正确：由推荐单位组织各企事业单位申报，申报人选应得到3位非本单位同行高级专家推荐，并围绕上述“工匠五力”，提供体现本人突出能力的支撑材料。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《大国工匠人才培育工程实施办法（试行）》第三章：「由推荐单位组织各企事业单位申报，申报人选应得到3位非本单位同行高级专家推荐，并围绕上述“工匠五力”，提供体现本人突出能力的支撑材料。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 事业单位。",
+  "knowledgePoints": [
+   "事业单位",
+   "第三章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "大国工匠人才培育工程实施办法（试行）｜第三章",
+  "sourceUrl": "https://www.gzgh.org.cn/profile/upload/2025/12/12/02473bb9-f669-46b1-b500-2d08f8162660.pdf",
+  "publishDate": "2024-01-03",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "大国工匠人才培育工程实施办法（试行）",
+  "policyId": "P-05",
+  "catalogId": "P-05",
+  "attributionConfirmed": true,
+  "subCategory": "大国工匠",
+  "sourceDocument": "大国工匠人才培育工程实施办法（试行）",
+  "sourceArticle": "大国工匠人才培育工程实施办法（试行）｜第三章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

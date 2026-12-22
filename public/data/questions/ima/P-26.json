@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-26-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：一、总体要求坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届二中、三中全会精神，深入贯彻习近平总书记关于工人阶级和工会工作的重要论述，坚持和加强党的全面领导，坚持全心全意依靠工人阶级的根本方针，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持系统观念、问题导向、守正创新，加强在产业工人中发展党员，团结引导产业工人在中国式现代化建设中发挥主力军作用。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「一、总体要求坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届二中、三中全会精神，深入贯彻习近平总书记关于工人阶级和工会工作的重要论述，坚持和加强党的全面领导，坚持全心全意依靠工人阶级的根本方针，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持系统观念、问题导向、守正创新，深化产业工人队伍建设改革，团结引导产业工人在中国式现代化建设中发挥主力军作用。」。本题把原文中的 \"深化产业工人队伍建设改革\" 替换成了 \"加强在产业工人中发展党员\"，与原文不符，故判\"错误\"；\"加强在产业工人中发展党员\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 深化产业工人队伍建设改革。",
-  "knowledgePoints": [
-   "深化产业工人队伍建设改革",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-26-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -235,48 +193,6 @@
   "explanation": "本题考查《关于深化产业工人队伍建设改革的意见》原文中的固定表述。原文表述为：「加强在产业工人中发展党员，注重把生产经营骨干培养成党员。」因此空缺处应为 \"加强在产业工人中发展党员\"。\"实现培训信息与就业\" 见本文件其他条款；\"支持大国工匠、高技能人才兼任职业学校实习实训教师\" 见本文件其他条款；\"支持企业开展形式多样的劳动竞赛\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "加强在产业工人中发展党员",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-26-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「深入开展“劳模工匠进校园”行动，把劳模精神、劳动精神、工匠精神纳入大思政课工作体系，支持在大中小学设立劳模工匠兼职辅导员，在职业学校（含技工院校，下同）开设“劳模工匠大讲堂”，在高等学校设立劳模工匠兼职导师。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「深入开展“劳模工匠进校园”行动，把劳模精神、劳动精神、工匠精神纳入大思政课工作体系，支持在大中小学设立劳模工匠兼职辅导员，在职业学校（含技工院校，下同）开设“劳模工匠大讲堂”，在高等学校设立劳模工匠兼职导师。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
-  "knowledgePoints": [
-   "职业学校",
    "原文"
   ],
   "difficulty": "easy",
@@ -480,48 +396,6 @@
   "star": 3
  },
  {
-  "id": "P-26-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：建立健全各级协调劳动关系三方委员会，发挥国家协调劳动关系三方机制、地方政府和同级工会联席会议制度作用，把推进产业工人队伍建设改革列入重要议程。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「建立健全各级协调劳动关系三方委员会，发挥国家协调劳动关系三方机制、地方政府和同级工会联席会议制度作用，把推进产业工人队伍建设改革列入重要议程。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 地方政府。",
-  "knowledgePoints": [
-   "地方政府",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-26-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -564,53 +438,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-26-Q0014",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《关于深化产业工人队伍建设改革的意见》原文「坚持以教促产、以产助教、____、____，培育一批行业领先的____型企业，打造一批核心课程、优质教材、教师团队、实践项目。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "谐劳动关系高质量",
-   "B": "培育一批行业领先的产教融合型企业",
-   "C": "产学合作",
-   "D": "教学能力",
-   "E": "产教融合"
-  },
-  "answer": [
-   "B",
-   "C",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《关于深化产业工人队伍建设改革的意见》原文：「坚持以教促产、以产助教、产教融合、产学合作，培育一批行业领先的产教融合型企业，打造一批核心课程、优质教材、教师团队、实践项目。」，原文中出现且属于该条款的表述包括 产教融合、产学合作、培育一批行业领先的产教融合型企业。\"教学能力\" 出自本文件其他条款；\"谐劳动关系高质量\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "产教融合型企业",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-26-Q0015",
@@ -699,48 +526,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-26-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「职工监事制度，为发展新质生产力、推动高质量发展培养急需人才。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「健全产业工人终身职业技能培训制度，为发展新质生产力、推动高质量发展培养急需人才。」。本题把原文中的 \"健全产业工人终身职业技能培训制度\" 替换成了 \"职工监事制度\"，与原文不符，故判\"错误\"；\"职工监事制度\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 健全产业工人终身职业技能培训制度。",
-  "knowledgePoints": [
-   "健全产业工人终身职业技能培训制度",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-26-Q0018",
@@ -892,48 +677,6 @@
   "explanation": "本题考查《关于深化产业工人队伍建设改革的意见》原文中的固定表述。原文表述为：「企业按规定足额提取和使用职工教育经费，确保60%以上用于一线职工教育和培训。」因此空缺处应为 \"使用职工教育经费\"。\"健全各级协调劳动关系三方委员会\" 见本文件其他条款；\"鼓励产业工人立足工作岗位\" 见本文件其他条款；\"培育一批行业领先的产教融合型企业\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "使用职工教育经费",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-26-Q0022",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：实施产业工人继续教育项目，鼓励更多高等学校、开放大学开设劳模和工匠人才、高技能人才学历教育班、高级研修班，举办劳模工匠创新培训营，持续深化劳模工匠、高技能人才境外培训和国际交流活动。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「实施产业工人继续教育项目，鼓励更多高等学校、开放大学开设劳模和工匠人才、高技能人才学历教育班、高级研修班，举办劳模工匠创新培训营，持续深化劳模工匠、高技能人才境外培训和国际交流活动。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 鼓励更多高等学校。",
-  "knowledgePoints": [
-   "鼓励更多高等学校",
    "原文"
   ],
   "difficulty": "easy",
@@ -1137,48 +880,6 @@
   "star": 3
  },
  {
-  "id": "P-26-Q0027",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「建立职业资格、职业技能等级与相应职称、学历的双向比照认定制度，健全专业技术岗位、经营管理岗位、技能岗位互相贯通的长效机制。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「建立职业资格、职业技能等级与相应职称、学历的双向比照认定制度，健全专业技术岗位、经营管理岗位、技能岗位互相贯通的长效机制。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 健全专业技术岗位。",
-  "knowledgePoints": [
-   "健全专业技术岗位",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "关于深化产业工人队伍建设改革的意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
-  "publishDate": "2024-10-12",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2024,
-  "policyName": "关于深化产业工人队伍建设改革的意见",
-  "policyId": "P-26",
-  "catalogId": "P-26",
-  "attributionConfirmed": true,
-  "subCategory": "产业工人队伍建设",
-  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
-  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-26-Q0028",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1284,6 +985,305 @@
   "explanation": "本题考查《关于深化产业工人队伍建设改革的意见》原文中的固定表述。原文表述为：「多措并举推动企业建立健全基于岗位价值、能力素质、创新创造、业绩贡献的技能人才薪酬分配制度，以提高技能人才薪酬待遇为重点开展工资集体协商，探索对大国工匠、高技能人才实行年薪制、协议工资制和股权激励等。」因此空缺处应为 \"高技能人才实行年薪制\"。\"产学合作\" 见本文件其他条款；\"发展新时代“枫桥经验\" 见本文件其他条款；\"协议工资制\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "高技能人才实行年薪制",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-26-Q0014",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《关于深化产业工人队伍建设改革的意见》原文「坚持以教促产、以产助教、____、____，培育一批行业领先的____型企业，打造一批核心课程、优质教材、教师团队、实践项目。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "谐劳动关系高质量",
+   "B": "培育一批行业领先的产教融合型企业",
+   "C": "产学合作",
+   "D": "教学能力",
+   "E": "产教融合"
+  },
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《关于深化产业工人队伍建设改革的意见》原文：「坚持以教促产、以产助教、产教融合、产学合作，培育一批行业领先的产教融合型企业，打造一批核心课程、优质教材、教师团队、实践项目。」，原文中出现且属于该条款的表述包括 产教融合、产学合作、培育一批行业领先的产教融合型企业。\"教学能力\" 出自本文件其他条款；\"谐劳动关系高质量\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "产教融合型企业",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-26-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：一、总体要求坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届二中、三中全会精神，深入贯彻习近平总书记关于工人阶级和工会工作的重要论述，坚持和加强党的全面领导，坚持全心全意依靠工人阶级的根本方针，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持系统观念、问题导向、守正创新，加强在产业工人中发展党员，团结引导产业工人在中国式现代化建设中发挥主力军作用。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「一、总体要求坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届二中、三中全会精神，深入贯彻习近平总书记关于工人阶级和工会工作的重要论述，坚持和加强党的全面领导，坚持全心全意依靠工人阶级的根本方针，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持系统观念、问题导向、守正创新，深化产业工人队伍建设改革，团结引导产业工人在中国式现代化建设中发挥主力军作用。」。本题把原文中的 \"深化产业工人队伍建设改革\" 替换成了 \"加强在产业工人中发展党员\"，与原文不符，故判\"错误\"；\"加强在产业工人中发展党员\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 深化产业工人队伍建设改革。",
+  "knowledgePoints": [
+   "深化产业工人队伍建设改革",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-26-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「深入开展“劳模工匠进校园”行动，把劳模精神、劳动精神、工匠精神纳入大思政课工作体系，支持在大中小学设立劳模工匠兼职辅导员，在职业学校（含技工院校，下同）开设“劳模工匠大讲堂”，在高等学校设立劳模工匠兼职导师。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「深入开展“劳模工匠进校园”行动，把劳模精神、劳动精神、工匠精神纳入大思政课工作体系，支持在大中小学设立劳模工匠兼职辅导员，在职业学校（含技工院校，下同）开设“劳模工匠大讲堂”，在高等学校设立劳模工匠兼职导师。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 职业学校。",
+  "knowledgePoints": [
+   "职业学校",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-26-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：建立健全各级协调劳动关系三方委员会，发挥国家协调劳动关系三方机制、地方政府和同级工会联席会议制度作用，把推进产业工人队伍建设改革列入重要议程。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「建立健全各级协调劳动关系三方委员会，发挥国家协调劳动关系三方机制、地方政府和同级工会联席会议制度作用，把推进产业工人队伍建设改革列入重要议程。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 地方政府。",
+  "knowledgePoints": [
+   "地方政府",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-26-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「职工监事制度，为发展新质生产力、推动高质量发展培养急需人才。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「健全产业工人终身职业技能培训制度，为发展新质生产力、推动高质量发展培养急需人才。」。本题把原文中的 \"健全产业工人终身职业技能培训制度\" 替换成了 \"职工监事制度\"，与原文不符，故判\"错误\"；\"职工监事制度\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 健全产业工人终身职业技能培训制度。",
+  "knowledgePoints": [
+   "健全产业工人终身职业技能培训制度",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-26-Q0022",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《关于深化产业工人队伍建设改革的意见》，下列表述是否正确：实施产业工人继续教育项目，鼓励更多高等学校、开放大学开设劳模和工匠人才、高技能人才学历教育班、高级研修班，举办劳模工匠创新培训营，持续深化劳模工匠、高技能人才境外培训和国际交流活动。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「实施产业工人继续教育项目，鼓励更多高等学校、开放大学开设劳模和工匠人才、高技能人才学历教育班、高级研修班，举办劳模工匠创新培训营，持续深化劳模工匠、高技能人才境外培训和国际交流活动。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 鼓励更多高等学校。",
+  "knowledgePoints": [
+   "鼓励更多高等学校",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "关于深化产业工人队伍建设改革的意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+  "publishDate": "2024-10-12",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2024,
+  "policyName": "关于深化产业工人队伍建设改革的意见",
+  "policyId": "P-26",
+  "catalogId": "P-26",
+  "attributionConfirmed": true,
+  "subCategory": "产业工人队伍建设",
+  "sourceDocument": "关于深化产业工人队伍建设改革的意见",
+  "sourceArticle": "关于深化产业工人队伍建设改革的意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-26-Q0027",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《关于深化产业工人队伍建设改革的意见》原文，「建立职业资格、职业技能等级与相应职称、学历的双向比照认定制度，健全专业技术岗位、经营管理岗位、技能岗位互相贯通的长效机制。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《关于深化产业工人队伍建设改革的意见》原文：「建立职业资格、职业技能等级与相应职称、学历的双向比照认定制度，健全专业技术岗位、经营管理岗位、技能岗位互相贯通的长效机制。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 健全专业技术岗位。",
+  "knowledgePoints": [
+   "健全专业技术岗位",
    "原文"
   ],
   "difficulty": "easy",

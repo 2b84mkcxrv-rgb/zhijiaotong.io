@@ -82,7 +82,7 @@
    "category": "国家职业教育政策",
    "name": "国家职业教育政策题库",
    "path": "questions/vocational_policy.json",
-   "count": 64,
+   "count": 68,
    "updatedAt": "2026-12-22",
    "description": "职教20条、高质量发展意见、体系建设改革意见、双师型队伍、产教融合等政策题目",
    "enabled": true
@@ -93,7 +93,7 @@
    "category": "教育学理论",
    "name": "教育学理论题库",
    "path": "questions/education_theory.json",
-   "count": 40,
+   "count": 47,
    "updatedAt": "2026-12-22",
    "description": "教育学基本理论、教学原则与方法、德育、课程与职业教育学",
    "enabled": true
@@ -104,7 +104,7 @@
    "category": "教育学理论",
    "name": "教育心理学题库",
    "path": "questions/psychology.json",
-   "count": 31,
+   "count": 32,
    "updatedAt": "2026-12-22",
    "description": "教育心理学、学习理论、学生心理发展与教师专业发展",
    "enabled": true
@@ -1039,6 +1039,6 @@
   "quotaPendingCount": 3,
   "minQuestionsTotal": 1173,
   "autonomousQuestionsTotal": 50,
-  "effectiveQuestionsTotal": 1403
+  "effectiveQuestionsTotal": 1415
  }
 }

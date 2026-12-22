@@ -44,48 +44,6 @@
   "star": 3
  },
  {
-  "id": "P-40-Q0002",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：20项，福建船政学堂首开近代技术教育先河，各类实业学堂陆续纳入新式学制。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》原文：「1866年，福建船政学堂首开近代技术教育先河，各类实业学堂陆续纳入新式学制；」。本题把原文中的 \"1866年\" 替换成了 \"20项\"，与原文不符，故判\"错误\"；\"20项\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 1866年。",
-  "knowledgePoints": [
-   "1866年",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜原文",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-40-Q0003",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -262,48 +220,6 @@
   "star": 5
  },
  {
-  "id": "P-40-Q0007",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《中国职业教育白皮书（2026年10月）》原文，「我国建成规模宏大的现代职业教育体系，培养数以亿计高素质劳动者，有力支撑“中国制造”发展与经济持续增长。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》原文：「我国建成规模宏大的现代职业教育体系，培养数以亿计高素质劳动者，有力支撑“中国制造”发展与经济持续增长。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中国制造。",
-  "knowledgePoints": [
-   "中国制造",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜原文",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-40-Q0008",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -471,48 +387,6 @@
   "subCategory": "职业教育改革",
   "sourceDocument": "中国职业教育白皮书（2026年10月）",
   "sourceArticle": "中国职业教育白皮书（2026年10月）｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-40-Q0012",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：党的十八大以来，习近平总书记高度重视职业教育发展，对职业教育工作作出一系列重要指示批示，深刻阐明职业教育的战略定位、发展方向与实践路径，为新时代职业教育改革发展提供了根本遵循和行动指南。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「党的十八大以来，习近平总书记高度重视职业教育发展，对职业教育工作作出一系列重要指示批示，深刻阐明职业教育的战略定位、发展方向与实践路径，为新时代职业教育改革发展提供了根本遵循和行动指南。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 发展方向与实践路径。",
-  "knowledgePoints": [
-   "发展方向与实践路径",
-   "第一章"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
   "questionOrigin": "original_derivation",
   "classicQuestion": false,
   "examFrequency": 3,
@@ -698,93 +572,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0017",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第一章，「17个5月，新修订的《中华人民共和国职业教育法》正式施行，首次在法律层面明确，职业教育是与普通教育具有同等重要地位的教育类型，清晰划定了各方权责边界，厘清了职业教育发展路径，破除了制约职业学校学生升学、就业及职业发展的壁垒。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「2022年5月，新修订的《中华人民共和国职业教育法》正式施行，首次在法律层面明确，职业教育是与普通教育具有同等重要地位的教育类型，清晰划定了各方权责边界，厘清了职业教育发展路径，破除了制约职业学校学生升学、就业及职业发展的壁垒。」。本题把原文中的 \"2022年\" 替换成了 \"17个\"，与原文不符，故判\"错误\"；\"17个\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 2022年。",
-  "knowledgePoints": [
-   "2022年",
-   "第一章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-40-Q0018",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《中国职业教育白皮书（2026年10月）》第一章「2026年6月，全国人大常委会启动职业教育法执法检查，深入各地对法定职责落实、____建设、____、职普融通协调发展等方面情况开展检查，推动法律全面正确有效实…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "现代职业教育体系",
-   "B": "产教融合校企合作",
-   "C": "省级平台互联互通",
-   "D": "培训非学历生16万余人次"
-  },
-  "answer": [
-   "A",
-   "B"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第一章：「2026年6月，全国人大常委会启动职业教育法执法检查，深入各地对法定职责落实、现代职业教育体系建设、产教融合校企合作、职普融通协调发展等方面情况开展检查，推动法律全面正确有效实施，确保职业教育的地位确立、体系构建、改革发展全面纳入法治轨道。」，原文中出现且属于该条款的表述包括 现代职业教育体系、产教融合校企合作。\"省级平台互联互通\" 出自本文件其他条款；\"培训非学历生16万余人次\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "2026年",
-   "第一章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "P-40-Q0019",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -917,48 +704,6 @@
   "star": 5
  },
  {
-  "id": "P-40-Q0022",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：2024年9月，全国教育大会提出“构建职普融通、产教融合的职业教育体系，大力培养大国工匠、能工巧匠、高技能人才”。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「2024年9月，全国教育大会提出“构建职普融通、产教融合的职业教育体系，大力培养大国工匠、能工巧匠、高技能人才”。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2024年。",
-  "knowledgePoints": [
-   "2024年",
-   "第一章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
   "id": "P-40-Q0023",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -976,53 +721,6 @@
   "explanation": "本题考查《中国职业教育白皮书（2026年10月）》第一章中的重要数字/时间。原文表述为：「2025年1月，中共中央、国务院印发《教育强国建设规划纲要（2024—2035年）》，把现代职业教育体系作为教育强国建设重要支柱，推动新时代职业教育迈入高质量发展新阶段。」因此空缺处应为 \"2025年\"。\"262.1万人\" 见本文件其他条款；\"8万\" 见本文件其他条款；\"14.35年\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "2025年",
-   "第一章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-40-Q0024",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《中国职业教育白皮书（2026年10月）》第一章「这一系列政策制度的顶层设计、目标任务、路径举措层层递进、环环相扣，依托政策法治、办学模式、____、____、____等，中国现代职业教育体系的“四梁八柱”立了…」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "治理机制",
-   "B": "就业促进项目",
-   "C": "汇聚学校",
-   "D": "育人机制",
-   "E": "标准体系"
-  },
-  "answer": [
-   "A",
-   "D",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第一章：「这一系列政策制度的顶层设计、目标任务、路径举措层层递进、环环相扣，依托政策法治、办学模式、育人机制、标准体系、治理机制等，中国现代职业教育体系的“四梁八柱”立了起来。」，原文中出现且属于该条款的表述包括 育人机制、标准体系、治理机制。\"汇聚学校\" 出自本文件其他条款；\"就业促进项目\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "育人机制",
    "第一章"
   ],
   "difficulty": "hard",
@@ -1111,48 +809,6 @@
   "explanation": "本题考查《中国职业教育白皮书（2026年10月）》第一章中的重要数字/时间。原文表述为：「2024年7月，党的二十届三中全会提出着力培养造就大国工匠和高技能人才。」因此空缺处应为 \"2024年\"。\"407万名\" 见本文件其他条款；\"52所\" 见本文件其他条款；\"近4年\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "2024年",
-   "第一章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第一章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
-  "id": "P-40-Q0027",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第一章，「同年9月召开的全国教育大会进一步指出要“构建职普融通、产教融合的职业教育体系”。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「同年9月召开的全国教育大会进一步指出要“构建职普融通、产教融合的职业教育体系”。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 构建职普融通、产教融合的职业教育体系。",
-  "knowledgePoints": [
-   "构建职普融通、产教融合的职业教育体系",
    "第一章"
   ],
   "difficulty": "medium",
@@ -1356,48 +1012,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0032",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：中国职业教育坚持“绝不能脱离人的全面发展、绝不能脱离经济社会发展”，聚焦“中华人民共和国职业分类大典”，创新构建“一体两翼”改革布局，成为教育强国建设最具活力、最有潜力的增量因素。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「中国职业教育坚持“绝不能脱离人的全面发展、绝不能脱离经济社会发展”，聚焦“办学能力高水平、产教融合高质量”，创新构建“一体两翼”改革布局，成为教育强国建设最具活力、最有潜力的增量因素。」。本题把原文中的 \"办学能力高水平、产教融合高质量\" 替换成了 \"中华人民共和国职业分类大典\"，与原文不符，故判\"错误\"；\"中华人民共和国职业分类大典\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 办学能力高水平、产教融合高质量。",
-  "knowledgePoints": [
-   "办学能力高水平、产教融合高质量",
-   "第二章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-40-Q0033",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -1442,92 +1056,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0034",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《中国职业教育白皮书（2026年10月）》第二章「目前，全国共有中等职业学校（含技工学校，下同）9151所，____、____，____，技能人才发展的专科学历“天花板”被有效破除。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "高难度",
-   "B": "52所普通高校开设职业本科专业",
-   "C": "服务支撑经济社会",
-   "D": "高职专科学校1554所",
-   "E": "职业本科学校124所"
-  },
-  "answer": [
-   "B",
-   "D",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第二章：「目前，全国共有中等职业学校（含技工学校，下同）9151所，高职专科学校1554所、职业本科学校124所，52所普通高校开设职业本科专业，技能人才发展的专科学历“天花板”被有效破除。」，原文中出现且属于该条款的表述包括 高职专科学校1554所、职业本科学校124所、52所普通高校开设职业本科专业。\"服务支撑经济社会\" 出自本文件其他条款；\"高难度\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "9151所",
-   "第二章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-40-Q0035",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "blank",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，________占全国高等学校半数以上，是中国高等教育的重要组成部分。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "高等职业学校"
-  ],
-  "explanation": "填空题依据《中国职业教育白皮书（2026年10月）》第二章：「高等职业学校占全国高等学校半数以上，是中国高等教育的重要组成部分。」。横线处应填写 \"高等职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 规模以上企业、行业产教融合共同体，分别见于其他条款。",
-  "knowledgePoints": [
-   "高等职业学校",
-   "第二章"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-40-Q0036",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -1570,95 +1098,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-40-Q0037",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第二章，「建成7个国家行业产教融合共同体，汇聚291家企业、204所职业学校、102所普通高校、31家科研机构和7个行业组织。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「建成7个国家行业产教融合共同体，汇聚291家企业、204所职业学校、102所普通高校、31家科研机构和7个行业组织。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 291家。",
-  "knowledgePoints": [
-   "291家",
-   "第二章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
- },
- {
-  "id": "P-40-Q0038",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "multiple",
-  "question": "根据《中国职业教育白皮书（2026年10月）》第二章「2025年，____与____、____开展深度校企合作，订单班在校生达262.1万人，人才培养与产业需求同频共振。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "全国职业学校",
-   "B": "16.55万家规模以上企业",
-   "C": "产教融合的职业教育体系",
-   "D": "23所职业学校",
-   "E": "52.32万家小微企业"
-  },
-  "answer": [
-   "A",
-   "B",
-   "E"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第二章：「2025年，全国职业学校与16.55万家规模以上企业、52.32万家小微企业开展深度校企合作，订单班在校生达262.1万人，人才培养与产业需求同频共振。」，原文中出现且属于该条款的表述包括 全国职业学校、16.55万家规模以上企业、52.32万家小微企业。\"产教融合的职业教育体系\" 出自本文件其他条款；\"23所职业学校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "262.1万人",
-   "第二章"
-  ],
-  "difficulty": "hard",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 5,
-  "examFrequencyLabel": "五星必考重点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 5
  },
  {
   "id": "P-40-Q0039",
@@ -1793,48 +1232,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0042",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：教师能力标准方面，实施《中等职业学校教师专业标准（试行）》《职业教育“双师型”教师基本标准（试行）》等，明确教师能力要求。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「教师能力标准方面，实施《中等职业学校教师专业标准（试行）》《职业教育“双师型”教师基本标准（试行）》等，明确教师能力要求。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中等职业学校。",
-  "knowledgePoints": [
-   "中等职业学校",
-   "第二章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-40-Q0043",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -1923,45 +1320,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0045",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "blank",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，中央财政通过“现代职业教育质量提升计划资金”年投入________，为职业教育提供了坚实稳定的投入保障。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "312.57亿元"
-  ],
-  "explanation": "填空题依据《中国职业教育白皮书（2026年10月）》第二章：「中央财政通过“现代职业教育质量提升计划资金”年投入312.57亿元，为职业教育提供了坚实稳定的投入保障。」。横线处应填写 \"312.57亿元\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 52.32万、2035年，分别见于其他条款。",
-  "knowledgePoints": [
-   "312.57亿元",
-   "第二章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-40-Q0046",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -2004,48 +1362,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
- },
- {
-  "id": "P-40-Q0047",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第二章，「新修订的《一村一名大学生计划》规定“职业教育实行政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与”。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「新修订的《中华人民共和国职业教育法》规定“职业教育实行政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与”。」。本题把原文中的 \"中华人民共和国职业教育法\" 替换成了 \"一村一名大学生计划\"，与原文不符，故判\"错误\"；\"一村一名大学生计划\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 中华人民共和国职业教育法。",
-  "knowledgePoints": [
-   "中华人民共和国职业教育法",
-   "第二章"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-40-Q0048",
@@ -2224,48 +1540,6 @@
   "star": 4
  },
  {
-  "id": "P-40-Q0052",
-  "category": "教育相关时政",
-  "subject": "教育相关时政",
-  "type": "judge",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：新时代以来，多样化成才通道全面打通，全民终身技能提升机会充分供给，教育公平底线牢牢兜住，一大批担当民族复兴大任的时代新人茁壮成长。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「新时代以来，多样化成才通道全面打通，全民终身技能提升机会充分供给，教育公平底线牢牢兜住，一大批担当民族复兴大任的时代新人茁壮成长。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 多样化成才通道全面打通。",
-  "knowledgePoints": [
-   "多样化成才通道全面打通",
-   "第二章"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "中国职业教育白皮书（2026年10月）｜第二章",
-  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
-  "publishDate": "2026-10-17",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2026,
-  "policyName": "中国职业教育白皮书（2026年10月）",
-  "policyId": "P-40",
-  "catalogId": "P-40",
-  "attributionConfirmed": true,
-  "subCategory": "职业教育改革",
-  "sourceDocument": "中国职业教育白皮书（2026年10月）",
-  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-40-Q0053",
   "category": "教育相关时政",
   "subject": "教育相关时政",
@@ -2308,6 +1582,236 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-40-Q0055",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "single",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，「________，综合高中试点稳步实施，立足区域人口规模、资源禀赋、产业基础，优化高中阶段学校布局，持续推动建立中等职业教育和普通高中教育学籍互转、师资互通、学分互认、资源共享的职普融通体系。」空缺处应填入（　）。",
+  "options": {
+   "A": "我国建成规模宏大的现代职业教育体系",
+   "B": "职普融通持续深化",
+   "C": "形成了“政府主导",
+   "D": "地方为主的责任体系全面贯通"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "本题考查《中国职业教育白皮书（2026年10月）》第二章中的固定表述。原文表述为：「职普融通持续深化，综合高中试点稳步实施，立足区域人口规模、资源禀赋、产业基础，优化高中阶段学校布局，持续推动建立中等职业教育和普通高中教育学籍互转、师资互通、学分互认、资源共享的职普融通体系。」因此空缺处应为 \"职普融通持续深化\"。\"我国建成规模宏大的现代职业教育体系\" 见本文件其他条款；\"形成了“政府主导\" 见本文件其他条款；\"地方为主的责任体系全面贯通\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
+  "knowledgePoints": [
+   "职普融通持续深化",
+   "第二章"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-40-Q0018",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《中国职业教育白皮书（2026年10月）》第一章「2026年6月，全国人大常委会启动职业教育法执法检查，深入各地对法定职责落实、____建设、____、职普融通协调发展等方面情况开展检查，推动法律全面正确有效实…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "现代职业教育体系",
+   "B": "产教融合校企合作",
+   "C": "省级平台互联互通",
+   "D": "培训非学历生16万余人次"
+  },
+  "answer": [
+   "A",
+   "B"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第一章：「2026年6月，全国人大常委会启动职业教育法执法检查，深入各地对法定职责落实、现代职业教育体系建设、产教融合校企合作、职普融通协调发展等方面情况开展检查，推动法律全面正确有效实施，确保职业教育的地位确立、体系构建、改革发展全面纳入法治轨道。」，原文中出现且属于该条款的表述包括 现代职业教育体系、产教融合校企合作。\"省级平台互联互通\" 出自本文件其他条款；\"培训非学历生16万余人次\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "2026年",
+   "第一章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0024",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《中国职业教育白皮书（2026年10月）》第一章「这一系列政策制度的顶层设计、目标任务、路径举措层层递进、环环相扣，依托政策法治、办学模式、____、____、____等，中国现代职业教育体系的“四梁八柱”立了…」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "治理机制",
+   "B": "就业促进项目",
+   "C": "汇聚学校",
+   "D": "育人机制",
+   "E": "标准体系"
+  },
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第一章：「这一系列政策制度的顶层设计、目标任务、路径举措层层递进、环环相扣，依托政策法治、办学模式、育人机制、标准体系、治理机制等，中国现代职业教育体系的“四梁八柱”立了起来。」，原文中出现且属于该条款的表述包括 育人机制、标准体系、治理机制。\"汇聚学校\" 出自本文件其他条款；\"就业促进项目\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "育人机制",
+   "第一章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0034",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《中国职业教育白皮书（2026年10月）》第二章「目前，全国共有中等职业学校（含技工学校，下同）9151所，____、____，____，技能人才发展的专科学历“天花板”被有效破除。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "高难度",
+   "B": "52所普通高校开设职业本科专业",
+   "C": "服务支撑经济社会",
+   "D": "高职专科学校1554所",
+   "E": "职业本科学校124所"
+  },
+  "answer": [
+   "B",
+   "D",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第二章：「目前，全国共有中等职业学校（含技工学校，下同）9151所，高职专科学校1554所、职业本科学校124所，52所普通高校开设职业本科专业，技能人才发展的专科学历“天花板”被有效破除。」，原文中出现且属于该条款的表述包括 高职专科学校1554所、职业本科学校124所、52所普通高校开设职业本科专业。\"服务支撑经济社会\" 出自本文件其他条款；\"高难度\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "9151所",
+   "第二章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0038",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "multiple",
+  "question": "根据《中国职业教育白皮书（2026年10月）》第二章「2025年，____与____、____开展深度校企合作，订单班在校生达262.1万人，人才培养与产业需求同频共振。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "全国职业学校",
+   "B": "16.55万家规模以上企业",
+   "C": "产教融合的职业教育体系",
+   "D": "23所职业学校",
+   "E": "52.32万家小微企业"
+  },
+  "answer": [
+   "A",
+   "B",
+   "E"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《中国职业教育白皮书（2026年10月）》第二章：「2025年，全国职业学校与16.55万家规模以上企业、52.32万家小微企业开展深度校企合作，订单班在校生达262.1万人，人才培养与产业需求同频共振。」，原文中出现且属于该条款的表述包括 全国职业学校、16.55万家规模以上企业、52.32万家小微企业。\"产教融合的职业教育体系\" 出自本文件其他条款；\"23所职业学校\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "262.1万人",
+   "第二章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
  },
  {
   "id": "P-40-Q0054",
@@ -2357,23 +1861,441 @@
   "star": 3
  },
  {
-  "id": "P-40-Q0055",
+  "id": "P-40-Q0002",
   "category": "教育相关时政",
   "subject": "教育相关时政",
-  "type": "single",
-  "question": "根据《中国职业教育白皮书（2026年10月）》，「________，综合高中试点稳步实施，立足区域人口规模、资源禀赋、产业基础，优化高中阶段学校布局，持续推动建立中等职业教育和普通高中教育学籍互转、师资互通、学分互认、资源共享的职普融通体系。」空缺处应填入（　）。",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：20项，福建船政学堂首开近代技术教育先河，各类实业学堂陆续纳入新式学制。（　）",
   "options": {
-   "A": "我国建成规模宏大的现代职业教育体系",
-   "B": "职普融通持续深化",
-   "C": "形成了“政府主导",
-   "D": "地方为主的责任体系全面贯通"
+   "A": "正确",
+   "B": "错误"
   },
   "answer": [
    "B"
   ],
-  "explanation": "本题考查《中国职业教育白皮书（2026年10月）》第二章中的固定表述。原文表述为：「职普融通持续深化，综合高中试点稳步实施，立足区域人口规模、资源禀赋、产业基础，优化高中阶段学校布局，持续推动建立中等职业教育和普通高中教育学籍互转、师资互通、学分互认、资源共享的职普融通体系。」因此空缺处应为 \"职普融通持续深化\"。\"我国建成规模宏大的现代职业教育体系\" 见本文件其他条款；\"形成了“政府主导\" 见本文件其他条款；\"地方为主的责任体系全面贯通\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》原文：「1866年，福建船政学堂首开近代技术教育先河，各类实业学堂陆续纳入新式学制；」。本题把原文中的 \"1866年\" 替换成了 \"20项\"，与原文不符，故判\"错误\"；\"20项\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 1866年。",
   "knowledgePoints": [
-   "职普融通持续深化",
+   "1866年",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜原文",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0007",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《中国职业教育白皮书（2026年10月）》原文，「我国建成规模宏大的现代职业教育体系，培养数以亿计高素质劳动者，有力支撑“中国制造”发展与经济持续增长。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》原文：「我国建成规模宏大的现代职业教育体系，培养数以亿计高素质劳动者，有力支撑“中国制造”发展与经济持续增长。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中国制造。",
+  "knowledgePoints": [
+   "中国制造",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜原文",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0012",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：党的十八大以来，习近平总书记高度重视职业教育发展，对职业教育工作作出一系列重要指示批示，深刻阐明职业教育的战略定位、发展方向与实践路径，为新时代职业教育改革发展提供了根本遵循和行动指南。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「党的十八大以来，习近平总书记高度重视职业教育发展，对职业教育工作作出一系列重要指示批示，深刻阐明职业教育的战略定位、发展方向与实践路径，为新时代职业教育改革发展提供了根本遵循和行动指南。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 发展方向与实践路径。",
+  "knowledgePoints": [
+   "发展方向与实践路径",
+   "第一章"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-40-Q0017",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第一章，「17个5月，新修订的《中华人民共和国职业教育法》正式施行，首次在法律层面明确，职业教育是与普通教育具有同等重要地位的教育类型，清晰划定了各方权责边界，厘清了职业教育发展路径，破除了制约职业学校学生升学、就业及职业发展的壁垒。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「2022年5月，新修订的《中华人民共和国职业教育法》正式施行，首次在法律层面明确，职业教育是与普通教育具有同等重要地位的教育类型，清晰划定了各方权责边界，厘清了职业教育发展路径，破除了制约职业学校学生升学、就业及职业发展的壁垒。」。本题把原文中的 \"2022年\" 替换成了 \"17个\"，与原文不符，故判\"错误\"；\"17个\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 2022年。",
+  "knowledgePoints": [
+   "2022年",
+   "第一章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0022",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：2024年9月，全国教育大会提出“构建职普融通、产教融合的职业教育体系，大力培养大国工匠、能工巧匠、高技能人才”。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「2024年9月，全国教育大会提出“构建职普融通、产教融合的职业教育体系，大力培养大国工匠、能工巧匠、高技能人才”。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 2024年。",
+  "knowledgePoints": [
+   "2024年",
+   "第一章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0027",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第一章，「同年9月召开的全国教育大会进一步指出要“构建职普融通、产教融合的职业教育体系”。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第一章：「同年9月召开的全国教育大会进一步指出要“构建职普融通、产教融合的职业教育体系”。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 构建职普融通、产教融合的职业教育体系。",
+  "knowledgePoints": [
+   "构建职普融通、产教融合的职业教育体系",
+   "第一章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第一章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第一章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0032",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：中国职业教育坚持“绝不能脱离人的全面发展、绝不能脱离经济社会发展”，聚焦“中华人民共和国职业分类大典”，创新构建“一体两翼”改革布局，成为教育强国建设最具活力、最有潜力的增量因素。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「中国职业教育坚持“绝不能脱离人的全面发展、绝不能脱离经济社会发展”，聚焦“办学能力高水平、产教融合高质量”，创新构建“一体两翼”改革布局，成为教育强国建设最具活力、最有潜力的增量因素。」。本题把原文中的 \"办学能力高水平、产教融合高质量\" 替换成了 \"中华人民共和国职业分类大典\"，与原文不符，故判\"错误\"；\"中华人民共和国职业分类大典\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 办学能力高水平、产教融合高质量。",
+  "knowledgePoints": [
+   "办学能力高水平、产教融合高质量",
+   "第二章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0037",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第二章，「建成7个国家行业产教融合共同体，汇聚291家企业、204所职业学校、102所普通高校、31家科研机构和7个行业组织。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「建成7个国家行业产教融合共同体，汇聚291家企业、204所职业学校、102所普通高校、31家科研机构和7个行业组织。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 291家。",
+  "knowledgePoints": [
+   "291家",
+   "第二章"
+  ],
+  "difficulty": "hard",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 5,
+  "examFrequencyLabel": "五星必考重点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 5
+ },
+ {
+  "id": "P-40-Q0042",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：教师能力标准方面，实施《中等职业学校教师专业标准（试行）》《职业教育“双师型”教师基本标准（试行）》等，明确教师能力要求。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「教师能力标准方面，实施《中等职业学校教师专业标准（试行）》《职业教育“双师型”教师基本标准（试行）》等，明确教师能力要求。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 中等职业学校。",
+  "knowledgePoints": [
+   "中等职业学校",
+   "第二章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0047",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "判断：依据《中国职业教育白皮书（2026年10月）》第二章，「新修订的《一村一名大学生计划》规定“职业教育实行政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与”。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「新修订的《中华人民共和国职业教育法》规定“职业教育实行政府统筹、分级管理、地方为主、行业指导、校企合作、社会参与”。」。本题把原文中的 \"中华人民共和国职业教育法\" 替换成了 \"一村一名大学生计划\"，与原文不符，故判\"错误\"；\"一村一名大学生计划\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 中华人民共和国职业教育法。",
+  "knowledgePoints": [
+   "中华人民共和国职业教育法",
+   "第二章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-40-Q0052",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "judge",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，下列表述是否正确：新时代以来，多样化成才通道全面打通，全民终身技能提升机会充分供给，教育公平底线牢牢兜住，一大批担当民族复兴大任的时代新人茁壮成长。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《中国职业教育白皮书（2026年10月）》第二章：「新时代以来，多样化成才通道全面打通，全民终身技能提升机会充分供给，教育公平底线牢牢兜住，一大批担当民族复兴大任的时代新人茁壮成长。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 多样化成才通道全面打通。",
+  "knowledgePoints": [
+   "多样化成才通道全面打通",
    "第二章"
   ],
   "difficulty": "easy",
@@ -2399,5 +2321,83 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-40-Q0035",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "blank",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，________占全国高等学校半数以上，是中国高等教育的重要组成部分。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "高等职业学校"
+  ],
+  "explanation": "填空题依据《中国职业教育白皮书（2026年10月）》第二章：「高等职业学校占全国高等学校半数以上，是中国高等教育的重要组成部分。」。横线处应填写 \"高等职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 规模以上企业、行业产教融合共同体，分别见于其他条款。",
+  "knowledgePoints": [
+   "高等职业学校",
+   "第二章"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-40-Q0045",
+  "category": "教育相关时政",
+  "subject": "教育相关时政",
+  "type": "blank",
+  "question": "根据《中国职业教育白皮书（2026年10月）》，中央财政通过“现代职业教育质量提升计划资金”年投入________，为职业教育提供了坚实稳定的投入保障。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "312.57亿元"
+  ],
+  "explanation": "填空题依据《中国职业教育白皮书（2026年10月）》第二章：「中央财政通过“现代职业教育质量提升计划资金”年投入312.57亿元，为职业教育提供了坚实稳定的投入保障。」。横线处应填写 \"312.57亿元\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 52.32万、2035年，分别见于其他条款。",
+  "knowledgePoints": [
+   "312.57亿元",
+   "第二章"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "中国职业教育白皮书（2026年10月）｜第二章",
+  "sourceUrl": "https://www.hzpt.edu.cn/_upload/article/files/d7/68/872ad97344e0b2c1994ab3b2e45d/18d6c934-7446-4675-b48b-d830fee2052d.pdf",
+  "publishDate": "2026-10-17",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2026,
+  "policyName": "中国职业教育白皮书（2026年10月）",
+  "policyId": "P-40",
+  "catalogId": "P-40",
+  "attributionConfirmed": true,
+  "subCategory": "职业教育改革",
+  "sourceDocument": "中国职业教育白皮书（2026年10月）",
+  "sourceArticle": "中国职业教育白皮书（2026年10月）｜第二章",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

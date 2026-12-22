@@ -44,48 +44,6 @@
   "star": 4
  },
  {
-  "id": "P-21-Q0002",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：为贯彻落实党的十九大精神，深化产教融合，全面提升人力资源质量，经人力资源社会保障部同意，现提出以下意见。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「为贯彻落实党的十九大精神，深化产教融合，全面提升人力资源质量，经国务院同意，现提出以下意见。」。本题把原文中的 \"国务院\" 替换成了 \"人力资源社会保障部\"，与原文不符，故判\"错误\"；\"人力资源社会保障部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 国务院。",
-  "knowledgePoints": [
-   "国务院",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-21-Q0003",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -128,51 +86,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 4
- },
- {
-  "id": "P-21-Q0004",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》原文「面向产业和区域发展需求，完善教育资源布局，加快人才培养结构调整，____组织形态，____和产业联动发展。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "创新教育",
-   "B": "主动性",
-   "C": "国土资源部",
-   "D": "促进教育"
-  },
-  "answer": [
-   "A",
-   "D"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《国务院办公厅关于深化产教融合的若干意见》原文：「面向产业和区域发展需求，完善教育资源布局，加快人才培养结构调整，创新教育组织形态，促进教育和产业联动发展。」，原文中出现且属于该条款的表述包括 创新教育、促进教育。\"主动性\" 出自本文件其他条款；\"国土资源部\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "完善教育资源布局",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
  },
  {
   "id": "P-21-Q0005",
@@ -261,48 +174,6 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 5
- },
- {
-  "id": "P-21-Q0007",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《国务院办公厅关于深化产教融合的若干意见》原文，「二、构建教育和产业统筹融合发展格局（三）同步规划产教融合与经济社会发展。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「二、构建教育和产业统筹融合发展格局（三）同步规划产教融合与经济社会发展。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 构建教育。",
-  "knowledgePoints": [
-   "构建教育",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
  },
  {
   "id": "P-21-Q0008",
@@ -481,48 +352,6 @@
   "star": 3
  },
  {
-  "id": "P-21-Q0012",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：加强京津冀、长江经济带城市间协同合作，引导各地结合区域功能、产业特点探索差别化职业教育发展路径。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「加强京津冀、长江经济带城市间协同合作，引导各地结合区域功能、产业特点探索差别化职业教育发展路径。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 长江经济带城市间协同合作。",
-  "knowledgePoints": [
-   "长江经济带城市间协同合作",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-21-Q0013",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -564,51 +393,6 @@
   "examFrequencyLabel": "三星重要考点",
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-21-Q0014",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "multiple",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》原文「健全高等学校与____、中小微创业型企业紧密协同的创新生态系统，增强创新中心集聚人才资源、____。」，下列属于该条款原文表述的有（　）。",
-  "options": {
-   "A": "产业特点探索差别化职业教育",
-   "B": "牵引产业升级能力",
-   "C": "行业骨干企业",
-   "D": "各省级人民政府 2 统筹职业教育"
-  },
-  "answer": [
-   "B",
-   "C"
-  ],
-  "explanation": "多选题须完整选对方可得分。依据《国务院办公厅关于深化产教融合的若干意见》原文：「健全高等学校与行业骨干企业、中小微创业型企业紧密协同的创新生态系统，增强创新中心集聚人才资源、牵引产业升级能力。」，原文中出现且属于该条款的表述包括 行业骨干企业、牵引产业升级能力。\"各省级人民政府 2 统筹职业教育\" 出自本文件其他条款；\"产业特点探索差别化职业教育\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
-  "knowledgePoints": [
-   "健全高等学校与行业骨干企业",
-   "原文"
-  ],
-  "difficulty": "hard",
-  "importance": "medium",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
  },
  {
@@ -673,48 +457,6 @@
   "explanation": "本题考查《国务院办公厅关于深化产教融合的若干意见》原文中的固定表述。原文表述为：「积极支持家政、健康、养老、文化、旅游等社会领域专业发展，推进标准化、规范化、品牌化建设。」因此空缺处应为 \"推进标准化\"。\"结合推进国有企业改革\" 见本文件其他条款；\"继续加强企业技术中心\" 见本文件其他条款；\"制定实施经济社会发展规划\" 见本文件其他条款，与本题所问位置不符，容易因记忆混淆而误选。",
   "knowledgePoints": [
    "推进标准化",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
-  "id": "P-21-Q0017",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "判断：依据《国务院办公厅关于深化产教融合的若干意见》原文，「适应新一轮科技革命和产业变革及新经济发展，促进学科专业交叉融合，加快人力资源社会保障。」这一表述是否正确？",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "B"
-  ],
-  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「适应新一轮科技革命和产业变革及新经济发展，促进学科专业交叉融合，加快推进新工科建设。」。本题把原文中的 \"推进新工科建设\" 替换成了 \"人力资源社会保障\"，与原文不符，故判\"错误\"；\"人力资源社会保障\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 推进新工科建设。",
-  "knowledgePoints": [
-   "推进新工科建设",
    "原文"
   ],
   "difficulty": "easy",
@@ -918,48 +660,6 @@
   "star": 3
  },
  {
-  "id": "P-21-Q0022",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "judge",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：坚持准入条件透明化、审批范围最小化，细化标准、简化流程、优化服务，改进办学准入条件和审批环节。（　）",
-  "options": {
-   "A": "正确",
-   "B": "错误"
-  },
-  "answer": [
-   "A"
-  ],
-  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「坚持准入条件透明化、审批范围最小化，细化标准、简化流程、优化服务，改进办学准入条件和审批环节。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 坚持准入条件透明化。",
-  "knowledgePoints": [
-   "坚持准入条件透明化",
-   "原文"
-  ],
-  "difficulty": "easy",
-  "importance": "medium",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 3,
-  "examFrequencyLabel": "三星重要考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 3
- },
- {
   "id": "P-21-Q0023",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1048,45 +748,6 @@
   "star": 3
  },
  {
-  "id": "P-21-Q0025",
-  "category": "国家职业教育政策",
-  "subject": "国家职业教育政策",
-  "type": "blank",
-  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，支持引导企业深度参与________、高等学校教育教学改革，多种方式参与学校专业规划、教材开发、教学设计、课程设置、实习实训，促进企业需求融入人才培养环节。请在横线处填写原文表述。",
-  "options": {},
-  "answer": [
-   "职业学校"
-  ],
-  "explanation": "填空题依据《国务院办公厅关于深化产教融合的若干意见》原文：「支持引导企业深度参与职业学校、高等学校教育教学改革，多种方式参与学校专业规划、教材开发、教学设计、课程设置、实习实训，促进企业需求融入人才培养环节。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障部、行业主管部门，分别见于其他条款。",
-  "knowledgePoints": [
-   "职业学校",
-   "原文"
-  ],
-  "difficulty": "medium",
-  "importance": "high",
-  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
-  "publishDate": "2017-12-19",
-  "verified": true,
-  "status": "current",
-  "updatedAt": "2026-12-20",
-  "year": 2017,
-  "policyName": "国务院办公厅关于深化产教融合的若干意见",
-  "policyId": "P-21",
-  "catalogId": "P-21",
-  "attributionConfirmed": true,
-  "subCategory": "产教融合",
-  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
-  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
-  "questionOrigin": "original_derivation",
-  "classicQuestion": false,
-  "examFrequency": 4,
-  "examFrequencyLabel": "四星高频考点",
-  "frequencyEvidence": [],
-  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
-  "star": 4
- },
- {
   "id": "P-21-Q0026",
   "category": "国家职业教育政策",
   "subject": "国家职业教育政策",
@@ -1129,5 +790,344 @@
   "frequencyEvidence": [],
   "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
   "star": 3
+ },
+ {
+  "id": "P-21-Q0004",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》原文「面向产业和区域发展需求，完善教育资源布局，加快人才培养结构调整，____组织形态，____和产业联动发展。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "创新教育",
+   "B": "主动性",
+   "C": "国土资源部",
+   "D": "促进教育"
+  },
+  "answer": [
+   "A",
+   "D"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《国务院办公厅关于深化产教融合的若干意见》原文：「面向产业和区域发展需求，完善教育资源布局，加快人才培养结构调整，创新教育组织形态，促进教育和产业联动发展。」，原文中出现且属于该条款的表述包括 创新教育、促进教育。\"主动性\" 出自本文件其他条款；\"国土资源部\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "完善教育资源布局",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-21-Q0014",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "multiple",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》原文「健全高等学校与____、中小微创业型企业紧密协同的创新生态系统，增强创新中心集聚人才资源、____。」，下列属于该条款原文表述的有（　）。",
+  "options": {
+   "A": "产业特点探索差别化职业教育",
+   "B": "牵引产业升级能力",
+   "C": "行业骨干企业",
+   "D": "各省级人民政府 2 统筹职业教育"
+  },
+  "answer": [
+   "B",
+   "C"
+  ],
+  "explanation": "多选题须完整选对方可得分。依据《国务院办公厅关于深化产教融合的若干意见》原文：「健全高等学校与行业骨干企业、中小微创业型企业紧密协同的创新生态系统，增强创新中心集聚人才资源、牵引产业升级能力。」，原文中出现且属于该条款的表述包括 行业骨干企业、牵引产业升级能力。\"各省级人民政府 2 统筹职业教育\" 出自本文件其他条款；\"产业特点探索差别化职业教育\" 出自本文件其他条款，不属于本条款所列举的内容。漏选、错选、多选均按规则判错。",
+  "knowledgePoints": [
+   "健全高等学校与行业骨干企业",
+   "原文"
+  ],
+  "difficulty": "hard",
+  "importance": "medium",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；属于易混淆或综合应用考点；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-21-Q0002",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：为贯彻落实党的十九大精神，深化产教融合，全面提升人力资源质量，经人力资源社会保障部同意，现提出以下意见。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「为贯彻落实党的十九大精神，深化产教融合，全面提升人力资源质量，经国务院同意，现提出以下意见。」。本题把原文中的 \"国务院\" 替换成了 \"人力资源社会保障部\"，与原文不符，故判\"错误\"；\"人力资源社会保障部\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 国务院。",
+  "knowledgePoints": [
+   "国务院",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-21-Q0007",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《国务院办公厅关于深化产教融合的若干意见》原文，「二、构建教育和产业统筹融合发展格局（三）同步规划产教融合与经济社会发展。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「二、构建教育和产业统筹融合发展格局（三）同步规划产教融合与经济社会发展。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 构建教育。",
+  "knowledgePoints": [
+   "构建教育",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
+ },
+ {
+  "id": "P-21-Q0012",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：加强京津冀、长江经济带城市间协同合作，引导各地结合区域功能、产业特点探索差别化职业教育发展路径。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「加强京津冀、长江经济带城市间协同合作，引导各地结合区域功能、产业特点探索差别化职业教育发展路径。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 长江经济带城市间协同合作。",
+  "knowledgePoints": [
+   "长江经济带城市间协同合作",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-21-Q0017",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "判断：依据《国务院办公厅关于深化产教融合的若干意见》原文，「适应新一轮科技革命和产业变革及新经济发展，促进学科专业交叉融合，加快人力资源社会保障。」这一表述是否正确？",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "B"
+  ],
+  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「适应新一轮科技革命和产业变革及新经济发展，促进学科专业交叉融合，加快推进新工科建设。」。本题把原文中的 \"推进新工科建设\" 替换成了 \"人力资源社会保障\"，与原文不符，故判\"错误\"；\"人力资源社会保障\" 确为本文件其他条款中的表述，属于常见的主体/数字混淆。该条款的核心考点是 推进新工科建设。",
+  "knowledgePoints": [
+   "推进新工科建设",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-21-Q0022",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "judge",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，下列表述是否正确：坚持准入条件透明化、审批范围最小化，细化标准、简化流程、优化服务，改进办学准入条件和审批环节。（　）",
+  "options": {
+   "A": "正确",
+   "B": "错误"
+  },
+  "answer": [
+   "A"
+  ],
+  "explanation": "判断题依据《国务院办公厅关于深化产教融合的若干意见》原文：「坚持准入条件透明化、审批范围最小化，细化标准、简化流程、优化服务，改进办学准入条件和审批环节。」。本题表述与原文一致，故判\"正确\"。该条款的核心考点是 坚持准入条件透明化。",
+  "knowledgePoints": [
+   "坚持准入条件透明化",
+   "原文"
+  ],
+  "difficulty": "easy",
+  "importance": "medium",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 3,
+  "examFrequencyLabel": "三星重要考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 3
+ },
+ {
+  "id": "P-21-Q0025",
+  "category": "国家职业教育政策",
+  "subject": "国家职业教育政策",
+  "type": "blank",
+  "question": "根据《国务院办公厅关于深化产教融合的若干意见》，支持引导企业深度参与________、高等学校教育教学改革，多种方式参与学校专业规划、教材开发、教学设计、课程设置、实习实训，促进企业需求融入人才培养环节。请在横线处填写原文表述。",
+  "options": {},
+  "answer": [
+   "职业学校"
+  ],
+  "explanation": "填空题依据《国务院办公厅关于深化产教融合的若干意见》原文：「支持引导企业深度参与职业学校、高等学校教育教学改革，多种方式参与学校专业规划、教材开发、教学设计、课程设置、实习实训，促进企业需求融入人才培养环节。」。横线处应填写 \"职业学校\"；判分会忽略空白与常见标点，等价表述同样有效。同文件中易混淆的近似表述有 人力资源社会保障部、行业主管部门，分别见于其他条款。",
+  "knowledgePoints": [
+   "职业学校",
+   "原文"
+  ],
+  "difficulty": "medium",
+  "importance": "high",
+  "source": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "sourceUrl": "https://www.gov.cn/zhengce/content/2017-12/19/content_5248564.htm",
+  "publishDate": "2017-12-19",
+  "verified": true,
+  "status": "current",
+  "updatedAt": "2026-12-20",
+  "year": 2017,
+  "policyName": "国务院办公厅关于深化产教融合的若干意见",
+  "policyId": "P-21",
+  "catalogId": "P-21",
+  "attributionConfirmed": true,
+  "subCategory": "产教融合",
+  "sourceDocument": "国务院办公厅关于深化产教融合的若干意见",
+  "sourceArticle": "国务院办公厅关于深化产教融合的若干意见｜原文",
+  "questionOrigin": "original_derivation",
+  "classicQuestion": false,
+  "examFrequency": 4,
+  "examFrequencyLabel": "四星高频考点",
+  "frequencyEvidence": [],
+  "starReason": "依据政策核心程度、重要数字/时间与易混程度评定；该知识点为政策核心表述；暂无可靠公开考试频次证据，不声称历年考试出现次数。",
+  "star": 4
  }
 ]

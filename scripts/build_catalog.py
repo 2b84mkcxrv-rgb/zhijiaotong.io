@@ -117,6 +117,14 @@ def apply_ima_metadata():
             write_json(rel, rows)
 
 
+# 同一题库内题目顺序：全部单选 → 全部多选 → 全部判断 → 填空（组内保持原有顺序）
+QUESTION_TYPE_ORDER = {'single': 0, 'multiple': 1, 'judge': 2, 'blank': 3}
+
+
+def sort_by_type(rows):
+    return sorted(rows, key=lambda q: QUESTION_TYPE_ORDER.get(q.get('type'), 9))
+
+
 def write_json(rel, rows):
     p = os.path.join(DATA, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -218,7 +226,7 @@ def enrich_questions():
             all_q.append(q)
             if cid:
                 buckets.setdefault(cid, []).append(q)
-        write_json(rel, rows)
+        write_json(rel, sort_by_type(rows))
     return all_q, buckets
 
 
@@ -275,7 +283,7 @@ def build():
     seen = {}
     for p in ALL:
         cid = p['id']
-        qs = buckets.get(cid, [])
+        qs = sort_by_type(buckets.get(cid, []))
         for q in qs:
             if q['id'] in seen and seen[q['id']] != cid:
                 raise RuntimeError(f"题目 {q['id']} 被计入多个政策题库: {seen[q['id']]} / {cid}")
