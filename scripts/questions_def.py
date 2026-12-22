@@ -5,3 +5,4 @@ import q_data_policy     # noqa: F401
 import q_data_theory     # noqa: F401
 import q_data_people_speech  # noqa: F401
 import q_data_affairs    # noqa: F401
+import q_data_sprint     # noqa: F401

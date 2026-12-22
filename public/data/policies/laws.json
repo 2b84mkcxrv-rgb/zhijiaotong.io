@@ -71,7 +71,7 @@
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": [
    {
     "title": "中华人民共和国职业教育法（1996年5月15日第",
@@ -994,10 +994,13 @@
   "originalFile": "",
   "originalHtml": "",
   "originalAvailable": false,
-  "relatedQuestionIds": [],
+  "relatedQuestionIds": [
+   "VLAW-000061",
+   "VLAW-000062"
+  ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  },
  {
@@ -1023,10 +1026,13 @@
   "originalFile": "",
   "originalHtml": "",
   "originalAvailable": false,
-  "relatedQuestionIds": [],
+  "relatedQuestionIds": [
+   "VLAW-000061",
+   "VLAW-000062"
+  ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  },
  {
@@ -1055,7 +1061,7 @@
   "relatedQuestionIds": [],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  },
  {
@@ -1084,7 +1090,7 @@
   "relatedQuestionIds": [],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  }
 ]

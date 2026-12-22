@@ -50,11 +50,13 @@
    "VPOL-000018",
    "VPOL-000019",
    "VPOL-000020",
-   "VPOL-000052"
+   "VPOL-000052",
+   "VPOL-000053",
+   "VPOL-000054"
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": [
    {
     "title": "全文",
@@ -149,11 +151,12 @@
    "VPOL-000028",
    "VPOL-000029",
    "VPOL-000030",
-   "VPOL-000031"
+   "VPOL-000031",
+   "VPOL-000056"
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": [
    {
     "title": "全文",
@@ -250,11 +253,15 @@
    "VPOL-000036",
    "VPOL-000037",
    "VPOL-000038",
-   "VPOL-000039"
+   "VPOL-000039",
+   "VPOL-000057",
+   "VPOL-000058",
+   "VPOL-000059",
+   "VPOL-000060"
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": [
    {
     "title": "全文",
@@ -335,7 +342,7 @@
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  },
  {
@@ -366,7 +373,7 @@
   ],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": [
    {
     "title": "全文",
@@ -454,7 +461,7 @@
   "relatedQuestionIds": [],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  },
  {
@@ -483,7 +490,7 @@
   "relatedQuestionIds": [],
   "verified": true,
   "status": "current",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "sections": []
  }
 ]
