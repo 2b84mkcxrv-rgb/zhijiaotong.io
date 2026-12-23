@@ -13,6 +13,7 @@
     "test:logic": "node --experimental-strip-types --experimental-loader ./scripts/ts-loader.mjs scripts/test-logic.mjs",
     "test:smoke": "node scripts/smoke-test.mjs",
     "test:e2e": "node scripts/e2e-test.mjs",
+    "deploy:atomgit": "node scripts/deploy-atomgit.mjs",
     "test": "npm run typecheck && npm run validate:data && npm run test:logic && npm run build && npm run test:smoke"
   },
   "dependencies": {

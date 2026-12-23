@@ -102,3 +102,61 @@ VITE_BASE=/zhijiaotong/ npm run build
 | 本机 Windows 构建报 Rollup 原生模块被策略拦截 | `package.json` 已用 `overrides` 指向 `@rollup/wasm-node`，`npm ci` 即可 |
 | 手机端样式异常 | 确认 `index.html` 的 viewport meta 未被改动，且浏览器已刷新掉旧 Service Worker 缓存 |
 | 新题库没出现 | 检查 manifest 的 `enabled`、`path`、`count`，并跑 `npm run validate:data` |
+
+---
+
+## 八、AtomGit Pages（国内访问，可选但推荐）
+
+GitHub Pages 在国内部分网络较慢或不稳定，可另外把**构建后的静态站点**发布到 AtomGit Pages，得到 `https://<用户名>.atomgit.net/<仓库名>/` 的国内直连地址。两个平台互不影响，数据各自存于用户浏览器。
+
+### 8.1 第一次准备（网页操作）
+
+1. 打开 https://atomgit.com 注册并登录（手机号即可）。
+2. 右上角「新建代码库」→ 名称填 `zhijiaotong`，**公开性必须选「公开」**（私有仓库 Pages 无法访问）；不用勾选自动初始化 README。
+3. 进入仓库 **设置 → Pages**，按提示安装 Pages 应用并开启，**发布分支选 `main`**（与脚本默认分支一致）。
+4. 开启后页面会给出默认访问地址：`https://<你的AtomGit用户名>.atomgit.net/zhijiaotong/`。
+
+> 也可用个人设置里的**访问令牌（PAT）**作为 HTTPS 推送密码（打开个人设置 → 访问令牌 → 新建，勾选仓库读写权限）。用户名填 AtomGit 用户名。
+
+### 8.2 发布（项目目录里执行）
+
+```bash
+npm run deploy:atomgit -- --user <你的AtomGit用户名>
+```
+
+脚本 `scripts/deploy-atomgit.mjs` 会依次：`npm run build` → 临时 Git 目录把 `dist/` 做成一次提交 → 强制推送到 `https://atomgit.com/<用户名>/zhijiaotong.git` 的 `main` 分支 → 探测线上地址。
+
+常用参数：
+
+| 参数 | 作用 |
+| --- | --- |
+| `--user, -u` | AtomGit 用户名（必填） |
+| `--repo, -r` | AtomGit 仓库名，默认 `zhijiaotong` |
+| `--branch, -b` | 发布分支，默认 `main` |
+| `--skip-build` | 跳过构建，直接发布现有 `dist/` |
+| `--dry-run` | 只演练，不真正 push（可先看会推到哪） |
+
+示例：
+
+```bash
+npm run deploy:atomgit -- --user zhangsan --dry-run      # 先演练
+npm run deploy:atomgit -- --user zhangsan --skip-build   # 已构建过，直接推
+```
+
+> AtomGit 仓库 `main` 分支只放构建产物（`dist/` 内容），源码继续留在 GitHub 与本地；每次发布是覆盖式强制推送，不需要先 clone 或手动复制文件。若想同一个 AtomGit 仓库既放源码又放站点，可把源码推到另一分支，用 `--branch pages` 发布并在 Pages 设置里把发布分支改为 `pages`。
+
+### 8.3 上线验证
+
+1. 浏览器打开 `https://<用户名>.atomgit.net/zhijiaotong/`（**末尾斜杠**），首页应能显示题库统计。
+2. 点开任一政策题库、做几道题，确认能判分、有解析。
+3. 手机浏览器同样打开该地址；菜单「添加到主屏幕」可当 App 用。
+4. 未看到更新：`Ctrl + F5` 强制刷新（Service Worker 有缓存）。
+
+### 8.4 之后每次更新
+
+```bash
+npm test                                     # 建议先自测
+npm run deploy:atomgit -- --user <用户名>     # 自动 build + 推送
+```
+
+GitHub 侧照旧：`git add -A && git commit && git push`，Actions 自动部署 `https://<用户名>.github.io/zhijiaotong/`。两边可随时任选其一作为主链接。
